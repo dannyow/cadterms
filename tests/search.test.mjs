@@ -5,9 +5,10 @@ import {fold, search, listen} from '../src/search.mjs'
 
 const terms = lang => JSON.parse(readFileSync('locales/' + lang + '.json')).terms
 const english = terms('en')
+const sections = JSON.parse(readFileSync('src/sections.json'))
 function find(lang, query, section) {
   const rows = Object.entries(terms(lang)).map(([id, t]) =>
-    ({...t,id,english:english[id].term,section:String(Math.ceil(+id/20)).padStart(2,'0')}))
+    ({...t,id,english:english[id].term,section:Object.keys(sections).find(s => sections[s].includes(id))}))
   return search(rows, query, lang, section).map(t => t.id)
 }
 
@@ -82,4 +83,5 @@ test('everyday descriptions lead to the term', () => {
   }
   assert.deepEqual(find('en','rounded corner').slice(0,2),['014','015'])
   assert.deepEqual(find('en','xyzzy'),[])
+  for (const [q,id] of [['tab','161'],['opposite of a notch','161'],['protrusion','161'],['lug','162'],['tongue','163']]) assert.equal(find('en',q)[0],id,q)
 })

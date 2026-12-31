@@ -1,7 +1,7 @@
 """Millimetre solids, Z up. Annotations in the same world coordinates."""
 import numpy as np
 from math import *
-from manifold3d import Manifold as M, CrossSection as CS, Mesh
+from manifold3d import Manifold as M, CrossSection as CS, Mesh, OpType
 steel,teal,amber,ink,red,blue,white=range(7)
 palette=['#e5e8eb','#507fc1','#dba561','#566170','#ce414e','#a6b0bd','#fcf8f2']
 def at(s,x=0,y=0,z=0): return s.translate((x,y,z))
@@ -28,6 +28,10 @@ def thread(r,h,p=4,depth=1.5):
     t=np.linspace(0,2*pi,24,endpoint=False)
     a=r-depth*np.clip((np.abs(t/pi-1)-.14)/.72,0,1)
     return section(np.c_[a*np.cos(t),a*np.sin(t)]).extrude(h,ceil(24*h/p)-1,360*h/p)
+def screw(r,h,p=4,depth=1.5,both=True):
+    # A bare helix ends in an off-centre outline. Chamfers leave a round, centred end.
+    e=r-depth-.3; c=.8*(r-e)
+    return thread(r,h,p,depth) ^ lathe([(0,0),(e,0),(r,c)]+([(r,h-c),(e,h)] if both else [(r,h)])+[(0,h)])
 def gear(z,m=2,h=9,twist=0,bevel=1):
     R=z*m/2; base=R*cos(radians(20))
     def inv(r):
@@ -308,16 +312,16 @@ def model(i):
     if i in (81,82,83,84,85,86,87,91,93):
         def cross(z):return B(15,3.3,9,z=z)+B(3.3,15,9,z=z)
         if i==87:
-            add(X(thread(7,18)+C(5.5,26,z=18)+at(thread(7,18),z=44)),steel,lambda x,*_:(x<18)|(x>44))
+            add(X(screw(7,18)+C(5.5,26,z=18)+at(screw(7,18),z=44)),steel,lambda x,*_:(x<18)|(x>44))
         elif i==91:
-            add(X(thread(10,48,8,2.7)),teal)
+            add(X(screw(10,48,8,2.7)),teal)
             for x in [16,24]:dash((x,0,10),(x,0,19))
             note((16,0,18),(24,0,18),True)
         elif i==85:
-            add(X(thread(9,34)-C(4.5,10,z=26,n=6)+C(3,5,z=-5,r2=7)),steel,lambda x,*_:(x<0)|(x>33.99),amber)
+            add(X(screw(9,34)-C(4.5,10,z=26,n=6)+C(3,5,z=-5,r2=7.2)),steel,lambda x,*_:(x<0)|(x>33.99),amber)
         else:
             h=42
-            bolt=thread(7,h,5.6 if i==86 else 4.1,2.4 if i==86 else 1.65)
+            bolt=thread(7,h,5.6,2.4) if i==86 else screw(7,h,4.1,1.65,False)
             if i==86:
                 bolt=bolt.warp_batch(lambda v:np.c_[v[:,:2]*np.clip(.065+v[:,2:]/12,.065,1),v[:,2]])
             if i in (81,93):head=C(12,9,z=h,n=6)
@@ -451,9 +455,9 @@ def model(i):
             add(X(ring(17,10.05,16,6)-B(6.1,5,20,0,10.8,4)).rotate((115,0,0)))
             add(X(B(5.9,6.6,42,0,9.85,12)).rotate((115,0,0)),teal)
         if i==125:
-            s=C(10,50)
-            for a in range(0,360,30):s+=Z(B(3,5,39,0,11,11),a)
-            add(X(s),steel,lambda x,y,z,*_:y*y+z*z>101)
+            shaft=C(10,50)
+            add(X(shaft))
+            add(X(M.batch_boolean([Z(B(3,5,39,0,11,11),a) for a in range(0,360,30)],OpType.Add)-C(10.02,52,z=-1)),teal)
         if i==126:
             for x in [-35,2]:add(X(C(6,33),x))
             for x in [-16,2]:add(X(ring(13,6.05,14),x),teal)
@@ -461,7 +465,7 @@ def model(i):
         if i==129:
             add(X(C(7,65)));add(X(ring(14,7.15,31),17),amber)
         if i==131:
-            add(X(thread(8,68,6,2)),steel)
+            add(X(screw(8,68,6,2)),steel)
             race=at(Z(thread(9.92,30,6,1.76),240),z=-1)
             add(cut(X((C(14,28)+C(18,4))-race,20)),blue)
             for a in np.linspace(0,2*pi,14,endpoint=False):
@@ -569,6 +573,17 @@ def model(i):
             y,z=10*a*sin(angle),10*a*cos(angle)
             dash((-4,y,z),(32,y,z))
         note((10,0,31),label=True)
+    if i==161:
+        add(B(48,28,5,0,5))
+        add(B(16,12,5,0,-15),teal)
+    if i==162:
+        body=rounded(34,30,20,4)
+        add(body)
+        add(plus([C(8,5,x) for x in (-26,26)])-body-C(3.4,9,-26,z=-2)-C(3.4,9,26,z=-2),teal)
+    if i==163:
+        add(B(24,36,14,-20))
+        add(B(9,36,5,-3.5,0,4.5),teal)
+        add(B(28,36,14,26)-B(10,38,5.4,16.5,0,4.3),steel,lambda x,y,z,u,v,w:(x>12.01)&(x<21.6)&(z>4)&(z<10)&(abs(v)<.5))
     # A single accent for the named feature, gold only for a counterpart.
     if i not in (10,26,49,80):
         for _,_,colors in parts:

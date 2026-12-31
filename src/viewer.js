@@ -3,6 +3,7 @@ import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 import {toCreasedNormals} from 'three/addons/utils/BufferGeometryUtils.js'
 const {root,colors,ui,labels}=window.catalog
 const $=s=>document.querySelector(s), dialog=$('dialog'),stage=$('#stage'),svg=$('#notes')
+let bounds,widest
 let current, floor, rim,renderer,controls,scene,camera,mesh,notes,span,script,opening
 function free(){
  if(renderer)renderer.domElement.hidden=true
@@ -23,6 +24,7 @@ function free(){
  if(mesh){mesh.geometry.dispose();mesh.material.forEach(m=>m.dispose());scene.remove(mesh);mesh=null}
  svg.replaceChildren()
  if(script)script.remove()
+ opening=null
 }
 // Project only triangles near the support plane. Higher parts of assemblies
 // should not cast a second, floating silhouette below the model.
@@ -66,12 +68,21 @@ function repaint(){
  }).join('')
  svg.innerHTML='<defs><marker id="tip" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto-start-reverse"><path stroke-width=".28" d="M0 0L6 2.5 0 5Z"/></marker></defs>'+edges+marks
 }
-// Cache the opening projection, so manual rotation and zoom never trigger a refit.
-function openingBounds(vertices,center){
- const inverse=camera.quaternion.clone().invert()
+// The size of the part with its marks on screen, as seen from the present side.
+function outline(vertices,center,quaternion){
+ const inverse=quaternion.clone().invert()
  const local=p=>p.sub(center).applyQuaternion(inverse)
- const box=new T.Box3(),point=new T.Vector3()
- for(let i=0;i<vertices.length;i+=3)box.expandByPoint(local(point.fromArray(vertices,i)))
+ const box=new T.Box3(),e=new T.Matrix4().makeRotationFromQuaternion(inverse).elements
+ let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9
+ for(let i=0;i<vertices.length;i+=3){
+  const a=vertices[i]-center.x,b=vertices[i+1]-center.y,c=vertices[i+2]-center.z
+  const x=e[0]*a+e[4]*b+e[8]*c,y=e[1]*a+e[5]*b+e[9]*c
+  if(x<x0)x0=x
+  if(x>x1)x1=x
+  if(y<y0)y0=y
+  if(y>y1)y1=y
+ }
+ box.min.set(x0,y0,0);box.max.set(x1,y1,0)
  const marks=[]
  const ctx=document.createElement('canvas').getContext('2d'),style=getComputedStyle(svg)
  ctx.font='bold '+style.fontSize+' '+style.fontFamily
@@ -95,21 +106,33 @@ function openingBounds(vertices,center){
   return {l,r,b,t}
  }
 }
-function resize(){
- if(!mesh||!dialog.open||!opening)return
+// The largest scale at which an outline fits the stage.
+function fit(size){
  const w=stage.clientWidth,h=stage.clientHeight,margin=(w<500?.055:.10)*Math.min(w,h)
- if(!w||!h)return
  // Text and arrowheads stay in CSS pixels while the geometry scales.
  let low=0,high=Math.max(w,h)
  for(let i=0;i<22;i++){
-  const s=(low+high)/2,{l,r,b,t}=opening(s)
+  const s=(low+high)/2,{l,r,b,t}=size(s)
   if(r-l<=w-2*margin&&t-b<=h-2*margin)low=s
   else high=s
  }
- const {l,r,b,t}=opening(low)
- renderer.setSize(w,h)
- Object.assign(camera,{left:(l+r-w)/(2*low),right:(l+r+w)/(2*low),top:(t+b+h)/(2*low),bottom:(t+b-h)/(2*low)})
+ return low
+}
+// Step back while a turned part would leave the stage, but never come closer than
+// the opening view. Zooming and panning by hand still work on top of this.
+function frame(){
+ if(!mesh||!dialog.open||!opening)return
+ const w=stage.clientWidth,h=stage.clientHeight
+ if(!w||!h)return
+ const now=bounds(camera.quaternion),s=Math.min(widest,fit(now)),{l,r,b,t}=now(s)
+ Object.assign(camera,{left:(l+r-w)/(2*s),right:(l+r+w)/(2*s),top:(t+b+h)/(2*s),bottom:(t+b-h)/(2*s)})
  camera.updateProjectionMatrix();repaint()
+}
+function resize(){
+ if(!mesh||!dialog.open||!opening||!stage.clientWidth||!stage.clientHeight)return
+ renderer.setSize(stage.clientWidth,stage.clientHeight)
+ widest=fit(opening)
+ frame()
 }
 new ResizeObserver(resize).observe(stage)
 function fallback(){
@@ -169,7 +192,8 @@ window.showPart=(k,[nv,nf,str,n])=>{
  span=2*rad
  controls.target.copy(center);camera.position.copy(center).add(new T.Vector3(.397,-.779,.485).multiplyScalar(180))
  camera.zoom=1;controls.update();controls.saveState()
- opening=openingBounds(v,center)
+ bounds=quaternion=>outline(v,center,quaternion)
+ opening=bounds(camera.quaternion)
  if(!dialog.open)return;$('#still').hidden=true;renderer.domElement.hidden=false;resize()
 }
 function open(k){
@@ -194,13 +218,13 @@ function open(k){
  const fill=new T.DirectionalLight(0xeaf0ff,.56)
  fill.position.set(-6,-4,1)
  scene.add(key,fill)
- controls=new OrbitControls(camera,renderer.domElement);controls.minZoom=.25;controls.maxZoom=14;controls.addEventListener('change',repaint)
+ controls=new OrbitControls(camera,renderer.domElement);controls.minZoom=.25;controls.maxZoom=14;controls.addEventListener('change',frame)
  }catch{return fallback()}
  }
  renderer.domElement.hidden=true;$('#guide').textContent=''
  $('#reset').hidden=false;script=document.createElement('script');script.src=root+'data/'+k+'.js';script.onerror=()=>{if(current===k)fallback()};document.body.append(script)
 }
-$('#reset').onclick=()=>{controls?.reset();repaint()}
+$('#reset').onclick=()=>{controls?.reset();frame()}
 window.viewer={open,free}
 stage.addEventListener('keydown',e=>{
  if(mesh&&['+','=','-','w','a','s','d','W','A','S','D'].includes(e.key)){
@@ -211,6 +235,6 @@ stage.addEventListener('keydown',e=>{
    controls.target.add(new T.Vector3('ad'.includes(dir)?(dir==='a'?-1:1):0,'ws'.includes(dir)?(dir==='s'?-1:1):0,0).applyQuaternion(camera.quaternion).multiplyScalar(span*.05/camera.zoom))
   }else if('wasd'.includes(e.key.toLowerCase()))v.applyAxisAngle('ad'.includes(e.key)?camera.up:new T.Vector3(1,0,0).applyQuaternion(camera.quaternion),'wd'.includes(e.key)?.14:-.14)
   else camera.zoom=T.MathUtils.clamp(camera.zoom*(e.key=='-'?.8:1.25),.25,14)
-  v.add(controls.target);controls.update();resize()
+  v.add(controls.target);controls.update();frame()
  }
 })

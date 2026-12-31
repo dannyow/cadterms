@@ -1715,6 +1715,52 @@
         "shaft bigger than the hole",
         "stays without glue"
       ]
+    },
+    "161": {
+      "term": "Tab",
+      "definition": "A flat piece that sticks out from an edge.",
+      "search": [
+        "tongue",
+        "protrusion",
+        "projection",
+        "opposite of a notch",
+        "piece that sticks out",
+        "part sticking out of the edge",
+        "flap",
+        "flat piece that goes into a slot",
+        "tab and slot",
+        "finger",
+        "extension of the edge"
+      ]
+    },
+    "162": {
+      "term": "Lug (ear)",
+      "definition": "A projecting ear with a hole for mounting or lifting.",
+      "search": [
+        "ear",
+        "mounting ear",
+        "mounting tab",
+        "flange with a screw hole",
+        "protrusion with a hole",
+        "ears on the side of a box for screws",
+        "lifting eye",
+        "foot with a screw hole",
+        "bracket on the side of a housing"
+      ]
+    },
+    "163": {
+      "term": "Tongue and groove",
+      "definition": "A ridge on one edge fits a groove in the other.",
+      "search": [
+        "tongue",
+        "groove and tongue",
+        "floorboard joint",
+        "boards that slot together",
+        "ridge that fits in a groove",
+        "interlocking edges",
+        "laminate flooring edge",
+        "lip and groove"
+      ]
     }
   }
 }

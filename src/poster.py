@@ -7,7 +7,8 @@ from fonts import family, font, JP
 from geometry import palette
 from models import image_id
 
-FULL = 9024, 6060
+WIDTH = 9024  # full poster, as tall as its sections need
+ROW = 516
 SHEET = 2480, 3508  # A4 upright at 300 dpi, one section
 INK, MUTED, BLUE = "#20242a", "#515966", "#375f99"
 
@@ -51,7 +52,12 @@ def save(page, path):
 
 
 def poster(locales, lang, only=None, measure_only=False):
-    W, H = SHEET if only else FULL
+    # Four sections side by side in two bands. A band is as deep as its longest section.
+    numbers = list(SECTIONS)
+    depth = [max(-(-len(SECTIONS[s])//4) for s in numbers[b:b+4]) for b in range(0, len(numbers), 4)]
+    tops = [310+sum(210+ROW*d for d in depth[:b]) for b in range(len(depth))]
+    foot = 310+sum(210+ROW*d for d in depth)+35
+    W, H = SHEET if only else (WIDTH, foot+135)
     data = locales[lang]
     ui = data["ui"]
     page = Image.new("RGB", (1, 1) if measure_only else (W, H), "white")
@@ -110,14 +116,15 @@ def poster(locales, lang, only=None, measure_only=False):
               lines=3, floor=z(26), role="definition")
 
     if only:
-        j = SECTIONS.index(only)
         label(NAME, 104, 90, 390, 82, 62, 520)
         label(ui["title"], 480, 90, 1896, 82, 62, 380, BLUE)
         label(only, 104, 215, 96, 96, 62, 450, BLUE)
         label(data["sections"][only], 214, 192, 2162, 111, 87, 500, floor=60)
         draw.line((104,318,W-104,318), "#d8dfe6", 3)
-        for i,k in enumerate(IDS[20*j:20*j+20]):
-            entry(k, 104+(i%4)*579, 362+(i//4)*592, 1.048)
+        rows = -(-len(SECTIONS[only])//4)
+        pitch = min(592, 2960//rows)
+        for i,k in enumerate(SECTIONS[only]):
+            entry(k, 104+(i%4)*579, 362+(i//4)*pitch, min(1.048, pitch/ROW))
         legend(104, 3334, 940, only == "08")
         label(ui["credit"].replace("[","").replace("]",""), 104, 3400, W-208, 44, 27, 400, MUTED, floor=20)
         if not measure_only:
@@ -127,15 +134,15 @@ def poster(locales, lang, only=None, measure_only=False):
     label(NAME, 100, 66, 760, 158, 123, 520)
     label(ui["title"], 860, 66, 3970, 158, 122, 380, BLUE)
     legend(7050, 119, 940, True)
-    for j, section in enumerate(SECTIONS):
-        x, y = 96+j%4*2232, 310+j//4*2790
+    for j, section in enumerate(numbers):
+        x, y = 96+j%4*2232, tops[j//4]
         context = f"{lang} section {section}"
         label(section, x, y+14, 88, 64, 46, 450, BLUE)
         label(data["sections"][section], x+110, y, 2010, 96, 72, 500, floor=54)
         draw.line((x,y+118,x+2136,y+118), "#d8dfe6", 3)
-        for i,k in enumerate(IDS[20*j:20*j+20]):
-            entry(k, x+(i%4)*540, y+144+(i//4)*516, 1)
-    label(ui["credit"].replace("[","").replace("]",""), 96, 5925, W-192, 78, 43, 400, MUTED, floor=34)
+        for i,k in enumerate(SECTIONS[section]):
+            entry(k, x+(i%4)*540, y+144+(i//4)*ROW, 1)
+    label(ui["credit"].replace("[","").replace("]",""), 96, foot, W-192, 78, 43, 400, MUTED, floor=34)
     if not measure_only:
         save(page, f"site/posters/cadterms-{lang}.png")
     print(lang, len(IDS), "poster entries checked. Minimum type (px)", minimum, flush=True)

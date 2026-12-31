@@ -77,7 +77,7 @@ def verify():
         assert payload["labels"] == data["labels"]
         assert len(payload["rows"]) == len(IDS)
         for k,row in zip(IDS,payload["rows"]):
-            assert row == dict(data["terms"][k], id=k, section=f"{(int(k)-1)//20+1:02}",
+            assert row == dict(data["terms"][k], id=k, section=next(s for s,ids in SECTIONS.items() if k in ids),
                                english=locales["en"]["terms"][k]["term"]), (lang,k)
         for only in ("", *(f"-{s}" for s in SECTIONS)):
             poster = SITE/f"posters/cadterms-{lang}{only}.png"

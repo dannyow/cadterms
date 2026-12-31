@@ -12,8 +12,10 @@ LANGUAGES = (
     "ja",
     "de",
 )
-IDS = tuple(f"{i:03}" for i in range(1, 161))
-SECTIONS = tuple(f"{i:02}" for i in range(1, 9))
+# Section numbers with their terms in display order. Term numbers never change.
+SECTIONS = json.loads(Path("src/sections.json").read_text())
+IDS = tuple(k for ids in SECTIONS.values() for k in ids)
+assert len(set(IDS)) == len(IDS), "a term is listed twice"
 LABELS = "045 074 075 077 091 093 094 101 139 141 142 143 144 147 148 149 153 154 158 159 160".split()
 UI = """language flag title description search filter all languages results none clear close
 previous next reset download model still finish poster feature clash

@@ -10,7 +10,7 @@
 
 Both font licences are also shipped beside the subsets. The Adobe notice reserves the name “Source”. The Japanese subset retains the Noto family and uses no reserved name. The subset script checks the naming records. The posters and illustrations use rendered glyphs.
 
-The idea and term list come from a [Japanese sheet](https://x.com/a28szk/status/2138452776992776388) by Atsuya Suzuki ([@a28szk](https://x.com/a28szk)), Things, Inc. The descriptions, illustrations and geometry were prepared for this project. The Japanese definitions were translated from the English definitions.
+The idea and terms 001 to 160 come from a [Japanese sheet](https://x.com/a28szk/status/2138452776992776388) by Atsuya Suzuki ([@a28szk](https://x.com/a28szk)), Things, Inc. The descriptions, illustrations and geometry were prepared for this project. The Japanese definitions were translated from the English definitions.
 
 ## Build dependencies
 

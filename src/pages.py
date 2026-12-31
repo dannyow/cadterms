@@ -62,11 +62,11 @@ def page(locales, lang, base):
         theme_menu += f'<li><button value="{key}">{icon}{ui[key]}</button></li>'
     theme_menu += "</ul></details>"
     rows, cards, options = [], [], []
-    for j, section in enumerate(SECTIONS):
+    for section, ids in SECTIONS.items():
         title = escape(data["sections"][section])
         options.append(f'<option value="{section}">{title}</option>')
         cards.append(f'<section data-section="{section}"><h2><small>{section}</small>{title}</h2><div class="grid">')
-        for k in IDS[20*j:20*j+20]:
+        for k in ids:
             item = data["terms"][k]
             rows.append(dict(id=k, section=section, english=locales["en"]["terms"][k]["term"], **item))
             image = root + "img/" + image_id(locales, lang, k)

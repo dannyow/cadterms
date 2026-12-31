@@ -2,7 +2,7 @@
 
 **[cadterms.com](https://cadterms.com/)**
 
-A visual reference for 160 mechanical design terms in English, Polish, Japanese and German. Each term has a picture, a short definition and a 3D model you can rotate or download as STL.
+A visual reference for 163 mechanical design terms in English, Polish, Japanese and German. Each term has a picture, a short definition and a 3D model you can rotate or download as STL.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/search-dark.png">

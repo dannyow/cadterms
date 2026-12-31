@@ -1690,6 +1690,48 @@
         "wał większy od otworu",
         "trzyma bez kleju"
       ]
+    },
+    "161": {
+      "term": "Wypust",
+      "definition": "Płaski fragment wystający z krawędzi części.",
+      "search": [
+        "języczek",
+        "występ",
+        "zakładka",
+        "przeciwieństwo wycięcia",
+        "wystający kawałek",
+        "kawałek wystający z krawędzi",
+        "element wchodzący w szczelinę",
+        "ząbek",
+        "tab"
+      ]
+    },
+    "162": {
+      "term": "Ucho",
+      "definition": "Występ z otworem do mocowania lub podnoszenia.",
+      "search": [
+        "uszko",
+        "ucho montażowe",
+        "ucho do przykręcenia",
+        "występ z otworem",
+        "uszy obudowy na wkręty",
+        "zaczep do podnoszenia",
+        "łapa mocująca",
+        "lug"
+      ]
+    },
+    "163": {
+      "term": "Pióro i wpust",
+      "definition": "Występ na jednej krawędzi wchodzi w rowek drugiej.",
+      "search": [
+        "wpust i pióro",
+        "łączenie desek",
+        "panele podłogowe",
+        "deski wchodzące w siebie",
+        "wypust w rowku",
+        "zamek w panelach",
+        "krawędzie które się zazębiają"
+      ]
     }
   }
 }

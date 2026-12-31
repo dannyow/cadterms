@@ -1,10 +1,10 @@
 # CADTerms
 
-160 mechanical design terms as pictures and 3D models, in four languages
+163 mechanical design terms as pictures and 3D models, in four languages
 
 ## Layout
 
-- `locales/` holds all reader text. Keep the three-digit IDs stable. The eight sections each contain 20 entries. English text uses British spelling, with American spellings in `search`.
+- `locales/` holds all reader text. Keep the three-digit IDs stable. `src/sections.json` lists the terms of each section in display order. To add a term, take the next free number, list it there, draw it in `src/geometry.py` and describe it in every locale. English text uses British spelling, with American spellings in `search`.
 - `src/catalog.py` defines the locale list, public URL and schema. Validate required keys before applying English fallback.
 - `src/geometry.py` defines the solids and annotations. `src/models.py` creates the shared data and STL files. `src/render.py` and `src/raster.cpp` render the WebP illustrations used by the pages and posters.
 - `src/pages.py`, `src/page.html` and `src/style.css` produce the static pages. `src/app.js` handles navigation, `src/search.mjs` search and `src/viewer.js` the optional WebGL viewer.

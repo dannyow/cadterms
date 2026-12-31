@@ -1716,6 +1716,49 @@
         "sehr fest",
         "Welle größer als das Loch"
       ]
+    },
+    "161": {
+      "term": "Lasche",
+      "definition": "Flaches Stück, das aus einer Kante herausragt.",
+      "search": [
+        "Zunge",
+        "Vorsprung",
+        "Fortsatz",
+        "Gegenteil einer Kerbe",
+        "Gegenteil der Ausklinkung",
+        "herausstehendes Stück",
+        "Teil der aus der Kante ragt",
+        "Steckzunge",
+        "Zapfen für einen Schlitz",
+        "Tab"
+      ]
+    },
+    "162": {
+      "term": "Öse (Auge)",
+      "definition": "Vorstehendes Ohr mit Loch zum Befestigen oder Heben.",
+      "search": [
+        "Ohr",
+        "Befestigungsöse",
+        "Befestigungslasche",
+        "Anschraublasche",
+        "Vorsprung mit Loch",
+        "Ohren am Gehäuse für Schrauben",
+        "Hebeöse",
+        "Fuß mit Schraubenloch",
+        "Lug"
+      ]
+    },
+    "163": {
+      "term": "Nut und Feder",
+      "definition": "Eine Leiste an der Kante greift in die Nut der anderen.",
+      "search": [
+        "Feder und Nut",
+        "Dielen verbinden",
+        "Laminat Kante",
+        "Bretter ineinander stecken",
+        "Steg der in eine Nut passt",
+        "ineinandergreifende Kanten"
+      ]
     }
   }
 }

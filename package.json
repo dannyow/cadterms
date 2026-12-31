@@ -1,7 +1,7 @@
 {
   "name": "cadterms",
   "version": "1.0.0",
-  "description": "160 mechanical design terms as pictures and 3D models, in four languages",
+  "description": "163 mechanical design terms as pictures and 3D models, in four languages",
   "scripts": {
     "test": "node --test"
   },

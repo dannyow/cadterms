@@ -739,6 +739,15 @@
   "160": {
    "q": "shaft always tighter than the hole press fit",
    "also": []
+  },
+  "161": {
+   "q": "bit that pokes out of the plate edge"
+  },
+  "162": {
+   "q": "ears for screwing a box to the wall"
+  },
+  "163": {
+   "q": "how floor boards lock together"
   }
  },
  "pl": {
@@ -1481,6 +1490,15 @@
   "160": {
    "q": "wałek zawsze większy niż otwór wciskany",
    "also": []
+  },
+  "161": {
+   "q": "kawałek blachy wystający z boku"
+  },
+  "162": {
+   "q": "uszy do przykręcenia obudowy do ściany"
+  },
+  "163": {
+   "q": "jak łączą się panele podłogowe"
   }
  },
  "de": {
@@ -2223,6 +2241,15 @@
   "160": {
    "q": "welle ist immer größer als das loch presspassung",
    "also": []
+  },
+  "161": {
+   "q": "stück das seitlich aus der platte ragt"
+  },
+  "162": {
+   "q": "ohren um ein gehäuse an die wand zu schrauben"
+  },
+  "163": {
+   "q": "wie laminat ineinander greift"
   }
  },
  "ja": {
@@ -2965,6 +2992,15 @@
   "160": {
    "q": "軸がいつも穴より大きい圧入",
    "also": []
+  },
+  "161": {
+   "q": "板の端から飛び出した部分"
+  },
+  "162": {
+   "q": "箱を壁に取り付ける耳"
+  },
+  "163": {
+   "q": "床板同士のはめ合わせ"
   }
  }
 }
