@@ -12,11 +12,21 @@ content_ext='bin|rom|tap|tzx|sna|z80|ch8|mp4|mov|wav|mp3|flac|ogg'
 private_list="${LAB_PRIVATE_WORDS:-$HOME/.config/lab-private-words}"
 repo_list="$(git rev-parse --git-dir 2>/dev/null)/info/private-words"   # per project, never tracked
 private_pat=$(cat "$private_list" "$repo_list" 2>/dev/null | grep -v '^#' | grep -v '^$')
+# Ignored files stay out even when they are added by force.
+ignored=$([ ${#files[@]} -gt 0 ] && printf '%s\n' "${files[@]}" | git check-ignore --no-index --stdin 2>/dev/null)
+key_pat='(gh[pousr]_|github_pat_)[A-Za-z0-9_]{30,}|(^|[^A-Za-z0-9])sk-[A-Za-z0-9_-]{24,}|AKIA[0-9A-Z]{16}|xox[abprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{35}|OIDC_TOKEN="?[A-Za-z0-9]{20,}|BEGIN [A-Z ]*PRIVATE KEY'
 for f in ${files[@]+"${files[@]}"}; do
   [ -f "$f" ] || continue
   case "$f" in
     .env|*/.env|*secrets.h) echo "BLOCKED  $f: secrets never enter the repo"; fail=1; continue;;
   esac
+  if [ -n "$ignored" ] && grep -qxF "$f" <<< "$ignored"; then
+    echo "BLOCKED  $f: git is set to ignore this file, it is private or generated"; fail=1; continue
+  fi
+  # Name the line only, never print the key itself.
+  if line=$(grep -I -n -E "$key_pat" "$f" 2>/dev/null | head -1 | cut -d: -f1) && [ -n "$line" ]; then
+    echo "BLOCKED  $f: line $line looks like an access key"; fail=1
+  fi
   # -I: binary files are skipped; compressed bytes match short words by chance.
   if [ -n "$private_pat" ] && hit=$(grep -I -n -i -F "$private_pat" "$f" 2>/dev/null | head -3) && [ -n "$hit" ]; then
     echo "BLOCKED  $f: private word (lists: $private_list, $repo_list):"; echo "$hit" | sed 's/^/           /'; fail=1
