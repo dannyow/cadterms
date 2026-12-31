@@ -28,7 +28,7 @@ def assets(locales):
 
 def website(locales):
     from pages import publish
-    for name in ("style.css", "favicon.svg"):
+    for name in ("style.css", "favicon.svg", "favicon.ico", "apple-touch-icon.png"):
         shutil.copyfile("src/"+name, "site/"+name)
     shutil.copytree("src/flags", "site/flags", dirs_exist_ok=True)
     subprocess.run(["node_modules/.bin/esbuild", "src/viewer.js", "src/app.js",
