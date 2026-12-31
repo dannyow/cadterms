@@ -7,10 +7,11 @@ from string import Template
 from urllib.parse import urlparse
 from PIL import Image
 
-from catalog import BASE_URL, NAME, IDS, SECTIONS, LANGUAGES
+from catalog import BASE_URL, REPO_URL, NAME, IDS, SECTIONS, LANGUAGES
 from geometry import palette
 from models import image_id
 from fonts import family
+from preview import preview
 
 SITE = Path("site")
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>'
@@ -82,7 +83,7 @@ def page(locales, lang, base):
                    sections=data["sections"], labels=data["labels"])
     payload = json.dumps(dataset, ensure_ascii=False, separators=(",",":")).replace("<","\\u003c")
     html = Template(Path("src/page.html").read_text()).substitute(
-        **ui, name=NAME, lang=lang, root=root, base=base, canonical=base+folder(lang),
+        **ui, name=NAME, lang=lang, root=root, base=base, repo=REPO_URL, canonical=base+folder(lang),
         credit_html=credit(ui["credit"]), alternates="\n".join(alternates),
         picker=picker, theme_menu=theme_menu, cards="\n".join(cards), options="".join(options),
         dataset=payload, arrow=ARROW, chevron=CHEVRON)
@@ -118,8 +119,4 @@ if (location.protocol !== "file:") {{
         f'<title>404 | {escape(en["missing"])}</title><style>body{{margin:10%;font:18px/1.5 sans-serif;'
         f'color-scheme:light dark}}h1{{font-weight:400}}a{{color:light-dark(#305d99,#2997ff)}}</style>'
         f'<h1>404 · {escape(en["missing"])}</h1>{links}{fix_links}</html>')
-    preview = Image.new("RGB",(1200,630),"#fafbfc")
-    for x,y,k,w in [(-55,185,"004",440),(810,185,"024",440),(274,130,"127",652)]:
-        pic = Image.open(SITE/f"img/{k}.webp").convert("RGBA").resize((w,round(w*384/675)),Image.Resampling.LANCZOS)
-        preview.paste(pic,(x,y),pic)
-    preview.save(SITE/"preview.png")
+    preview().save(SITE/"preview.png", optimize=True)

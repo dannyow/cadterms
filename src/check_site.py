@@ -7,10 +7,10 @@ import struct
 from urllib.parse import urlparse
 from xml.etree import ElementTree
 
-from catalog import BASE_URL, IDS, SECTIONS, LANGUAGES, load
+from catalog import BASE_URL, REPO_URL, IDS, SECTIONS, LANGUAGES, load
 
 SITE = Path("site")
-CREDITS = {"https://x.com/dannyow", "https://x.com/a28szk",
+OUTSIDE = {REPO_URL, "https://x.com/dannyow", "https://x.com/a28szk",
            "https://x.com/a28szk/status/2138452776992776388"}
 
 
@@ -40,7 +40,7 @@ class Audit(HTMLParser):
             url = a[key]
             if url.startswith("#"):
                 continue
-            if url in CREDITS and tag == "a":
+            if url in OUTSIDE and tag == "a":
                 self.links.add(url)
                 continue
             assert not urlparse(url).scheme and not url.startswith("/"), (self.path, url)
@@ -69,7 +69,7 @@ def verify():
         assert f'<html lang="{lang}">' in html
         assert page.canonical == urls[lang]
         assert page.alternates == {**urls, "x-default":base}
-        assert page.links == CREDITS
+        assert page.links == OUTSIDE
         assert tuple(page.ids) == IDS and len(page.images) == len(IDS)
         assert html.count('-dark.webp" media=') == len(annotated), lang
         payload = json.loads(re.search(r"window.catalog=(.*?)</script>",html).group(1))

@@ -5,6 +5,7 @@ from pathlib import Path
 
 NAME = "CADTerms"
 BASE_URL = "https://cadterms.com/"
+REPO_URL = "https://github.com/dannyow/cadterms"
 LANGUAGES = (
     "en",
     "pl",

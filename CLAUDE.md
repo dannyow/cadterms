@@ -8,6 +8,7 @@
 - `src/catalog.py` defines the locale list, public URL and schema. Validate required keys before applying English fallback.
 - `src/geometry.py` defines the solids and annotations. `src/models.py` creates the shared data and STL files. `src/render.py` and `src/raster.cpp` render the WebP illustrations used by the pages and posters.
 - `src/pages.py`, `src/page.html` and `src/style.css` produce the static pages. `src/app.js` handles navigation, `src/search.mjs` search and `src/viewer.js` the optional WebGL viewer.
+- `src/preview.py` draws the link preview, the letters CAD built from parts.
 - `src/poster.py` measures every text line and creates one full poster and eight A4 section sheets per language, as 256-colour PNGs. Only the full posters may exceed 1 MB. Keep the pictures and definitions clear at small sizes.
 - `site/` is the published output. Include the entire folder in review. Its WOFF2 fonts are also build inputs. Regenerate them with `src/fonts.py` as described in `CONTRIBUTING.md`.
 - `tests/` covers lookup behaviour. The workflow checks the repository. Vercel serves the committed site, as set in `vercel.json`.

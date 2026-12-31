@@ -12,7 +12,7 @@ $alternates
 <meta property="og:description" content="$description">
 <meta property="og:url" content="$canonical">
 <meta property="og:image" content="${base}preview.png">
-<meta property="og:image:alt" content="$model">
+<meta property="og:image:alt" content="$name">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme:dark)">
@@ -34,7 +34,7 @@ $picker</div>
 <div class="matches" hidden><h2 aria-live="polite"></h2><button id="clear">$clear</button></div>
 $cards
 </main>
-<footer><p>$credit_html</p><a class="poster" download href="${root}posters/cadterms-$lang.png">$arrow <span>$poster</span></a></footer>
+<footer><p>$credit_html</p><div class="links"><a class="repo" href="$repo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg> <span>GitHub</span></a><a class="poster" download href="${root}posters/cadterms-$lang.png">$arrow <span>$poster</span></a></div></footer>
 <dialog aria-labelledby="heading" aria-describedby="desc">
 <div class="detail">
 <div class="bar"><div id="group"><span></span><button></button></div>$picker

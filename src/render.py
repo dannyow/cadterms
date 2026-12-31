@@ -9,16 +9,16 @@ from fonts import font, family
 LIGHT=('#192f50','#273f52','#ffffff')
 DARK=('#f5f5f7','#f5f5f7','#1c1c1e')
 
-def picture(i,tri,col,notes,caption):
-    w,h=900,512
-    a,e=radians(27),radians(29)
+def picture(i,tri,col,notes,caption,size=(900,512),angles=(27,29),margin=(136,116),blur=16):
+    w,h=size
+    a,e=map(radians,angles)
     eye=np.array([sin(a)*cos(e),-cos(a)*cos(e),sin(e)])
     right=np.array([cos(a),sin(a),0])
     mat=np.array([right,np.cross(right,eye),eye]).T
     pts=tri@mat
     allpts=np.vstack([pts.reshape(-1,3)]+[np.array(n[:2])@mat for n in notes])
     lo=allpts.min(0); hi=allpts.max(0)
-    scale=min((w-136)/(hi[0]-lo[0]),(h-116)/(hi[1]-lo[1]))
+    scale=min((w-margin[0])/(hi[0]-lo[0]),(h-margin[1])/(hi[1]-lo[1]))
     offset=np.array([w/2,h/2-8,0])-scale*(lo+hi)/2
     pts=np.ascontiguousarray(pts*scale+offset,'f')
     normals=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])
@@ -54,7 +54,7 @@ def picture(i,tri,col,notes,caption):
     for poly in ((floor@mat*scale+offset)[:,:,:2]).astype(int):
         pen.polygon(poly.ravel().tolist(),60)
     layer=Image.new("RGBA",(w,h),"#24334b")
-    layer.putalpha(shadow.filter(ImageFilter.GaussianBlur(16)))
+    layer.putalpha(shadow.filter(ImageFilter.GaussianBlur(blur)))
     base=Image.alpha_composite(layer,Image.fromarray(buf))
     return [annotate(base.copy(),notes,mat*scale,offset,caption,i,*inks) for inks in
             ((LIGHT,DARK) if notes else (LIGHT,))]
