@@ -13,3 +13,5 @@
 __pycache__/
 /fonts/source/*.ttf
 .vercel/
+.vercel
+.env*
