@@ -1,0 +1,1720 @@
+{
+  "ui": {
+    "language": "English",
+    "flag": "gb",
+    "title": "Mechanical design terms",
+    "description": "{count} illustrated mechanical design terms with definitions, interactive 3D models and STL files.",
+    "search": "Search {count} terms",
+    "filter": "Section",
+    "all": "All sections",
+    "languages": "Language",
+    "results": "Results",
+    "none": "No matches",
+    "clear": "Clear filters",
+    "close": "Close",
+    "previous": "Previous term",
+    "next": "Next term",
+    "reset": "Reset",
+    "download": "Download STL",
+    "model": "3D model",
+    "still": "Still illustration. The 3D viewer is unavailable.",
+    "finish": "STL files contain geometry only. They do not store gloss.",
+    "poster": "Download poster",
+    "feature": "What the term names",
+    "clash": "Clash",
+    "missing": "Page not found",
+    "home": "All terms",
+    "english": "English term",
+    "theme": "Appearance",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "credit": "Created by Daniel Owsianski (@dannyow). Based on the idea and term list of a [Japanese sheet] by Atsuya Suzuki (@a28szk), Things, Inc."
+  },
+  "sections": {
+    "01": "Form and mounting parts",
+    "02": "Holes and grooves",
+    "03": "Plastics and housings",
+    "04": "Surfaces and finishes",
+    "05": "Threads and fasteners",
+    "06": "Sheet metal and joining",
+    "07": "Bearings and drives",
+    "08": "Dimensions and tolerances"
+  },
+  "labels": {
+    "045": "α",
+    "074": "Al",
+    "075": "Fe",
+    "077": "t",
+    "091": "P",
+    "093": "L",
+    "094": "S",
+    "101": "t",
+    "139": "d / 18",
+    "141": "Ø",
+    "142": "R",
+    "143": "P",
+    "144": "PCD",
+    "147": "50 ±0.1",
+    "148": "50 +0.2 / 0",
+    "149": "A",
+    "153": "A",
+    "154": "A",
+    "158": "shaft < bore",
+    "159": "shaft ≈ bore",
+    "160": "shaft > bore"
+  },
+  "terms": {
+    "001": {
+      "term": "Bracket",
+      "definition": "A support that mounts one part to another.",
+      "search": [
+        "angle bracket",
+        "L bracket",
+        "L shaped holder",
+        "support arm for mounting"
+      ]
+    },
+    "002": {
+      "term": "Base plate",
+      "definition": "A foundation for mounting equipment.",
+      "search": [
+        "baseplate",
+        "mounting plate",
+        "bottom plate",
+        "flat mounting plate with holes",
+        "foot of a machine"
+      ]
+    },
+    "003": {
+      "term": "Flange",
+      "definition": "A rim for joining a pipe or shaft to another part.",
+      "search": [
+        "pipe flange",
+        "round plate with bolt holes",
+        "collar on a pipe end",
+        "disc for connecting pipes"
+      ]
+    },
+    "004": {
+      "term": "Gusset",
+      "definition": "A triangular brace that stiffens a joint.",
+      "search": [
+        "gusset plate",
+        "brace",
+        "triangle support in a corner",
+        "corner reinforcement",
+        "triangular stiffener"
+      ]
+    },
+    "005": {
+      "term": "Rib",
+      "definition": "A thin web that stiffens a wall or plate.",
+      "search": [
+        "stiffener",
+        "web",
+        "thin wall for stiffness",
+        "reinforcing fin",
+        "stiffener inside a plastic part",
+        "support wall"
+      ]
+    },
+    "006": {
+      "term": "Boss",
+      "definition": "A raised pad for a hole or fastener.",
+      "search": [
+        "screw post",
+        "bump around a screw hole",
+        "raised post for a screw",
+        "cylinder sticking up for a screw",
+        "standoff for screw"
+      ]
+    },
+    "007": {
+      "term": "Spacer (standoff)",
+      "definition": "A post that holds parts a set distance apart.",
+      "search": [
+        "stand off",
+        "distance sleeve",
+        "tube that keeps parts apart",
+        "pillar between two plates",
+        "distance piece",
+        "gap keeper"
+      ]
+    },
+    "008": {
+      "term": "Shim",
+      "definition": "A thin layer used to adjust height or clearance.",
+      "search": [
+        "packing",
+        "adjusting washer",
+        "thin sheet to fill a gap",
+        "thin plate for height adjustment",
+        "packing piece"
+      ]
+    },
+    "009": {
+      "term": "Stay (link bar)",
+      "definition": "A bar that braces two points against movement.",
+      "search": [
+        "tie rod",
+        "bar with a hole at each end",
+        "connecting bar",
+        "flat arm between two pivots",
+        "tie bar"
+      ]
+    },
+    "010": {
+      "term": "Clamp",
+      "definition": "A device that grips parts to hold them in place.",
+      "search": [
+        "C clamp",
+        "tool that holds things together",
+        "screw vice",
+        "holds the workpiece",
+        "squeeze and hold"
+      ]
+    },
+    "011": {
+      "term": "Step",
+      "definition": "An abrupt change in surface height.",
+      "search": [
+        "shoulder",
+        "sudden height change",
+        "two levels",
+        "raised level"
+      ]
+    },
+    "012": {
+      "term": "Taper",
+      "definition": "A gradual change in width or diameter.",
+      "search": [
+        "cone",
+        "cone shape",
+        "gets narrower",
+        "narrowing shaft",
+        "tapered end"
+      ]
+    },
+    "013": {
+      "term": "Chamfer",
+      "definition": "A flat bevel that breaks a sharp edge.",
+      "search": [
+        "bevel",
+        "angled edge",
+        "cut off corner",
+        "bevelled edge",
+        "45 degree edge",
+        "sloped edge"
+      ]
+    },
+    "014": {
+      "term": "Outside radius (round)",
+      "definition": "A convex curve that softens an outer edge.",
+      "search": [
+        "external radius",
+        "roundover",
+        "rounded corner",
+        "rounded edge",
+        "smooth outer corner",
+        "curved edge on the outside"
+      ]
+    },
+    "015": {
+      "term": "Inside radius (fillet)",
+      "definition": "A concave curve that blends two faces.",
+      "search": [
+        "internal radius",
+        "corner radius",
+        "rounded inside corner",
+        "curved inner corner",
+        "smooth transition between walls"
+      ]
+    },
+    "016": {
+      "term": "Relief",
+      "definition": "A recess that gives a tool or mating part room.",
+      "search": [
+        "tool clearance",
+        "undercut",
+        "small groove in an inside corner",
+        "clearance for a sharp corner",
+        "cut so parts sit flush"
+      ]
+    },
+    "017": {
+      "term": "Notch",
+      "definition": "A cut into the edge of a part.",
+      "search": [
+        "cutout",
+        "cut in the edge",
+        "missing piece at the side",
+        "gap in the edge"
+      ]
+    },
+    "018": {
+      "term": "Pocket",
+      "definition": "A recess with a floor and enclosing walls.",
+      "search": [
+        "recess",
+        "hollowed out area",
+        "sunken area with a floor",
+        "shallow cavity milled in"
+      ]
+    },
+    "019": {
+      "term": "Lightening cutout",
+      "definition": "An opening that removes excess mass.",
+      "search": [
+        "weight reduction",
+        "holes to save weight",
+        "cutout to make it lighter",
+        "windows in a plate"
+      ]
+    },
+    "020": {
+      "term": "Knurl",
+      "definition": "A pattern of ridges for a firmer grip.",
+      "search": [
+        "knurling",
+        "grip pattern",
+        "rough pattern on a knob",
+        "diamond pattern for grip",
+        "non slip texture"
+      ]
+    },
+    "021": {
+      "term": "Through hole",
+      "definition": "A bore that exits the opposite face.",
+      "search": [
+        "thru hole",
+        "hole all the way through",
+        "goes out the other side",
+        "open on both ends"
+      ]
+    },
+    "022": {
+      "term": "Blind hole",
+      "definition": "A hole that stops inside the material.",
+      "search": [
+        "bottomed hole",
+        "hole not all the way through",
+        "hole with a bottom",
+        "hole that stops inside",
+        "does not go through the other side",
+        "not a through hole"
+      ]
+    },
+    "023": {
+      "term": "Stepped hole",
+      "definition": "A bore with two or more distinct diameters.",
+      "search": [
+        "step bore",
+        "hole with two diameters",
+        "big then small hole",
+        "wider at the top"
+      ]
+    },
+    "024": {
+      "term": "Counterbore",
+      "definition": "A flat-bottom recess for a bolt or screw head.",
+      "search": [
+        "counter bore",
+        "flat bottom recess",
+        "hole for screw head",
+        "hide a bolt head",
+        "flat recess for a cap screw",
+        "sunken bolt head"
+      ]
+    },
+    "025": {
+      "term": "Countersink",
+      "definition": "A conical seat for a flat-head screw.",
+      "search": [
+        "counter sink",
+        "conical recess",
+        "cone hole for a flat head screw",
+        "angled hole for screw head",
+        "screw flush with surface",
+        "countersunk hole"
+      ]
+    },
+    "026": {
+      "term": "Clearance hole",
+      "definition": "A hole wide enough for a bolt to slide through.",
+      "search": [
+        "bolt hole",
+        "loose hole for a bolt",
+        "hole slightly bigger than the screw",
+        "screw passes freely",
+        "hole without thread"
+      ]
+    },
+    "027": {
+      "term": "Tapped hole",
+      "definition": "A hole with an internal screw thread.",
+      "search": [
+        "threaded hole",
+        "female thread",
+        "hole with thread inside",
+        "screw directly into the part",
+        "hole you can screw into"
+      ]
+    },
+    "028": {
+      "term": "Pilot hole",
+      "definition": "A smaller hole made before drilling, tapping or reaming.",
+      "search": [
+        "starter hole",
+        "small hole drilled first",
+        "guide hole before drilling",
+        "starter hole for a screw"
+      ]
+    },
+    "029": {
+      "term": "Reamed hole",
+      "definition": "A hole sized and smoothed with a reamer.",
+      "search": [
+        "reaming",
+        "very precise hole",
+        "smooth exact hole",
+        "finished hole for a pin"
+      ]
+    },
+    "030": {
+      "term": "Slot",
+      "definition": "A long opening that allows linear adjustment.",
+      "search": [
+        "slotted hole",
+        "oblong hole",
+        "long hole",
+        "oval hole for adjustment",
+        "elongated hole",
+        "hole to slide a bolt"
+      ]
+    },
+    "031": {
+      "term": "Arc slot",
+      "definition": "A curved opening for adjustment about a pivot.",
+      "search": [
+        "curved slot",
+        "banana shaped hole",
+        "slot for angle adjustment"
+      ]
+    },
+    "032": {
+      "term": "Square hole",
+      "definition": "An opening with four equal sides at right angles.",
+      "search": [
+        "square shaped opening",
+        "hole with four corners",
+        "hole with straight sides",
+        "rectangular hole"
+      ]
+    },
+    "033": {
+      "term": "Profiled hole",
+      "definition": "A hole shaped to match a specific part.",
+      "search": [
+        "D shaped hole",
+        "odd shaped hole",
+        "hole that is not round",
+        "hole for a D shaft",
+        "hole cut to the outline of a part"
+      ]
+    },
+    "034": {
+      "term": "Cross hole",
+      "definition": "A hole drilled across the axis of a part.",
+      "search": [
+        "hole through the side of a shaft",
+        "sideways hole",
+        "hole across a cylinder"
+      ]
+    },
+    "035": {
+      "term": "Intersecting holes",
+      "definition": "Bores that meet inside a part.",
+      "search": [
+        "holes that meet inside",
+        "two holes crossing",
+        "holes connected inside"
+      ]
+    },
+    "036": {
+      "term": "Keyway",
+      "definition": "A slot for a key that locks a shaft to a hub.",
+      "search": [
+        "keyseat",
+        "key slot",
+        "slot in a shaft",
+        "groove so the gear does not slip",
+        "long groove along the shaft"
+      ]
+    },
+    "037": {
+      "term": "Annular groove",
+      "definition": "A circular channel around an axis.",
+      "search": [
+        "ring groove",
+        "ring shaped groove",
+        "groove for an O-ring",
+        "circular channel",
+        "groove around a shaft"
+      ]
+    },
+    "038": {
+      "term": "T-slot",
+      "definition": "A channel with lips that retain a bolt head.",
+      "search": [
+        "tee slot",
+        "slot like in aluminium profiles",
+        "groove that holds a bolt head",
+        "upside down T channel",
+        "aluminium extrusion slot"
+      ]
+    },
+    "039": {
+      "term": "Dovetail groove",
+      "definition": "A groove with sloping sides that trap a slide.",
+      "search": [
+        "dovetail slide",
+        "sliding joint wider at the bottom",
+        "trapezoid groove",
+        "slide in groove that locks",
+        "woodworking joint slot"
+      ]
+    },
+    "040": {
+      "term": "V-groove",
+      "definition": "A channel with angled faces that centre a rod.",
+      "search": [
+        "center",
+        "V shaped channel",
+        "groove to hold a round bar",
+        "angled channel"
+      ]
+    },
+    "041": {
+      "term": "Mould texture (grain)",
+      "definition": "A surface pattern copied from the mould.",
+      "search": [
+        "mould texture",
+        "mold texture (grain)",
+        "leather like plastic surface",
+        "textured plastic",
+        "rough pattern on a plastic housing"
+      ]
+    },
+    "042": {
+      "term": "Wall thickness",
+      "definition": "The distance between the faces of a wall.",
+      "search": [
+        "how thick the wall is",
+        "thickness of plastic",
+        "thin or thick wall"
+      ]
+    },
+    "043": {
+      "term": "Uniform wall (coring)",
+      "definition": "Removing bulk to keep wall thickness even.",
+      "search": [
+        "hollowing",
+        "same thickness everywhere",
+        "hollow out thick areas",
+        "avoid thick plastic"
+      ]
+    },
+    "044": {
+      "term": "Draw direction",
+      "definition": "The direction a mould half moves to release a part.",
+      "search": [
+        "pull direction",
+        "mold",
+        "which way the mold opens",
+        "direction to pull the part out",
+        "how the part leaves the mold"
+      ]
+    },
+    "045": {
+      "term": "Draft angle",
+      "definition": "A wall slope that helps a part release.",
+      "search": [
+        "mould draft",
+        "mold draft",
+        "slanted walls so the part comes out",
+        "slight slope for molding",
+        "angle on mold walls"
+      ]
+    },
+    "046": {
+      "term": "Undercut",
+      "definition": "A feature that blocks straight mould withdrawal.",
+      "search": [
+        "mold",
+        "part stuck in the mold",
+        "hook shape that blocks removal",
+        "overhang inside a mold"
+      ]
+    },
+    "047": {
+      "term": "Parting line",
+      "definition": "The seam where two mould halves meet.",
+      "search": [
+        "mould split line",
+        "mold",
+        "line around a plastic part",
+        "seam on molded plastic",
+        "where the mold halves join"
+      ]
+    },
+    "048": {
+      "term": "Gate",
+      "definition": "The inlet from a runner into a mould cavity.",
+      "search": [
+        "injection gate",
+        "mold",
+        "where plastic enters",
+        "small mark where plastic was injected",
+        "injection point",
+        "where plastic goes into the mould"
+      ]
+    },
+    "049": {
+      "term": "Runner",
+      "definition": "A channel feeding melt to one or more gates.",
+      "search": [
+        "channel for melted plastic",
+        "plastic branches like a model kit",
+        "frame around model kit parts"
+      ]
+    },
+    "050": {
+      "term": "Ejector pin",
+      "definition": "A rod that pushes a part out of a mould.",
+      "search": [
+        "knockout pin",
+        "mold",
+        "pin that pushes the part out",
+        "round marks on plastic",
+        "push out rod"
+      ]
+    },
+    "051": {
+      "term": "Core",
+      "definition": "A mould projection that forms an inner surface.",
+      "search": [
+        "mold",
+        "inner half of the mold",
+        "mold part that makes the hollow",
+        "male side of the mold"
+      ]
+    },
+    "052": {
+      "term": "Cavity",
+      "definition": "The hollow in a mould that shapes a part.",
+      "search": [
+        "mold",
+        "hollow half of the mold",
+        "empty space filled with plastic",
+        "female side of the mold"
+      ]
+    },
+    "053": {
+      "term": "Sink mark",
+      "definition": "A dent caused by shrinkage as plastic cools.",
+      "search": [
+        "shrinkage dent",
+        "dent in plastic over a rib",
+        "dimple on plastic surface",
+        "hollow spot on a molded part"
+      ]
+    },
+    "054": {
+      "term": "Warpage",
+      "definition": "Distortion from uneven shrinkage or stress.",
+      "search": [
+        "warp",
+        "bent after cooling",
+        "part is not flat",
+        "corners lifting",
+        "curled print"
+      ]
+    },
+    "055": {
+      "term": "Weld line",
+      "definition": "A seam where separate melt fronts meet.",
+      "search": [
+        "knit line",
+        "line where plastic flows meet",
+        "weak line behind a hole",
+        "visible line in plastic"
+      ]
+    },
+    "056": {
+      "term": "Short shot",
+      "definition": "An incomplete part caused by too little fill.",
+      "search": [
+        "underfill",
+        "incomplete plastic part",
+        "mold not filled",
+        "missing corner on molded part"
+      ]
+    },
+    "057": {
+      "term": "Snap fit",
+      "definition": "A joint that locks when a tab flexes and springs back.",
+      "search": [
+        "snap latch",
+        "clip",
+        "clips together without screws",
+        "plastic hook that clicks",
+        "click in connection",
+        "flexible tab",
+        "bends and locks"
+      ]
+    },
+    "058": {
+      "term": "Hinge",
+      "definition": "A joint that lets parts pivot about an axis.",
+      "search": [
+        "pivot",
+        "door joint",
+        "lets a lid open",
+        "swinging joint",
+        "parts that fold"
+      ]
+    },
+    "059": {
+      "term": "Insert moulding",
+      "definition": "Moulding plastic around a preplaced part.",
+      "search": [
+        "insert molding",
+        "metal nut molded into plastic",
+        "metal inside plastic",
+        "plastic molded around metal"
+      ]
+    },
+    "060": {
+      "term": "Mating surface",
+      "definition": "A face that meets another part in an assembly.",
+      "search": [
+        "where two parts touch",
+        "contact face",
+        "surfaces that meet",
+        "joining face of a case"
+      ]
+    },
+    "061": {
+      "term": "Satin texture (pear skin)",
+      "definition": "A fine, pebbled surface that scatters light.",
+      "search": [
+        "satin finish",
+        "fine grainy surface",
+        "slightly rough metal",
+        "frosted metal look",
+        "sandy texture"
+      ]
+    },
+    "062": {
+      "term": "Hairline finish",
+      "definition": "Fine parallel scratches made by abrasion.",
+      "search": [
+        "brushed finish",
+        "brushed metal",
+        "fine straight lines on metal",
+        "brushed aluminium look"
+      ]
+    },
+    "063": {
+      "term": "Mirror finish",
+      "definition": "A smooth surface that reflects a sharp image.",
+      "search": [
+        "mirror polish",
+        "polished like a mirror",
+        "shiny reflective metal",
+        "see yourself in it"
+      ]
+    },
+    "064": {
+      "term": "Matte finish",
+      "definition": "A low-sheen finish that diffuses light.",
+      "search": [
+        "matt finish",
+        "not shiny",
+        "dull surface",
+        "no reflections",
+        "flat paint look"
+      ]
+    },
+    "065": {
+      "term": "Gloss",
+      "definition": "How strongly a surface reflects light in one direction.",
+      "search": [
+        "shine",
+        "how shiny it is",
+        "shiny surface",
+        "light reflection"
+      ]
+    },
+    "066": {
+      "term": "Surface roughness",
+      "definition": "Small peaks and valleys on a surface.",
+      "search": [
+        "Ra",
+        "how rough it is",
+        "tiny peaks and valleys",
+        "smooth or rough",
+        "Ra value"
+      ]
+    },
+    "067": {
+      "term": "Burr",
+      "definition": "A raised sliver left along a cut edge.",
+      "search": [
+        "sharp edge",
+        "sharp leftover edge",
+        "rough edge after cutting",
+        "metal sliver after drilling"
+      ]
+    },
+    "068": {
+      "term": "Deburring",
+      "definition": "Removing sharp remnants of cutting.",
+      "search": [
+        "remove sharp edges",
+        "clean up after cutting",
+        "file the edges"
+      ]
+    },
+    "069": {
+      "term": "Abrasive blasting",
+      "definition": "Particles strike a surface to clean or texture it.",
+      "search": [
+        "sandblasting",
+        "grit blasting",
+        "shoot sand at metal",
+        "clean with sand",
+        "bead blasting"
+      ]
+    },
+    "070": {
+      "term": "Buffing",
+      "definition": "A soft wheel polishes a surface by rubbing.",
+      "search": [
+        "polishing",
+        "polish with a soft wheel",
+        "polishing wheel",
+        "make metal shine with cloth"
+      ]
+    },
+    "071": {
+      "term": "Painting",
+      "definition": "Applying liquid paint to form a protective film.",
+      "search": [
+        "spray paint",
+        "coat of paint",
+        "colour with liquid paint"
+      ]
+    },
+    "072": {
+      "term": "Powder coating",
+      "definition": "Dry powder fused into a continuous film.",
+      "search": [
+        "baked on powder",
+        "dry paint baked in oven",
+        "tough coating on metal frames"
+      ]
+    },
+    "073": {
+      "term": "Plating",
+      "definition": "A thin metal layer deposited on a part.",
+      "search": [
+        "electroplating",
+        "thin metal layer",
+        "chrome",
+        "nickel coating",
+        "covering with metal"
+      ]
+    },
+    "074": {
+      "term": "Anodising",
+      "definition": "Electrochemically growing an oxide layer.",
+      "search": [
+        "anodizing",
+        "coloured aluminium",
+        "hard layer on aluminium",
+        "aluminium coating"
+      ]
+    },
+    "075": {
+      "term": "Black oxide",
+      "definition": "A thin, black oxide film formed on steel.",
+      "search": [
+        "blackening",
+        "black steel screws",
+        "make steel black",
+        "blackened steel",
+        "gun bluing"
+      ]
+    },
+    "076": {
+      "term": "Masking",
+      "definition": "Covering areas to keep a finish off them.",
+      "search": [
+        "tape before painting",
+        "cover areas not to paint",
+        "protect from paint"
+      ]
+    },
+    "077": {
+      "term": "Coating thickness",
+      "definition": "The depth of a film above its substrate.",
+      "search": [
+        "how thick the paint is",
+        "layer thickness of paint",
+        "microns of plating"
+      ]
+    },
+    "078": {
+      "term": "Stamped marking",
+      "definition": "A die presses a mark into the material.",
+      "search": [
+        "letters pressed into metal",
+        "punched numbers",
+        "hammered letters",
+        "stamped serial number"
+      ]
+    },
+    "079": {
+      "term": "Screen printing",
+      "definition": "Ink passes through a patterned mesh.",
+      "search": [
+        "silk screen",
+        "print logo through a mesh",
+        "ink through a stencil",
+        "t-shirt printing"
+      ]
+    },
+    "080": {
+      "term": "Laser marking",
+      "definition": "A focused beam alters a surface to mark it.",
+      "search": [
+        "burn text with a laser",
+        "laser engraving",
+        "engraved with light"
+      ]
+    },
+    "081": {
+      "term": "Hex bolt",
+      "definition": "A bolt with six flats for a wrench.",
+      "search": [
+        "hex head bolt",
+        "bolt for a wrench",
+        "bolt with six sided head",
+        "ordinary bolt"
+      ]
+    },
+    "082": {
+      "term": "Socket head cap screw",
+      "definition": "A screw with a hex socket in a cylindrical head.",
+      "search": [
+        "allen bolt",
+        "allen screw",
+        "socket cap",
+        "hex socket",
+        "SHCS",
+        "allen key screw",
+        "screw with hex hole",
+        "hexagon hole in the head",
+        "M3 cap screw"
+      ]
+    },
+    "083": {
+      "term": "Countersunk screw",
+      "definition": "A screw with a tapered head that seats flush.",
+      "search": [
+        "flat head screw",
+        "cone shaped head",
+        "screw that sits flush"
+      ]
+    },
+    "084": {
+      "term": "Pan head screw",
+      "definition": "A screw with a low dome and flat underside.",
+      "search": [
+        "panhead",
+        "rounded head screw",
+        "low domed screw",
+        "screw head sits on top"
+      ]
+    },
+    "085": {
+      "term": "Set screw",
+      "definition": "A screw that bears on a part to lock it.",
+      "search": [
+        "grub screw",
+        "headless screw",
+        "tiny screw that holds a pulley",
+        "screw without head"
+      ]
+    },
+    "086": {
+      "term": "Self-tapping screw",
+      "definition": "A screw that makes its own mating thread.",
+      "search": [
+        "sheet metal screw",
+        "screw that cuts its own thread",
+        "screw for plastic",
+        "screw for sheet metal",
+        "pointed screw"
+      ]
+    },
+    "087": {
+      "term": "Stud bolt",
+      "definition": "A headless fastener threaded at both ends.",
+      "search": [
+        "stud",
+        "threaded rod",
+        "bolt with thread on both ends",
+        "rod without head"
+      ]
+    },
+    "088": {
+      "term": "Hex nut",
+      "definition": "A six-sided fastener with an internal thread.",
+      "search": [
+        "hexagon nut",
+        "six sided nut",
+        "goes on a bolt",
+        "threaded piece for a wrench"
+      ]
+    },
+    "089": {
+      "term": "Flat washer",
+      "definition": "A thin ring that spreads clamping force.",
+      "search": [
+        "plain washer",
+        "ring under a screw",
+        "flat ring",
+        "disc under a nut",
+        "spreads the pressure"
+      ]
+    },
+    "090": {
+      "term": "Spring lock washer",
+      "definition": "A split helical washer that flexes under load.",
+      "search": [
+        "split washer",
+        "lockwasher",
+        "split ring under a nut",
+        "washer that stops loosening",
+        "springy cut ring"
+      ]
+    },
+    "091": {
+      "term": "Thread pitch",
+      "definition": "Axial spacing between adjacent thread crests.",
+      "search": [
+        "screw pitch",
+        "distance between threads",
+        "how coarse the thread is",
+        "coarse or fine thread"
+      ]
+    },
+    "092": {
+      "term": "Effective thread depth",
+      "definition": "The usable length of full threads in a hole.",
+      "search": [
+        "how deep the screw goes",
+        "how far the thread goes in",
+        "usable thread"
+      ]
+    },
+    "093": {
+      "term": "Length under head",
+      "definition": "Distance from the underside of a head to the tip.",
+      "search": [
+        "how long the bolt is",
+        "screw length without the head",
+        "length of the screw"
+      ]
+    },
+    "094": {
+      "term": "Width across flats",
+      "definition": "Distance between opposite parallel flats.",
+      "search": [
+        "wrench size",
+        "which wrench size fits",
+        "width of the nut",
+        "distance between flat sides"
+      ]
+    },
+    "095": {
+      "term": "Bearing surface",
+      "definition": "The contact face that carries clamping load.",
+      "search": [
+        "underside of the screw head",
+        "where the bolt head presses",
+        "contact area under a head"
+      ]
+    },
+    "096": {
+      "term": "Tightening torque",
+      "definition": "Turning moment applied to tighten a fastener.",
+      "search": [
+        "how tight to screw",
+        "how hard to tighten a bolt",
+        "torque wrench value",
+        "Nm"
+      ]
+    },
+    "097": {
+      "term": "Dowel pin",
+      "definition": "A close-fitting pin that aligns parts.",
+      "search": [
+        "locating pin",
+        "pin for alignment",
+        "metal peg between two parts",
+        "keeps parts lined up"
+      ]
+    },
+    "098": {
+      "term": "Rivet",
+      "definition": "A pin upset at one end to hold layers together.",
+      "search": [
+        "pop rivet",
+        "permanent pin through sheets",
+        "joins sheet metal without screws"
+      ]
+    },
+    "099": {
+      "term": "Retaining ring",
+      "definition": "A ring seated in a groove to limit axial travel.",
+      "search": [
+        "circlip",
+        "snap ring",
+        "ring that holds a shaft",
+        "C clip in a groove",
+        "stops parts sliding off"
+      ]
+    },
+    "100": {
+      "term": "Cotter pin",
+      "definition": "A split pin bent after insertion to prevent loss.",
+      "search": [
+        "split pin",
+        "bent wire pin",
+        "pin with legs you bend",
+        "stops a nut coming off"
+      ]
+    },
+    "101": {
+      "term": "Sheet thickness",
+      "definition": "Distance between the two faces of a sheet.",
+      "search": [
+        "how thick the metal sheet is",
+        "gauge",
+        "metal thickness"
+      ]
+    },
+    "102": {
+      "term": "Blank",
+      "definition": "A piece cut to shape before forming.",
+      "search": [
+        "sheet blank",
+        "flat piece before bending",
+        "cut out sheet",
+        "raw sheet shape"
+      ]
+    },
+    "103": {
+      "term": "Flat pattern",
+      "definition": "The unfolded outline of a sheet metal part.",
+      "search": [
+        "unfold",
+        "unfolded shape",
+        "flat drawing of a bent part",
+        "template like a paper box"
+      ]
+    },
+    "104": {
+      "term": "Bend line",
+      "definition": "A line marking where a sheet will fold.",
+      "search": [
+        "where to fold",
+        "line for folding metal",
+        "fold mark"
+      ]
+    },
+    "105": {
+      "term": "Inside bend radius",
+      "definition": "The radius on the concave side of a bend.",
+      "search": [
+        "how tight the bend is",
+        "curve inside a bent sheet",
+        "bend roundness"
+      ]
+    },
+    "106": {
+      "term": "Bend relief",
+      "definition": "A cut that limits tearing at the end of a bend.",
+      "search": [
+        "small cut so the metal does not tear",
+        "notch at the end of a bend",
+        "slit next to a bend"
+      ]
+    },
+    "107": {
+      "term": "L-bend",
+      "definition": "One right-angle bend in a sheet.",
+      "search": [
+        "sheet bent once",
+        "90 degree bend",
+        "folded into an angle"
+      ]
+    },
+    "108": {
+      "term": "U-bend (channel)",
+      "definition": "Two bends that turn both sides the same way.",
+      "search": [
+        "sheet bent into a trough",
+        "two bends same way",
+        "three sided shape"
+      ]
+    },
+    "109": {
+      "term": "Z-bend (offset)",
+      "definition": "Opposite bends that offset parallel faces.",
+      "search": [
+        "joggle",
+        "sheet with a step",
+        "two opposite bends",
+        "offset sheet"
+      ]
+    },
+    "110": {
+      "term": "Hem",
+      "definition": "A folded edge that hides the cut and adds stiffness.",
+      "search": [
+        "folded edge",
+        "folded over edge",
+        "sheet edge folded back",
+        "safe rounded sheet edge"
+      ]
+    },
+    "111": {
+      "term": "Extruded hole (burring)",
+      "definition": "A formed collar that extends the wall of a hole.",
+      "search": [
+        "hole flange",
+        "hole with a raised rim",
+        "collar pulled out of sheet",
+        "more thread in thin sheet"
+      ]
+    },
+    "112": {
+      "term": "Bead",
+      "definition": "A narrow raised ridge that stiffens sheet metal.",
+      "search": [
+        "stiffening rib",
+        "long bump in sheet metal",
+        "pressed ridge for stiffness",
+        "ridge like on a jerrycan"
+      ]
+    },
+    "113": {
+      "term": "Emboss",
+      "definition": "A local shape pressed into a sheet.",
+      "search": [
+        "raised shape pressed in sheet",
+        "bump pressed from behind",
+        "pressed logo"
+      ]
+    },
+    "114": {
+      "term": "Deep drawing",
+      "definition": "Drawing sheet into a die to form a deep cup.",
+      "search": [
+        "cup from a flat sheet",
+        "pressing a pot shape",
+        "metal can shape"
+      ]
+    },
+    "115": {
+      "term": "Louver",
+      "definition": "A slit with a raised lip that directs airflow.",
+      "search": [
+        "louvre",
+        "vent",
+        "air slits in sheet metal",
+        "ventilation slots",
+        "vent openings with flaps"
+      ]
+    },
+    "116": {
+      "term": "Butt joint",
+      "definition": "A joint between edges in the same plane.",
+      "search": [
+        "butt weld",
+        "end to end joint",
+        "edges side by side",
+        "joined flush in one plane"
+      ]
+    },
+    "117": {
+      "term": "Lap joint",
+      "definition": "A joint where one sheet overlaps another.",
+      "search": [
+        "overlap joint",
+        "overlapping plates",
+        "one sheet on top of another"
+      ]
+    },
+    "118": {
+      "term": "Fillet weld",
+      "definition": "A roughly triangular weld between angled faces.",
+      "search": [
+        "weld in a corner",
+        "triangle shaped weld",
+        "joining a T with welding"
+      ]
+    },
+    "119": {
+      "term": "Spot weld",
+      "definition": "A local weld nugget joining overlapping sheets.",
+      "search": [
+        "resistance welding",
+        "welded dots",
+        "welding points on car body",
+        "small round welds"
+      ]
+    },
+    "120": {
+      "term": "Continuous weld",
+      "definition": "A weld that runs without gaps along a seam.",
+      "search": [
+        "seam weld",
+        "weld without gaps",
+        "long unbroken weld",
+        "sealed weld"
+      ]
+    },
+    "121": {
+      "term": "Shaft",
+      "definition": "A rotating member that carries torque or parts.",
+      "search": [
+        "spinning rod",
+        "round bar that turns",
+        "axle",
+        "motor rod"
+      ]
+    },
+    "122": {
+      "term": "Shaft shoulder",
+      "definition": "A change in diameter that locates a part axially.",
+      "search": [
+        "step on a shaft",
+        "thicker part of a shaft",
+        "stops the bearing on the shaft"
+      ]
+    },
+    "123": {
+      "term": "Hub",
+      "definition": "The centre of a wheel that fits on a shaft.",
+      "search": [
+        "center",
+        "middle of a wheel",
+        "centre of a gear",
+        "part of the wheel on the axle"
+      ]
+    },
+    "124": {
+      "term": "Parallel key",
+      "definition": "A rectangular bar that transmits shaft torque.",
+      "search": [
+        "shaft key",
+        "machine key",
+        "small bar between shaft and gear",
+        "stops the gear slipping",
+        "metal block in the shaft slot"
+      ]
+    },
+    "125": {
+      "term": "Spline",
+      "definition": "A series of teeth that couple a shaft to a hub.",
+      "search": [
+        "splined shaft",
+        "shaft with ridges",
+        "grooved shaft",
+        "toothed shaft",
+        "shaft with many keys"
+      ]
+    },
+    "126": {
+      "term": "Coupling",
+      "definition": "A connector that transfers torque between shafts.",
+      "search": [
+        "shaft coupler",
+        "connects two shafts",
+        "join motor to a screw",
+        "motor shaft connector"
+      ]
+    },
+    "127": {
+      "term": "Ball bearing",
+      "definition": "Balls roll between races to support a shaft.",
+      "search": [
+        "rolling bearing",
+        "ring with balls inside",
+        "spins smoothly",
+        "skateboard wheel bearing",
+        "608"
+      ]
+    },
+    "128": {
+      "term": "Roller bearing",
+      "definition": "Rollers carry load between bearing races.",
+      "search": [
+        "cylindrical roller",
+        "ring with cylinders inside",
+        "bearing for heavy loads",
+        "cylinders instead of balls"
+      ]
+    },
+    "129": {
+      "term": "Plain bearing",
+      "definition": "A sliding surface that supports a moving shaft.",
+      "search": [
+        "bushing",
+        "bush",
+        "sleeve bearing",
+        "journal bearing",
+        "brass tube around a shaft",
+        "bearing without balls"
+      ]
+    },
+    "130": {
+      "term": "Linear guide",
+      "definition": "A rail and carriage that guide straight motion.",
+      "search": [
+        "linear rail",
+        "rail with a sliding block",
+        "slide in a straight line",
+        "3D printer rail",
+        "sliding carriage"
+      ]
+    },
+    "131": {
+      "term": "Ball screw",
+      "definition": "Balls roll in a helix to convert rotation to travel.",
+      "search": [
+        "ballscrew",
+        "screw with balls in the nut",
+        "CNC axis screw",
+        "turns rotation into linear motion",
+        "precise lead screw"
+      ]
+    },
+    "132": {
+      "term": "Spur gear",
+      "definition": "A gear with teeth parallel to its axis.",
+      "search": [
+        "straight cut gear",
+        "cog",
+        "normal gear",
+        "simple toothed wheel",
+        "gear with straight teeth"
+      ]
+    },
+    "133": {
+      "term": "Helical gear",
+      "definition": "A gear with teeth that follow a helix.",
+      "search": [
+        "gear with slanted teeth",
+        "angled teeth",
+        "quiet gear"
+      ]
+    },
+    "134": {
+      "term": "Bevel gear",
+      "definition": "A conical gear for shafts that meet at an angle.",
+      "search": [
+        "cone shaped gear",
+        "gears at 90 degrees",
+        "turn the corner with gears"
+      ]
+    },
+    "135": {
+      "term": "Rack and pinion",
+      "definition": "A gear and toothed bar that convert spin to travel.",
+      "search": [
+        "rack gear",
+        "gear on a toothed bar",
+        "straight gear",
+        "toothed rail",
+        "steering mechanism"
+      ]
+    },
+    "136": {
+      "term": "Pulley",
+      "definition": "A grooved wheel that carries a belt or rope.",
+      "search": [
+        "wheel for a belt",
+        "wheel with a groove",
+        "wheel for a rope"
+      ]
+    },
+    "137": {
+      "term": "Timing belt",
+      "definition": "A toothed belt that keeps shafts in step.",
+      "search": [
+        "toothed belt",
+        "belt with teeth",
+        "toothed rubber belt",
+        "3D printer belt",
+        "GT2"
+      ]
+    },
+    "138": {
+      "term": "Sprocket",
+      "definition": "A wheel with teeth that engage a chain.",
+      "search": [
+        "chain wheel",
+        "bicycle chain wheel",
+        "gear for a chain",
+        "bike cog"
+      ]
+    },
+    "139": {
+      "term": "Module",
+      "definition": "Pitch diameter divided by tooth count.",
+      "search": [
+        "size of gear teeth",
+        "how big the teeth are",
+        "gear tooth size"
+      ]
+    },
+    "140": {
+      "term": "Backlash",
+      "definition": "Play between tooth flanks as drive reverses.",
+      "search": [
+        "gear play",
+        "loose gears",
+        "play between gears",
+        "wiggle in gears",
+        "slack",
+        "slop in gears"
+      ]
+    },
+    "141": {
+      "term": "Diameter",
+      "definition": "A span across a circle through its centre.",
+      "search": [
+        "center",
+        "how wide the circle is",
+        "width of a round hole",
+        "across the circle"
+      ]
+    },
+    "142": {
+      "term": "Radius",
+      "definition": "Distance from the centre to the circumference.",
+      "search": [
+        "center",
+        "half of the diameter",
+        "from the middle to the edge",
+        "half the circle width"
+      ]
+    },
+    "143": {
+      "term": "Pitch (spacing)",
+      "definition": "Distance between successive like features.",
+      "search": [
+        "spacing",
+        "distance between holes",
+        "spacing of repeated holes",
+        "regular spacing"
+      ]
+    },
+    "144": {
+      "term": "PCD (pitch circle diameter)",
+      "definition": "Diameter of the circle through hole centres.",
+      "search": [
+        "bolt circle",
+        "BCD",
+        "center",
+        "holes in a circle",
+        "screw holes around a centre",
+        "circle of bolts",
+        "bolt pattern"
+      ]
+    },
+    "145": {
+      "term": "Centre distance",
+      "definition": "The distance between two axes or centres.",
+      "search": [
+        "center distance",
+        "distance between two shafts",
+        "how far apart the gears are",
+        "middle to middle"
+      ]
+    },
+    "146": {
+      "term": "Edge distance",
+      "definition": "Distance from a hole centre to a specified edge.",
+      "search": [
+        "center",
+        "how close a hole is to the edge",
+        "hole too near the edge",
+        "margin around a hole"
+      ]
+    },
+    "147": {
+      "term": "Dimensional tolerance",
+      "definition": "The difference between size limits.",
+      "search": [
+        "allowed size error",
+        "how precise the part must be",
+        "plus minus",
+        "acceptable deviation"
+      ]
+    },
+    "148": {
+      "term": "Unilateral tolerance",
+      "definition": "Size variation allowed on one side of nominal.",
+      "search": [
+        "only bigger never smaller",
+        "plus only tolerance",
+        "error allowed in one direction"
+      ]
+    },
+    "149": {
+      "term": "Datum",
+      "definition": "An ideal reference for locating or orienting parts.",
+      "search": [
+        "reference plane",
+        "reference surface",
+        "measure from here",
+        "starting plane for dimensions",
+        "base surface"
+      ]
+    },
+    "150": {
+      "term": "Straightness",
+      "definition": "How far a line departs from a straight path.",
+      "search": [
+        "is the line straight",
+        "how straight an edge is",
+        "bent rod check"
+      ]
+    },
+    "151": {
+      "term": "Flatness",
+      "definition": "How far a surface departs from a single plane.",
+      "search": [
+        "is the surface flat",
+        "wavy surface",
+        "how flat a plate is"
+      ]
+    },
+    "152": {
+      "term": "Circularity",
+      "definition": "How far a round section departs from a circle.",
+      "search": [
+        "roundness",
+        "is it perfectly round",
+        "out of round",
+        "oval instead of round",
+        "how round it is",
+        "how round a cylinder is"
+      ]
+    },
+    "153": {
+      "term": "Parallelism",
+      "definition": "How closely a feature runs parallel to a datum.",
+      "search": [
+        "two surfaces the same distance apart",
+        "are the faces level with each other",
+        "not tilted to the base"
+      ]
+    },
+    "154": {
+      "term": "Perpendicularity",
+      "definition": "How closely a feature sits at 90° to a datum.",
+      "search": [
+        "squareness",
+        "is it at a right angle",
+        "square to the base",
+        "leaning wall",
+        "90 degrees to the surface"
+      ]
+    },
+    "155": {
+      "term": "Position",
+      "definition": "How far a feature sits from its specified location.",
+      "search": [
+        "hole in the wrong place",
+        "how far off the hole is",
+        "is the hole where it should be"
+      ]
+    },
+    "156": {
+      "term": "Clearance (gap)",
+      "definition": "Free space between two surfaces.",
+      "search": [
+        "space",
+        "gap between parts",
+        "space so parts do not touch",
+        "room to move"
+      ]
+    },
+    "157": {
+      "term": "Interference (clash)",
+      "definition": "Parts occupy some of the same space.",
+      "search": [
+        "collision",
+        "overlap",
+        "parts overlap",
+        "parts run into each other",
+        "two parts in the same place"
+      ]
+    },
+    "158": {
+      "term": "Clearance fit",
+      "definition": "The shaft can never be larger than the bore.",
+      "search": [
+        "slip fit",
+        "running fit",
+        "loose fit",
+        "slides in easily",
+        "shaft turns freely in the hole",
+        "sliding fit"
+      ]
+    },
+    "159": {
+      "term": "Transition fit",
+      "definition": "Actual sizes can give a gap or a press fit.",
+      "search": [
+        "push fit",
+        "might be loose or tight",
+        "snug fit",
+        "light tap to assemble",
+        "between loose and tight"
+      ]
+    },
+    "160": {
+      "term": "Interference fit",
+      "definition": "The shaft is never smaller than the bore.",
+      "search": [
+        "press fit",
+        "shrink fit",
+        "force fit",
+        "hammer it in",
+        "very tight fit",
+        "shaft bigger than the hole",
+        "stays without glue"
+      ]
+    }
+  }
+}

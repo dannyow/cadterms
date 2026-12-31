@@ -1,0 +1,1695 @@
+{
+  "ui": {
+    "language": "Polski",
+    "flag": "pl",
+    "title": "Słownik konstruktora",
+    "description": "{count} pojęć z konstrukcji maszyn z ilustracjami, definicjami, interaktywnymi modelami 3D i plikami STL.",
+    "search": "Szukaj w {count} hasłach",
+    "filter": "Dział",
+    "all": "Wszystkie działy",
+    "languages": "Język",
+    "results": "Wyniki",
+    "none": "Brak wyników",
+    "clear": "Wyczyść filtry",
+    "close": "Zamknij",
+    "previous": "Poprzednie pojęcie",
+    "next": "Następne pojęcie",
+    "reset": "Resetuj widok",
+    "download": "Pobierz STL",
+    "model": "Model 3D",
+    "still": "Widok statyczny. Przeglądarka 3D jest niedostępna.",
+    "finish": "Plik STL zawiera tylko geometrię. Nie zapisuje połysku.",
+    "poster": "Pobierz plakat",
+    "feature": "To, co nazywa termin",
+    "clash": "Kolizja",
+    "missing": "Nie znaleziono strony",
+    "home": "Wszystkie pojęcia",
+    "english": "Nazwa angielska",
+    "theme": "Wygląd",
+    "light": "Jasny",
+    "dark": "Ciemny",
+    "system": "Systemowy",
+    "credit": "Autor: Daniel Owsianski (@dannyow). Na podstawie pomysłu i listy pojęć z [japońskiej planszy] (autor: Atsuya Suzuki, @a28szk, Things, Inc.)."
+  },
+  "sections": {
+    "01": "Kształty i elementy montażowe",
+    "02": "Otwory i rowki",
+    "03": "Tworzywa sztuczne i obudowy",
+    "04": "Powierzchnie i wykończenia",
+    "05": "Gwinty i elementy złączne",
+    "06": "Blacha i łączenie części",
+    "07": "Łożyska i napędy",
+    "08": "Wymiary i tolerancje"
+  },
+  "labels": {
+    "045": "α",
+    "074": "Al",
+    "075": "Fe",
+    "077": "t",
+    "091": "P",
+    "093": "L",
+    "094": "S",
+    "101": "t",
+    "139": "d / 18",
+    "141": "Ø",
+    "142": "R",
+    "143": "P",
+    "144": "PCD",
+    "147": "50 ±0,1",
+    "148": "50 +0,2 / 0",
+    "149": "A",
+    "153": "A",
+    "154": "A",
+    "158": "wał < otwór",
+    "159": "wał ≈ otwór",
+    "160": "wał > otwór"
+  },
+  "terms": {
+    "001": {
+      "term": "Wspornik",
+      "definition": "Element do mocowania jednej części do drugiej.",
+      "search": [
+        "kątownik",
+        "uchwyt",
+        "uchwyt w kształcie litery L",
+        "podpórka do przykręcenia"
+      ]
+    },
+    "002": {
+      "term": "Płyta podstawy",
+      "definition": "Stanowi podstawę do montażu urządzenia.",
+      "search": [
+        "płyta montażowa",
+        "podstawa",
+        "płyta pod maszynę",
+        "dolna płyta z otworami"
+      ]
+    },
+    "003": {
+      "term": "Kołnierz",
+      "definition": "Obrzeże do łączenia rury lub wału z inną częścią.",
+      "search": [
+        "flansza",
+        "okrągła płyta ze śrubami",
+        "kołnierz na końcu rury",
+        "tarcza do łączenia rur"
+      ]
+    },
+    "004": {
+      "term": "Węzłówka",
+      "definition": "Trójkątna blacha usztywniająca połączenie.",
+      "search": [
+        "blacha węzłowa",
+        "zastrzał",
+        "trójkąt wzmacniający narożnik",
+        "trójkątne wzmocnienie",
+        "wzmocnienie kąta"
+      ]
+    },
+    "005": {
+      "term": "Żebro",
+      "definition": "Cienka ścianka usztywniająca ścianę lub płytę.",
+      "search": [
+        "żebro usztywniające",
+        "wzmocnienie",
+        "cienka ścianka wzmacniająca",
+        "usztywnienie w środku obudowy",
+        "płetwa wzmacniająca"
+      ]
+    },
+    "006": {
+      "term": "Nadlew",
+      "definition": "Miejscowe zgrubienie pod otwór lub łącznik.",
+      "search": [
+        "występ",
+        "kominek",
+        "słupek pod wkręt",
+        "wypukłość wokół otworu",
+        "walec na śrubę",
+        "kołek z otworem w obudowie"
+      ]
+    },
+    "007": {
+      "term": "Tuleja dystansowa",
+      "definition": "Utrzymuje stały odstęp między częściami.",
+      "search": [
+        "dystans",
+        "słupek dystansowy",
+        "słupek między płytami",
+        "rurka dystansowa",
+        "utrzymuje odstęp"
+      ]
+    },
+    "008": {
+      "term": "Podkładka regulacyjna",
+      "definition": "Cienka przekładka do ustawiania wysokości lub luzu.",
+      "search": [
+        "podkładka dystansowa",
+        "podkładka kalibrowana",
+        "cienka blaszka do wyrównania",
+        "cienka podkładka na szczelinę",
+        "blaszka pod nogę"
+      ]
+    },
+    "009": {
+      "term": "Łącznik (cięgno)",
+      "definition": "Płaskownik lub pręt łączący i usztywniający dwa punkty.",
+      "search": [
+        "rozpórka",
+        "zastrzał",
+        "ściąg",
+        "płaskownik z otworami na końcach",
+        "ramię łączące dwa punkty",
+        "listwa łącząca"
+      ]
+    },
+    "010": {
+      "term": "Ścisk",
+      "definition": "Przytrzymuje części przez docisk.",
+      "search": [
+        "zacisk",
+        "ścisk stolarski",
+        "trzyma detal",
+        "zacisk śrubowy",
+        "dociska części"
+      ]
+    },
+    "011": {
+      "term": "Stopień",
+      "definition": "Skokowa zmiana wysokości powierzchni.",
+      "search": [
+        "uskok",
+        "nagła zmiana wysokości",
+        "schodek",
+        "dwa poziomy"
+      ]
+    },
+    "012": {
+      "term": "Zbieżność",
+      "definition": "Stopniowa zmiana szerokości lub średnicy.",
+      "search": [
+        "stożek",
+        "zwężenie",
+        "zwęża się",
+        "stożkowy kształt",
+        "coraz cieńszy wał",
+        "wałek zwężający się ku końcowi"
+      ]
+    },
+    "013": {
+      "term": "Faza",
+      "definition": "Płaskie ścięcie ostrej krawędzi.",
+      "search": [
+        "fazowanie",
+        "ukos",
+        "ścięta krawędź",
+        "ścięty róg",
+        "krawędź pod kątem 45 stopni"
+      ]
+    },
+    "014": {
+      "term": "Zaokrąglenie zewnętrzne",
+      "definition": "Wypukły łuk łagodzący krawędź zewnętrzną.",
+      "search": [
+        "promień zewnętrzny",
+        "zaokrąglony róg",
+        "zaokrąglona krawędź",
+        "zaokrąglenie na zewnątrz"
+      ]
+    },
+    "015": {
+      "term": "Zaokrąglenie wewnętrzne",
+      "definition": "Wklęsły łuk łączący dwie powierzchnie.",
+      "search": [
+        "promień wewnętrzny",
+        "wyokrąglenie",
+        "zaokrąglony wewnętrzny róg",
+        "łagodne przejście między ścianami",
+        "zaokrąglenie w środku"
+      ]
+    },
+    "016": {
+      "term": "Podcięcie obróbkowe",
+      "definition": "Wgłębienie na wybieg narzędzia lub miejsce dla drugiej części.",
+      "search": [
+        "wybieg",
+        "rowek w narożniku",
+        "wybranie, żeby część przylegała",
+        "miejsce na narzędzie",
+        "małe wycięcie w rogu"
+      ]
+    },
+    "017": {
+      "term": "Wycięcie",
+      "definition": "Wcięcie od strony krawędzi części.",
+      "search": [
+        "karb",
+        "wcięcie",
+        "nacięcie na krawędzi",
+        "wycięty kawałek z boku",
+        "szczerba w brzegu"
+      ]
+    },
+    "018": {
+      "term": "Kieszeń",
+      "definition": "Wgłębienie z dnem i ściankami dookoła.",
+      "search": [
+        "gniazdo",
+        "wybrane zagłębienie",
+        "wgłębienie z dnem",
+        "wyfrezowana wnęka"
+      ]
+    },
+    "019": {
+      "term": "Otwór odciążający",
+      "definition": "Wycięcie zmniejszające masę części.",
+      "search": [
+        "ażur",
+        "otwory zmniejszające wagę",
+        "wycięcia, żeby było lżej",
+        "okna w płycie"
+      ]
+    },
+    "020": {
+      "term": "Radełkowanie",
+      "definition": "Układ wypukłości poprawiający chwyt.",
+      "search": [
+        "moletowanie",
+        "radełko",
+        "chropowaty wzór na pokrętle",
+        "rowki dla lepszego chwytu",
+        "antypoślizgowa faktura"
+      ]
+    },
+    "021": {
+      "term": "Otwór przelotowy",
+      "definition": "Przechodzi na drugą stronę materiału.",
+      "search": [
+        "przelot",
+        "otwór na wylot",
+        "dziura przez całą część",
+        "przechodzi na drugą stronę"
+      ]
+    },
+    "022": {
+      "term": "Otwór nieprzelotowy",
+      "definition": "Kończy się wewnątrz materiału.",
+      "search": [
+        "otwór ślepy",
+        "otwór z dnem",
+        "dziura nie na wylot",
+        "otwór który się kończy w środku"
+      ]
+    },
+    "023": {
+      "term": "Otwór stopniowany",
+      "definition": "Ma co najmniej dwie różne średnice.",
+      "search": [
+        "otwór schodkowy",
+        "otwór o dwóch średnicach",
+        "najpierw szeroki potem wąski",
+        "szerszy u góry"
+      ]
+    },
+    "024": {
+      "term": "Pogłębienie walcowe",
+      "definition": "Gniazdo z płaskim dnem pod łeb śruby lub wkrętu.",
+      "search": [
+        "pogłębienie cylindryczne",
+        "otwór na łeb śruby",
+        "schowany łeb śruby",
+        "płaskie zagłębienie na łeb"
+      ]
+    },
+    "025": {
+      "term": "Pogłębienie stożkowe",
+      "definition": "Stożkowe gniazdo pod łeb wpuszczany.",
+      "search": [
+        "frez pod łeb",
+        "stożkowe zagłębienie na łeb wkręta",
+        "wkręt równo z powierzchnią",
+        "otwór na łeb stożkowy"
+      ]
+    },
+    "026": {
+      "term": "Otwór przejściowy",
+      "definition": "Pozwala na swobodne przejście śruby.",
+      "search": [
+        "otwór pod śrubę",
+        "otwór luzowy",
+        "otwór przelotowy pod śrubę",
+        "otwór trochę większy od śruby",
+        "śruba przechodzi luźno",
+        "otwór bez gwintu"
+      ]
+    },
+    "027": {
+      "term": "Otwór gwintowany",
+      "definition": "Otwór z gwintem wewnętrznym.",
+      "search": [
+        "gwint",
+        "otwór z gwintem w środku",
+        "dziura na wkręcenie śruby",
+        "nagwintowany otwór"
+      ]
+    },
+    "028": {
+      "term": "Otwór wstępny",
+      "definition": "Mniejszy otwór przed wierceniem, gwintowaniem lub rozwiercaniem.",
+      "search": [
+        "otwór pilotujący",
+        "mały otwór na początek",
+        "najpierw wiercę mniejszy otwór",
+        "otwór prowadzący"
+      ]
+    },
+    "029": {
+      "term": "Otwór rozwiercany",
+      "definition": "Rozwiertak nadaje mu dokładny wymiar i gładkość.",
+      "search": [
+        "rozwiercanie",
+        "bardzo dokładny otwór",
+        "gładki otwór na wymiar",
+        "precyzyjny otwór pod kołek"
+      ]
+    },
+    "030": {
+      "term": "Otwór podłużny",
+      "definition": "Umożliwia regulację wzdłuż prostej.",
+      "search": [
+        "fasolka",
+        "otwór fasolkowy",
+        "podłużny otwór",
+        "wydłużona dziura do regulacji",
+        "śruba może się przesuwać"
+      ]
+    },
+    "031": {
+      "term": "Otwór łukowy",
+      "definition": "Pozwala regulować położenie wokół osi obrotu.",
+      "search": [
+        "fasolka łukowa",
+        "zakrzywiony otwór",
+        "otwór jak banan",
+        "regulacja kąta"
+      ]
+    },
+    "032": {
+      "term": "Otwór kwadratowy",
+      "definition": "Ma cztery równe boki i kąty proste.",
+      "search": [
+        "kwadratowa dziura",
+        "otwór z rogami",
+        "otwór o czterech bokach"
+      ]
+    },
+    "033": {
+      "term": "Otwór kształtowy",
+      "definition": "Ma zarys dopasowany do konkretnej części.",
+      "search": [
+        "otwór profilowy",
+        "otwór w kształcie D",
+        "nieokrągła dziura",
+        "otwór o nietypowym kształcie"
+      ]
+    },
+    "034": {
+      "term": "Otwór poprzeczny",
+      "definition": "Wiercony w poprzek osi części.",
+      "search": [
+        "otwór w boku wałka",
+        "dziura w poprzek",
+        "otwór z boku walca"
+      ]
+    },
+    "035": {
+      "term": "Otwory przecinające się",
+      "definition": "Łączą się wewnątrz części.",
+      "search": [
+        "otwory łączą się w środku",
+        "dwa otwory na krzyż",
+        "spotykające się dziury"
+      ]
+    },
+    "036": {
+      "term": "Rowek wpustowy",
+      "definition": "Miejsce na wpust łączący wał z piastą.",
+      "search": [
+        "rowek na wpust",
+        "rowek w wale",
+        "rowek żeby koło się nie ślizgało",
+        "podłużne nacięcie na wale"
+      ]
+    },
+    "037": {
+      "term": "Rowek pierścieniowy",
+      "definition": "Biegnie po okręgu wokół osi.",
+      "search": [
+        "rowek obwodowy",
+        "rowek na oring",
+        "okrągły rowek",
+        "rowek dookoła wału"
+      ]
+    },
+    "038": {
+      "term": "Rowek teowy",
+      "definition": "Jego krawędzie przytrzymują łeb śruby.",
+      "search": [
+        "rowek T",
+        "rowek jak w profilu aluminiowym",
+        "rowek na łeb śruby",
+        "prowadnica w kształcie T"
+      ]
+    },
+    "039": {
+      "term": "Rowek na jaskółczy ogon",
+      "definition": "Skośne boki zabezpieczają suwak przed wysunięciem w górę.",
+      "search": [
+        "jaskółczy ogon",
+        "rowek jaskółczy",
+        "rowek trapezowy",
+        "rowek szerszy na dole",
+        "trapezowy rowek",
+        "wsuwane połączenie"
+      ]
+    },
+    "040": {
+      "term": "Rowek pryzmowy",
+      "definition": "Skośne ścianki centrują pręt.",
+      "search": [
+        "rowek V",
+        "rowek w kształcie V",
+        "rowek na okrągły pręt",
+        "klinowy rowek"
+      ]
+    },
+    "041": {
+      "term": "Faktura z formy",
+      "definition": "Wzór odwzorowany z powierzchni formy.",
+      "search": [
+        "tekstura",
+        "ziarno",
+        "plastik jak skóra",
+        "chropowata faktura obudowy",
+        "wzór na plastiku"
+      ]
+    },
+    "042": {
+      "term": "Grubość ścianki",
+      "definition": "Odległość między powierzchniami ścianki.",
+      "search": [
+        "jak gruba jest ścianka",
+        "grubość plastiku",
+        "grubość obudowy"
+      ]
+    },
+    "043": {
+      "term": "Stała grubość ścianki",
+      "definition": "Usunięcie nadmiaru materiału wyrównuje grubość ścianek.",
+      "search": [
+        "wydrążenie",
+        "wybranie",
+        "wszędzie taka sama grubość",
+        "wydrążenie grubych miejsc",
+        "bez grubych miejsc w plastiku"
+      ]
+    },
+    "044": {
+      "term": "Kierunek otwierania formy",
+      "definition": "Kierunek ruchu części formy przy uwalnianiu wypraski.",
+      "search": [
+        "kierunek rozformowania",
+        "w którą stronę otwiera się forma",
+        "kierunek wyjmowania części",
+        "jak wyjąć część z formy"
+      ]
+    },
+    "045": {
+      "term": "Pochylenie technologiczne",
+      "definition": "Nachylenie ścianki ułatwiające wyjęcie wypraski.",
+      "search": [
+        "pochylenie formierskie",
+        "kąt pochylenia",
+        "pochylone ścianki żeby wyjąć część",
+        "lekki skos w formie",
+        "kąt ścianek formy"
+      ]
+    },
+    "046": {
+      "term": "Podcięcie",
+      "definition": "Utrudnia wyjęcie wypraski w kierunku otwierania formy.",
+      "search": [
+        "część nie wychodzi z formy",
+        "zaczep blokujący wyjęcie",
+        "podcięty kształt"
+      ]
+    },
+    "047": {
+      "term": "Linia podziału formy",
+      "definition": "Ślad styku dwóch połówek formy.",
+      "search": [
+        "szew",
+        "linia na plastiku",
+        "szew po formie",
+        "ślad po połączeniu formy"
+      ]
+    },
+    "048": {
+      "term": "Przewężka",
+      "definition": "Wlot z kanału doprowadzającego do gniazda formy.",
+      "search": [
+        "wlew",
+        "miejsce wtrysku",
+        "gdzie wpływa plastik",
+        "ślad po wtrysku"
+      ]
+    },
+    "049": {
+      "term": "Kanał doprowadzający",
+      "definition": "Prowadzi stopione tworzywo do przewężek.",
+      "search": [
+        "kanał wlewowy",
+        "kanał na płynny plastik",
+        "ramka jak w modelach do sklejania",
+        "patyczki z plastiku"
+      ]
+    },
+    "050": {
+      "term": "Wypychacz trzpieniowy",
+      "definition": "Trzpień wypychający wypraskę z formy.",
+      "search": [
+        "wypychacz",
+        "kołek wypychający część",
+        "okrągłe ślady na plastiku",
+        "wypycha z formy"
+      ]
+    },
+    "051": {
+      "term": "Rdzeń",
+      "definition": "Występ formy kształtujący powierzchnię wewnętrzną.",
+      "search": [
+        "stempel",
+        "wewnętrzna część formy",
+        "część formy robiąca wnętrze",
+        "męska połówka formy"
+      ]
+    },
+    "052": {
+      "term": "Gniazdo formujące",
+      "definition": "Wnęka formy nadająca kształt wyprasce.",
+      "search": [
+        "gniazdo formy",
+        "puste miejsce na plastik",
+        "żeńska połówka formy",
+        "wnętrze formy"
+      ]
+    },
+    "053": {
+      "term": "Zapadnięcie",
+      "definition": "Wgłębienie po skurczu stygnącego tworzywa.",
+      "search": [
+        "zapadlisko",
+        "wgłębienie na plastiku",
+        "dołek na powierzchni",
+        "zapadnięte miejsce"
+      ]
+    },
+    "054": {
+      "term": "Wypaczenie",
+      "definition": "Odkształcenie wskutek nierównego skurczu lub naprężeń.",
+      "search": [
+        "zwichrowanie",
+        "wygięta część",
+        "odkształcenie po ostygnięciu",
+        "podwinięte rogi wydruku"
+      ]
+    },
+    "055": {
+      "term": "Linia łączenia strug",
+      "definition": "Ślad zetknięcia się frontów płynącego tworzywa.",
+      "search": [
+        "linia zgrzewu",
+        "linia gdzie spotyka się plastik",
+        "słabe miejsce za otworem",
+        "ślad łączenia strug"
+      ]
+    },
+    "056": {
+      "term": "Niedolew",
+      "definition": "Niepełna wypraska z powodu niewypełnienia gniazda.",
+      "search": [
+        "niedotrysk",
+        "niepełna część z plastiku",
+        "forma się nie wypełniła",
+        "brakujący kawałek odlewu"
+      ]
+    },
+    "057": {
+      "term": "Połączenie zatrzaskowe",
+      "definition": "Zaczep ugina się i wraca na miejsce, blokując złącze.",
+      "search": [
+        "zatrzask",
+        "zaczep na klik",
+        "łączenie bez śrub",
+        "zatrzask z plastiku",
+        "sprężysty haczyk"
+      ]
+    },
+    "058": {
+      "term": "Zawias",
+      "definition": "Pozwala częściom obracać się wokół wspólnej osi.",
+      "search": [
+        "przegub",
+        "zawias do drzwi",
+        "otwieranie klapki",
+        "obracające się połączenie"
+      ]
+    },
+    "059": {
+      "term": "Obtrysk wkładki",
+      "definition": "Tworzywo otacza wkładkę umieszczoną w formie.",
+      "search": [
+        "wtrysk z wkładką",
+        "zapraska",
+        "metalowa nakrętka w plastiku",
+        "metal zalany plastikiem",
+        "wtopiona wkładka"
+      ]
+    },
+    "060": {
+      "term": "Powierzchnia przylegania",
+      "definition": "Styka się z drugą częścią po montażu.",
+      "search": [
+        "powierzchnia styku",
+        "gdzie stykają się dwie części",
+        "łączenie połówek obudowy"
+      ]
+    },
+    "061": {
+      "term": "Faktura drobnoziarnista",
+      "definition": "Drobne nierówności rozpraszają światło.",
+      "search": [
+        "satyna",
+        "drobna ziarnista powierzchnia",
+        "lekko szorstki metal",
+        "piaskowany wygląd"
+      ]
+    },
+    "062": {
+      "term": "Szlif kierunkowy",
+      "definition": "Drobne równoległe rysy po obróbce ściernej.",
+      "search": [
+        "szczotkowanie",
+        "szczotkowany metal",
+        "cienkie równoległe linie",
+        "szczotkowane aluminium"
+      ]
+    },
+    "063": {
+      "term": "Wykończenie lustrzane",
+      "definition": "Gładka powierzchnia daje ostre odbicie.",
+      "search": [
+        "połysk lustrzany",
+        "wypolerowane jak lustro",
+        "błyszczący metal",
+        "widać odbicie"
+      ]
+    },
+    "064": {
+      "term": "Wykończenie matowe",
+      "definition": "Rozprasza światło i ma niewielki połysk.",
+      "search": [
+        "mat",
+        "nie błyszczy",
+        "matowa powierzchnia",
+        "bez odbić"
+      ]
+    },
+    "065": {
+      "term": "Połysk",
+      "definition": "Miara odbicia światła w jednym kierunku.",
+      "search": [
+        "jak bardzo błyszczy",
+        "błyszcząca powierzchnia",
+        "lśnienie"
+      ]
+    },
+    "066": {
+      "term": "Chropowatość powierzchni",
+      "definition": "Drobne wzniesienia i zagłębienia powierzchni.",
+      "search": [
+        "Ra",
+        "jak szorstkie jest",
+        "małe nierówności",
+        "gładkie czy szorstkie",
+        "parametr Ra"
+      ]
+    },
+    "067": {
+      "term": "Zadzior",
+      "definition": "Cienki występ materiału przy krawędzi cięcia.",
+      "search": [
+        "grat",
+        "ostra krawędź po cięciu",
+        "resztki metalu po wierceniu",
+        "zadarty brzeg"
+      ]
+    },
+    "068": {
+      "term": "Gratowanie",
+      "definition": "Usuwanie ostrych pozostałości po cięciu.",
+      "search": [
+        "usuwanie zadziorów",
+        "odgratowanie",
+        "usuwanie ostrych krawędzi",
+        "czyszczenie po cięciu",
+        "spiłować krawędzie"
+      ]
+    },
+    "069": {
+      "term": "Obróbka strumieniowo-ścierna",
+      "definition": "Strumień ziaren czyści lub fakturuje powierzchnię.",
+      "search": [
+        "piaskowanie",
+        "śrutowanie",
+        "czyszczenie piaskiem",
+        "strzelanie piaskiem"
+      ]
+    },
+    "070": {
+      "term": "Polerowanie tarczą",
+      "definition": "Miękka tarcza wygładza powierzchnię przez tarcie.",
+      "search": [
+        "polerka",
+        "polerowanie miękkim kołem",
+        "nabłyszczanie szmatką"
+      ]
+    },
+    "071": {
+      "term": "Malowanie",
+      "definition": "Ciekła farba tworzy warstwę ochronną.",
+      "search": [
+        "lakierowanie",
+        "malowanie sprayem",
+        "warstwa farby",
+        "lakier w sprayu"
+      ]
+    },
+    "072": {
+      "term": "Malowanie proszkowe",
+      "definition": "Stopiony proszek tworzy ciągłą powłokę.",
+      "search": [
+        "lakierowanie proszkowe",
+        "farba proszkowa w piecu",
+        "suchy proszek wypalany",
+        "powłoka jak na ramie roweru"
+      ]
+    },
+    "073": {
+      "term": "Powlekanie galwaniczne",
+      "definition": "Osadzanie cienkiej warstwy metalu na części.",
+      "search": [
+        "galwanizacja",
+        "metalizowanie",
+        "niklowanie",
+        "chromowanie",
+        "cynkowanie",
+        "cienka warstwa metalu",
+        "ocynk"
+      ]
+    },
+    "074": {
+      "term": "Anodowanie",
+      "definition": "Elektrochemiczne wytwarzanie warstwy tlenku.",
+      "search": [
+        "eloksalacja",
+        "kolorowe aluminium",
+        "twarda warstwa na aluminium"
+      ]
+    },
+    "075": {
+      "term": "Oksydowanie",
+      "definition": "Wytwarzanie cienkiej czarnej warstwy tlenków na stali.",
+      "search": [
+        "czernienie",
+        "czarne śruby",
+        "czernienie stali",
+        "oksyda na czarno"
+      ]
+    },
+    "076": {
+      "term": "Maskowanie",
+      "definition": "Osłanianie miejsc, które mają pozostać bez powłoki.",
+      "search": [
+        "taśma przed malowaniem",
+        "zakrywanie miejsc bez farby",
+        "osłona przed farbą"
+      ]
+    },
+    "077": {
+      "term": "Grubość powłoki",
+      "definition": "Wymiar warstwy od podłoża do jej powierzchni.",
+      "search": [
+        "jak gruba jest farba",
+        "grubość warstwy farby",
+        "ile mikronów"
+      ]
+    },
+    "078": {
+      "term": "Znakowanie przez wybijanie",
+      "definition": "Stempel odciska znak w materiale.",
+      "search": [
+        "cechowanie",
+        "litery wybite w metalu",
+        "nabite numery",
+        "numer seryjny wybity"
+      ]
+    },
+    "079": {
+      "term": "Sitodruk",
+      "definition": "Farba przechodzi przez oczka sita według wzoru.",
+      "search": [
+        "nadruk przez siatkę",
+        "drukowanie logo farbą",
+        "nadruk jak na koszulce"
+      ]
+    },
+    "080": {
+      "term": "Znakowanie laserowe",
+      "definition": "Skupiona wiązka zmienia powierzchnię, tworząc znak.",
+      "search": [
+        "grawer laserowy",
+        "wypalanie napisu laserem",
+        "grawerowanie laserem",
+        "napis z lasera"
+      ]
+    },
+    "081": {
+      "term": "Śruba z łbem sześciokątnym",
+      "definition": "Sześć płaszczyzn łba służy do chwytania kluczem.",
+      "search": [
+        "śruba sześciokątna",
+        "śruba na klucz",
+        "śruba z sześciokątnym łbem",
+        "zwykła śruba"
+      ]
+    },
+    "082": {
+      "term": "Śruba imbusowa",
+      "definition": "Łeb walcowy ma gniazdo sześciokątne.",
+      "search": [
+        "imbus",
+        "inbus",
+        "śruba z łbem walcowym",
+        "śruba na klucz ampulowy",
+        "śruba z sześciokątną dziurą",
+        "wkręt na imbus"
+      ]
+    },
+    "083": {
+      "term": "Wkręt z łbem stożkowym",
+      "definition": "Łeb chowa się równo z powierzchnią.",
+      "search": [
+        "wkręt wpuszczany",
+        "wkręt z płaskim łbem",
+        "stożkowy łeb",
+        "wkręt równo z powierzchnią"
+      ]
+    },
+    "084": {
+      "term": "Wkręt z łbem walcowym wypukłym",
+      "definition": "Niski wypukły łeb z płaskim spodem.",
+      "search": [
+        "wkręt z łbem soczewkowym",
+        "łeb walcowy soczewkowy",
+        "wkręt z zaokrąglonym łbem",
+        "wypukły łeb",
+        "łeb wystaje"
+      ]
+    },
+    "085": {
+      "term": "Wkręt dociskowy",
+      "definition": "Dociska część, aby ją unieruchomić.",
+      "search": [
+        "robaczek",
+        "śruba ustalająca",
+        "wkręt bez łba",
+        "mała śrubka mocująca koło na wale"
+      ]
+    },
+    "086": {
+      "term": "Wkręt samogwintujący",
+      "definition": "Sam wykonuje współpracujący gwint.",
+      "search": [
+        "blachowkręt",
+        "wkręt sam robi gwint",
+        "wkręt do plastiku"
+      ]
+    },
+    "087": {
+      "term": "Śruba dwustronna",
+      "definition": "Nie ma łba i ma gwint na obu końcach.",
+      "search": [
+        "szpilka",
+        "pręt gwintowany",
+        "gwint na obu końcach",
+        "śruba bez łba"
+      ]
+    },
+    "088": {
+      "term": "Nakrętka sześciokątna",
+      "definition": "Łącznik o sześciu bokach z gwintem wewnętrznym.",
+      "search": [
+        "nakrętka",
+        "sześciokątna nakrętka",
+        "nakręca się na śrubę"
+      ]
+    },
+    "089": {
+      "term": "Podkładka płaska",
+      "definition": "Cienki pierścień rozkładający siłę docisku.",
+      "search": [
+        "podkładka zwykła",
+        "krążek pod śrubę",
+        "płaskie kółko",
+        "blaszka pod nakrętkę"
+      ]
+    },
+    "090": {
+      "term": "Podkładka sprężysta rozcięta",
+      "definition": "Rozcięty, skręcony pierścień ugina się pod obciążeniem.",
+      "search": [
+        "podkładka Growera",
+        "przecięta podkładka",
+        "żeby śruba się nie odkręcała",
+        "sprężynujące kółko"
+      ]
+    },
+    "091": {
+      "term": "Podziałka gwintu",
+      "definition": "Odległość osiowa między sąsiednimi wierzchołkami gwintu.",
+      "search": [
+        "skok gwintu",
+        "skok",
+        "odległość między zwojami",
+        "drobny czy gruby gwint"
+      ]
+    },
+    "092": {
+      "term": "Głębokość użyteczna gwintu",
+      "definition": "Długość pełnego gwintu w otworze.",
+      "search": [
+        "głębokość gwintowania",
+        "jak głęboko wejdzie śruba",
+        "ile gwintu w otworze",
+        "głębokość gwintu"
+      ]
+    },
+    "093": {
+      "term": "Długość pod łbem",
+      "definition": "Odległość od spodu łba do końca śruby.",
+      "search": [
+        "długość śruby",
+        "jak długa jest śruba",
+        "długość śruby bez łba"
+      ]
+    },
+    "094": {
+      "term": "Rozmiar pod klucz",
+      "definition": "Odległość między przeciwległymi równoległymi płaszczyznami.",
+      "search": [
+        "szerokość pod klucz",
+        "jaki klucz pasuje",
+        "szerokość nakrętki",
+        "rozmiar klucza"
+      ]
+    },
+    "095": {
+      "term": "Powierzchnia oporowa",
+      "definition": "Powierzchnia styku przenosząca siłę docisku.",
+      "search": [
+        "powierzchnia docisku",
+        "spód łba śruby",
+        "gdzie dociska łeb",
+        "powierzchnia pod łbem"
+      ]
+    },
+    "096": {
+      "term": "Moment dokręcania",
+      "definition": "Moment siły przyłożony przy dokręcaniu łącznika.",
+      "search": [
+        "moment obrotowy",
+        "jak mocno dokręcić",
+        "siła dokręcania śruby",
+        "klucz dynamometryczny"
+      ]
+    },
+    "097": {
+      "term": "Kołek ustalający",
+      "definition": "Dokładnie pasowany kołek ustala położenie części.",
+      "search": [
+        "kołek walcowy",
+        "kołek ustalający pozycję",
+        "metalowy bolec",
+        "żeby części się pokrywały"
+      ]
+    },
+    "098": {
+      "term": "Nit",
+      "definition": "Łącznik spęczany na końcu, aby złączyć warstwy.",
+      "search": [
+        "nitowanie",
+        "nit zrywalny",
+        "łączenie blach na stałe",
+        "blachy bez śrub"
+      ]
+    },
+    "099": {
+      "term": "Pierścień osadczy",
+      "definition": "Osadzony w rowku ogranicza ruch osiowy.",
+      "search": [
+        "seger",
+        "pierścień zabezpieczający",
+        "zabezpieczenie na wale",
+        "pierścień segera",
+        "spinka w rowku",
+        "kółko trzymające łożysko",
+        "klips w rowku na wale"
+      ]
+    },
+    "100": {
+      "term": "Zawleczka",
+      "definition": "Po wsunięciu rozgina się jej ramiona, by nie wypadła.",
+      "search": [
+        "zagięty drut",
+        "rozginany kołek",
+        "drucik zabezpieczający nakrętkę"
+      ]
+    },
+    "101": {
+      "term": "Grubość blachy",
+      "definition": "Odległość między powierzchniami blachy.",
+      "search": [
+        "jak gruba blacha",
+        "grubość arkusza"
+      ]
+    },
+    "102": {
+      "term": "Wykrojka",
+      "definition": "Płaski kawałek wycięty przed kształtowaniem.",
+      "search": [
+        "formatka",
+        "płaski kawałek przed gięciem",
+        "wycięty arkusz",
+        "surowa blacha"
+      ]
+    },
+    "103": {
+      "term": "Rozwinięcie blachy",
+      "definition": "Płaski zarys części przed gięciem.",
+      "search": [
+        "rozwinięcie",
+        "rozłożony kształt",
+        "płaski rysunek giętej części",
+        "siatka jak pudełko z papieru"
+      ]
+    },
+    "104": {
+      "term": "Linia gięcia",
+      "definition": "Wyznacza miejsce zgięcia blachy.",
+      "search": [
+        "gdzie zgiąć",
+        "linia zagięcia",
+        "miejsce zgięcia blachy"
+      ]
+    },
+    "105": {
+      "term": "Wewnętrzny promień gięcia",
+      "definition": "Promień po wklęsłej stronie zgięcia.",
+      "search": [
+        "jak ostre jest zgięcie",
+        "zaokrąglenie wewnątrz zgięcia",
+        "promień gięcia"
+      ]
+    },
+    "106": {
+      "term": "Podcięcie gięcia",
+      "definition": "Nacięcie ogranicza pękanie na końcu zgięcia.",
+      "search": [
+        "wybranie narożne",
+        "nacięcie żeby blacha nie pękła",
+        "wycięcie przy zgięciu",
+        "szczelina obok zagięcia"
+      ]
+    },
+    "107": {
+      "term": "Gięcie w L",
+      "definition": "Jedno zgięcie blachy pod kątem prostym.",
+      "search": [
+        "kątownik",
+        "blacha zagięta raz",
+        "zgięcie 90 stopni",
+        "kątownik z blachy"
+      ]
+    },
+    "108": {
+      "term": "Gięcie w U",
+      "definition": "Oba boki są zagięte w tę samą stronę.",
+      "search": [
+        "ceownik",
+        "korytko z blachy",
+        "dwa zgięcia w tę samą stronę"
+      ]
+    },
+    "109": {
+      "term": "Gięcie w Z",
+      "definition": "Przeciwne zgięcia przesuwają równoległe powierzchnie.",
+      "search": [
+        "odsadzenie",
+        "blacha ze schodkiem",
+        "dwa przeciwne zgięcia",
+        "przesunięta blacha",
+        "schodek w giętej blasze"
+      ]
+    },
+    "110": {
+      "term": "Zawinięcie krawędzi",
+      "definition": "Zagięty brzeg osłania cięcie i usztywnia blachę.",
+      "search": [
+        "zakładka",
+        "zagięty brzeg blachy",
+        "podwinięta krawędź",
+        "bezpieczna krawędź blachy"
+      ]
+    },
+    "111": {
+      "term": "Wywinięcie otworu",
+      "definition": "Uformowany kołnierz wydłuża ściankę otworu.",
+      "search": [
+        "kołnierzowanie",
+        "otwór z wywiniętym brzegiem",
+        "kołnierzyk z blachy",
+        "więcej gwintu w cienkiej blasze"
+      ]
+    },
+    "112": {
+      "term": "Przetłoczenie usztywniające",
+      "definition": "Wąskie wypukłe żebro usztywnia blachę.",
+      "search": [
+        "przetłoczenie",
+        "żebro",
+        "podłużne wybrzuszenie blachy",
+        "rowek usztywniający blachę",
+        "żeberko na kanistrze"
+      ]
+    },
+    "113": {
+      "term": "Wytłoczenie",
+      "definition": "Miejscowy kształt wytłoczony w blasze.",
+      "search": [
+        "tłoczenie",
+        "wypukły kształt w blasze",
+        "wytłoczone logo",
+        "wypchnięte od tyłu"
+      ]
+    },
+    "114": {
+      "term": "Głębokie tłoczenie",
+      "definition": "Wciąganie blachy w matrycę tworzy głęboką wytłoczkę.",
+      "search": [
+        "ciągnienie",
+        "miska z płaskiej blachy",
+        "wyciskanie garnka",
+        "kształt puszki"
+      ]
+    },
+    "115": {
+      "term": "Żaluzja wentylacyjna",
+      "definition": "Nacięcie z uniesionym brzegiem kieruje strugę powietrza.",
+      "search": [
+        "szczelina wentylacyjna",
+        "szczeliny na powietrze",
+        "kratka wentylacyjna",
+        "otwory wentylacyjne w blasze"
+      ]
+    },
+    "116": {
+      "term": "Złącze doczołowe",
+      "definition": "Łączy krawędzie w jednej płaszczyźnie.",
+      "search": [
+        "połączenie doczołowe",
+        "połączenie krawędź w krawędź",
+        "końce obok siebie",
+        "łączenie na styk"
+      ]
+    },
+    "117": {
+      "term": "Złącze zakładkowe",
+      "definition": "Jedna blacha zachodzi na drugą.",
+      "search": [
+        "połączenie na zakładkę",
+        "nakładające się blachy",
+        "jedna blacha na drugiej",
+        "łączenie na zakładkę"
+      ]
+    },
+    "118": {
+      "term": "Spoina pachwinowa",
+      "definition": "Spoina o przekroju zbliżonym do trójkąta między ściankami pod kątem.",
+      "search": [
+        "spaw pachwinowy",
+        "spaw w rogu",
+        "trójkątny spaw",
+        "spawanie na kształt T"
+      ]
+    },
+    "119": {
+      "term": "Zgrzeina punktowa",
+      "definition": "Miejscowe jądro zgrzeiny łączy nałożone blachy.",
+      "search": [
+        "zgrzewanie punktowe",
+        "zgrzane kropki",
+        "punkty spawania na karoserii",
+        "małe okrągłe spawy"
+      ]
+    },
+    "120": {
+      "term": "Spoina ciągła",
+      "definition": "Biegnie bez przerw wzdłuż złącza.",
+      "search": [
+        "spaw ciągły",
+        "spaw bez przerw",
+        "długi nieprzerwany spaw",
+        "szczelny spaw",
+        "spoina na całej długości"
+      ]
+    },
+    "121": {
+      "term": "Wał",
+      "definition": "Obracający się element przenoszący moment lub podtrzymujący części.",
+      "search": [
+        "wałek",
+        "obracający się pręt",
+        "oś silnika",
+        "okrągły pręt który się kręci",
+        "długi obrotowy pręt"
+      ]
+    },
+    "122": {
+      "term": "Odsadzenie wału",
+      "definition": "Zmiana średnicy ustala część wzdłuż osi.",
+      "search": [
+        "stopień wału",
+        "bark",
+        "schodek na wale",
+        "grubsza część wału",
+        "opiera się na nim łożysko"
+      ]
+    },
+    "123": {
+      "term": "Piasta",
+      "definition": "Środkowa część koła osadzona na wale.",
+      "search": [
+        "środek koła",
+        "część koła na osi",
+        "środek koła zębatego"
+      ]
+    },
+    "124": {
+      "term": "Wpust pryzmatyczny",
+      "definition": "Prostokątny element przenoszący moment z wału.",
+      "search": [
+        "wpust",
+        "wpust równoległy",
+        "klocek między wałem a kołem",
+        "żeby koło nie ślizgało się na wale",
+        "metalowy klin"
+      ]
+    },
+    "125": {
+      "term": "Wielowypust",
+      "definition": "Szereg zębów łączących wał z piastą.",
+      "search": [
+        "wał wielowypustowy",
+        "wał z rowkami",
+        "ząbkowany wał",
+        "wał z wieloma żebrami"
+      ]
+    },
+    "126": {
+      "term": "Sprzęgło",
+      "definition": "Przenosi moment obrotowy między wałami.",
+      "search": [
+        "łącznik wałów",
+        "łączy dwa wały",
+        "połączenie silnika ze śrubą"
+      ]
+    },
+    "127": {
+      "term": "Łożysko kulkowe",
+      "definition": "Kulki toczą się między bieżniami, podpierając wał.",
+      "search": [
+        "łożysko toczne",
+        "kulki",
+        "pierścień z kulkami",
+        "kulki w środku",
+        "łożysko z rolek deskorolki"
+      ]
+    },
+    "128": {
+      "term": "Łożysko wałeczkowe",
+      "definition": "Wałeczki przenoszą obciążenie między bieżniami.",
+      "search": [
+        "łożysko walcowe",
+        "łożysko toczne",
+        "pierścień z walcami",
+        "łożysko na duże obciążenia",
+        "walce zamiast kulek"
+      ]
+    },
+    "129": {
+      "term": "Łożysko ślizgowe",
+      "definition": "Powierzchnia ślizgowa podpiera ruchomy wał.",
+      "search": [
+        "tuleja",
+        "tulejka",
+        "panewka",
+        "łożysko bez kulek",
+        "mosiężna rurka na wale"
+      ]
+    },
+    "130": {
+      "term": "Prowadnica liniowa",
+      "definition": "Szyna i wózek prowadzą ruch po prostej.",
+      "search": [
+        "szyna liniowa",
+        "szyna z wózkiem",
+        "ruch po prostej",
+        "szyna z drukarki 3D"
+      ]
+    },
+    "131": {
+      "term": "Śruba kulowa",
+      "definition": "Kulki w rowku śrubowym zamieniają obrót na przesuw.",
+      "search": [
+        "przekładnia śrubowo-toczna",
+        "śruba kulkowa",
+        "śruba z kulkami w nakrętce",
+        "śruba do CNC",
+        "zamienia obrót na ruch liniowy"
+      ]
+    },
+    "132": {
+      "term": "Koło zębate o zębach prostych",
+      "definition": "Zęby są równoległe do osi koła.",
+      "search": [
+        "zębatka",
+        "koło walcowe",
+        "zwykła zębatka",
+        "proste zęby",
+        "kółko z zębami",
+        "tryb"
+      ]
+    },
+    "133": {
+      "term": "Koło zębate o zębach skośnych",
+      "definition": "Zęby biegną po linii śrubowej.",
+      "search": [
+        "koło śrubowe",
+        "zębatka z ukośnymi zębami",
+        "skośne zęby",
+        "cicha przekładnia"
+      ]
+    },
+    "134": {
+      "term": "Koło stożkowe",
+      "definition": "Przenosi obrót między wałami o przecinających się osiach.",
+      "search": [
+        "koło zębate stożkowe",
+        "stożkowa zębatka",
+        "zębatki pod kątem 90 stopni",
+        "zmiana kierunku obrotu"
+      ]
+    },
+    "135": {
+      "term": "Zębatka i zębnik",
+      "definition": "Koło i listwa zębata zamieniają obrót na przesuw.",
+      "search": [
+        "przekładnia zębatkowa",
+        "listwa zębata",
+        "zębatka na listwie",
+        "prosta listwa z zębami",
+        "mechanizm kierownicy"
+      ]
+    },
+    "136": {
+      "term": "Koło pasowe",
+      "definition": "Koło z rowkiem prowadzącym pas lub linę.",
+      "search": [
+        "krążek",
+        "koło na pasek",
+        "kółko z rowkiem",
+        "krążek na linę"
+      ]
+    },
+    "137": {
+      "term": "Pas zębaty",
+      "definition": "Zęby pasa synchronizują obroty wałów.",
+      "search": [
+        "pasek rozrządu",
+        "pasek zębaty",
+        "pasek z zębami",
+        "gumowy pasek zębaty",
+        "pasek z drukarki 3D",
+        "GT2"
+      ]
+    },
+    "138": {
+      "term": "Koło łańcuchowe",
+      "definition": "Jego zęby współpracują z łańcuchem.",
+      "search": [
+        "zębatka łańcuchowa",
+        "zębatka rowerowa",
+        "koło do łańcucha",
+        "tryb od roweru"
+      ]
+    },
+    "139": {
+      "term": "Moduł zęba",
+      "definition": "Średnica podziałowa podzielona przez liczbę zębów.",
+      "search": [
+        "moduł",
+        "rozmiar zębów",
+        "jak duże są zęby",
+        "wielkość zęba koła"
+      ]
+    },
+    "140": {
+      "term": "Luz międzyzębny",
+      "definition": "Luz między bokami zębów przy zmianie kierunku napędu.",
+      "search": [
+        "luz nawrotny",
+        "luźne zębatki",
+        "luz na zębatkach",
+        "przekładnia ma luz"
+      ]
+    },
+    "141": {
+      "term": "Średnica",
+      "definition": "Odcinek przez środek koła między punktami okręgu.",
+      "search": [
+        "fi",
+        "jak szerokie jest koło",
+        "szerokość okrągłego otworu",
+        "w poprzek koła"
+      ]
+    },
+    "142": {
+      "term": "Promień",
+      "definition": "Odległość od środka do okręgu.",
+      "search": [
+        "połowa średnicy",
+        "od środka do krawędzi"
+      ]
+    },
+    "143": {
+      "term": "Podziałka",
+      "definition": "Odległość między kolejnymi jednakowymi elementami.",
+      "search": [
+        "rozstaw",
+        "odległość między otworami",
+        "rozstaw otworów",
+        "powtarzający się odstęp"
+      ]
+    },
+    "144": {
+      "term": "Średnica okręgu podziałowego",
+      "definition": "Średnica okręgu przechodzącego przez środki otworów.",
+      "search": [
+        "PCD",
+        "rozstaw śrub",
+        "otwory na okręgu",
+        "śruby dookoła środka",
+        "rozstaw śrub na okręgu"
+      ]
+    },
+    "145": {
+      "term": "Rozstaw osi",
+      "definition": "Odległość między dwiema osiami lub środkami.",
+      "search": [
+        "odległość osi",
+        "odległość między wałami",
+        "jak daleko od siebie zębatki",
+        "od środka do środka"
+      ]
+    },
+    "146": {
+      "term": "Odległość od krawędzi",
+      "definition": "Odległość środka otworu od wskazanej krawędzi.",
+      "search": [
+        "jak blisko krawędzi jest otwór",
+        "otwór za blisko brzegu",
+        "margines od brzegu"
+      ]
+    },
+    "147": {
+      "term": "Tolerancja wymiaru",
+      "definition": "Różnica wymiarów granicznych.",
+      "search": [
+        "tolerancja wymiarowa",
+        "dopuszczalny błąd wymiaru",
+        "jak dokładna ma być część",
+        "plus minus"
+      ]
+    },
+    "148": {
+      "term": "Tolerancja jednostronna",
+      "definition": "Dopuszcza zmianę tylko w jedną stronę od wymiaru nominalnego.",
+      "search": [
+        "tylko na plus",
+        "odchyłka w jedną stronę",
+        "może być większe ale nie mniejsze"
+      ]
+    },
+    "149": {
+      "term": "Baza",
+      "definition": "Idealne odniesienie do ustalania położenia lub kierunku.",
+      "search": [
+        "baza odniesienia",
+        "powierzchnia odniesienia",
+        "stąd się mierzy",
+        "powierzchnia bazowa"
+      ]
+    },
+    "150": {
+      "term": "Prostoliniowość",
+      "definition": "Określa odchylenie linii od prostej.",
+      "search": [
+        "czy linia jest prosta",
+        "jak prosty jest pręt"
+      ]
+    },
+    "151": {
+      "term": "Płaskość",
+      "definition": "Określa odchylenie powierzchni od płaszczyzny.",
+      "search": [
+        "czy powierzchnia jest równa",
+        "pofalowana powierzchnia",
+        "jak płaska jest płyta"
+      ]
+    },
+    "152": {
+      "term": "Okrągłość",
+      "definition": "Określa odchylenie przekroju od okręgu.",
+      "search": [
+        "kołowość",
+        "czy jest idealnie okrągłe",
+        "owalne zamiast okrągłe",
+        "jajowaty kształt"
+      ]
+    },
+    "153": {
+      "term": "Równoległość",
+      "definition": "Określa odchylenie od kierunku równoległego do bazy.",
+      "search": [
+        "czy powierzchnie są równoległe",
+        "taka sama odległość na całej długości",
+        "nie jest przechylone"
+      ]
+    },
+    "154": {
+      "term": "Prostopadłość",
+      "definition": "Określa odchylenie od kąta prostego względem bazy.",
+      "search": [
+        "czy jest kąt prosty",
+        "ścianka stoi krzywo",
+        "90 stopni do podstawy"
+      ]
+    },
+    "155": {
+      "term": "Pozycja",
+      "definition": "Odchylenie od zadanego położenia.",
+      "search": [
+        "tolerancja pozycji",
+        "otwór w złym miejscu",
+        "przesunięty otwór",
+        "czy otwór jest tam gdzie trzeba",
+        "jak dokładnie leży otwór"
+      ]
+    },
+    "156": {
+      "term": "Luz",
+      "definition": "Wolna przestrzeń między dwiema powierzchniami.",
+      "search": [
+        "szczelina",
+        "odstęp",
+        "szczelina między częściami",
+        "odstęp żeby części się nie stykały",
+        "miejsce na ruch"
+      ]
+    },
+    "157": {
+      "term": "Kolizja",
+      "definition": "Części zajmują częściowo tę samą przestrzeń.",
+      "search": [
+        "przenikanie",
+        "części wchodzą na siebie",
+        "części się zderzają",
+        "nakładające się bryły",
+        "części kolidują w złożeniu"
+      ]
+    },
+    "158": {
+      "term": "Pasowanie luźne",
+      "definition": "Wał nigdy nie jest większy od otworu.",
+      "search": [
+        "pasowanie z luzem",
+        "wchodzi luźno",
+        "wał kręci się swobodnie w otworze",
+        "łatwo się wsuwa"
+      ]
+    },
+    "159": {
+      "term": "Pasowanie mieszane",
+      "definition": "Zależnie od wymiarów występuje luz lub wcisk.",
+      "search": [
+        "pasowanie przejściowe",
+        "może być luźno albo ciasno",
+        "lekko wbić",
+        "pomiędzy luźnym a ciasnym"
+      ]
+    },
+    "160": {
+      "term": "Pasowanie ciasne",
+      "definition": "Wał nigdy nie jest mniejszy od otworu.",
+      "search": [
+        "pasowanie z wciskiem",
+        "wcisk",
+        "wciskane na siłę",
+        "bardzo ciasno",
+        "wał większy od otworu",
+        "trzyma bez kleju"
+      ]
+    }
+  }
+}

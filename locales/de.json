@@ -1,0 +1,1721 @@
+{
+  "ui": {
+    "language": "Deutsch",
+    "flag": "de",
+    "title": "Begriffe der Konstruktion",
+    "description": "{count} illustrierte Begriffe aus der mechanischen Konstruktion mit Definitionen, interaktiven 3D-Modellen und STL-Dateien.",
+    "search": "{count} Begriffe suchen",
+    "filter": "Bereich",
+    "all": "Alle Bereiche",
+    "languages": "Sprache",
+    "results": "Ergebnisse",
+    "none": "Keine Treffer",
+    "clear": "Filter löschen",
+    "close": "Schließen",
+    "previous": "Voriger Begriff",
+    "next": "Nächster Begriff",
+    "reset": "Ansicht zurücksetzen",
+    "download": "STL herunterladen",
+    "model": "3D-Modell",
+    "still": "Statische Abbildung. Die 3D-Ansicht ist nicht verfügbar.",
+    "finish": "STL-Dateien speichern nur die Geometrie. Der Glanz bleibt unberücksichtigt.",
+    "poster": "Poster herunterladen",
+    "feature": "Was der Begriff benennt",
+    "clash": "Kollision",
+    "missing": "Seite nicht gefunden",
+    "home": "Alle Begriffe",
+    "english": "Englischer Begriff",
+    "theme": "Erscheinungsbild",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System",
+    "credit": "Erstellt von Daniel Owsianski (@dannyow). Basiert auf der Idee und der Begriffsliste einer [japanischen Übersicht] von Atsuya Suzuki (@a28szk), Things, Inc."
+  },
+  "sections": {
+    "01": "Formen und Befestigungsteile",
+    "02": "Bohrungen und Nuten",
+    "03": "Kunststoffe und Gehäuse",
+    "04": "Oberflächen und Veredelung",
+    "05": "Gewinde und Verbindungselemente",
+    "06": "Blech und Fügetechnik",
+    "07": "Lager und Antriebe",
+    "08": "Maße und Toleranzen"
+  },
+  "labels": {
+    "045": "α",
+    "074": "Al",
+    "075": "Fe",
+    "077": "t",
+    "091": "P",
+    "093": "L",
+    "094": "S",
+    "101": "t",
+    "139": "d / 18",
+    "141": "Ø",
+    "142": "R",
+    "143": "P",
+    "144": "PCD",
+    "147": "50 ±0,1",
+    "148": "50 +0,2 / 0",
+    "149": "A",
+    "153": "A",
+    "154": "A",
+    "158": "Welle < Bohrung",
+    "159": "Welle ≈ Bohrung",
+    "160": "Welle > Bohrung"
+  },
+  "terms": {
+    "001": {
+      "term": "Winkelhalter",
+      "definition": "Befestigt ein Bauteil an einem anderen.",
+      "search": [
+        "Halterung",
+        "Winkel",
+        "Konsole",
+        "Halter in L-Form",
+        "Winkel zum Anschrauben",
+        "Befestigungswinkel"
+      ]
+    },
+    "002": {
+      "term": "Grundplatte",
+      "definition": "Trägt die darauf montierten Geräte.",
+      "search": [
+        "Montageplatte",
+        "Bodenplatte",
+        "Montageplatte mit Löchern",
+        "Platte unter der Maschine"
+      ]
+    },
+    "003": {
+      "term": "Flansch",
+      "definition": "Rand zum Verbinden eines Rohrs oder einer Welle mit einem Bauteil.",
+      "search": [
+        "runde Scheibe mit Schraubenlöchern",
+        "Kragen am Rohrende",
+        "Rohrverbindung zum Schrauben"
+      ]
+    },
+    "004": {
+      "term": "Knotenblech",
+      "definition": "Dreieckiges Blech zur Versteifung einer Verbindung.",
+      "search": [
+        "Versteifungsblech",
+        "dreieckige Verstärkung in der Ecke",
+        "Eckversteifung",
+        "Dreieck als Stütze"
+      ]
+    },
+    "005": {
+      "term": "Rippe",
+      "definition": "Dünner Steg, der eine Wand oder Platte versteift.",
+      "search": [
+        "Versteifungsrippe",
+        "dünne Wand zur Verstärkung",
+        "Versteifung im Gehäuse",
+        "Verstärkungssteg"
+      ]
+    },
+    "006": {
+      "term": "Dom",
+      "definition": "Lokale Erhöhung für eine Bohrung oder Schraube.",
+      "search": [
+        "Schraubdom",
+        "Ansatz",
+        "Erhebung um ein Schraubenloch",
+        "Säule für eine Schraube",
+        "Zylinder zum Einschrauben"
+      ]
+    },
+    "007": {
+      "term": "Abstandshalter",
+      "definition": "Hält Bauteile in festem Abstand.",
+      "search": [
+        "Distanzhülse",
+        "Distanzstück",
+        "Abstand zwischen zwei Platten",
+        "Säule zwischen Platten",
+        "Röhrchen zwischen Platine und Gehäuse"
+      ]
+    },
+    "008": {
+      "term": "Ausgleichsblech",
+      "definition": "Dünne Zwischenlage zum Einstellen von Höhe oder Spiel.",
+      "search": [
+        "Passscheibe",
+        "Beilage",
+        "Ausgleichsscheibe",
+        "dünnes Blech zum Ausgleichen",
+        "dünne Platte für die Höhe",
+        "Spalt ausfüllen"
+      ]
+    },
+    "009": {
+      "term": "Strebe",
+      "definition": "Stab, der zwei Punkte gegeneinander abstützt.",
+      "search": [
+        "Verbindungsstange",
+        "Stange mit Löchern an beiden Enden",
+        "Lasche mit zwei Löchern"
+      ]
+    },
+    "010": {
+      "term": "Schraubzwinge",
+      "definition": "Hält Teile durch Anpressen in Position.",
+      "search": [
+        "Zwinge",
+        "Klemme",
+        "hält Teile zusammen",
+        "Werkstück festspannen"
+      ]
+    },
+    "011": {
+      "term": "Absatz",
+      "definition": "Sprunghafter Höhenwechsel einer Fläche.",
+      "search": [
+        "Stufe",
+        "plötzlicher Höhenunterschied",
+        "zwei Ebenen"
+      ]
+    },
+    "012": {
+      "term": "Verjüngung",
+      "definition": "Breite oder Durchmesser nehmen stetig ab.",
+      "search": [
+        "Konus",
+        "Kegel",
+        "wird schmaler",
+        "kegelförmig",
+        "läuft spitz zu",
+        "wird zum Ende hin dünner"
+      ]
+    },
+    "013": {
+      "term": "Fase",
+      "definition": "Ebene Abschrägung einer scharfen Kante.",
+      "search": [
+        "Abschrägung",
+        "Anfasen",
+        "abgeschrägte Kante",
+        "abgeschnittene Ecke",
+        "45 Grad Kante"
+      ]
+    },
+    "014": {
+      "term": "Außenradius",
+      "definition": "Konvexe Rundung an einer Außenkante.",
+      "search": [
+        "Abrundung",
+        "abgerundete Ecke",
+        "abgerundete Kante",
+        "Rundung außen"
+      ]
+    },
+    "015": {
+      "term": "Innenradius",
+      "definition": "Konkave Rundung zwischen zwei Flächen.",
+      "search": [
+        "Ausrundung",
+        "Hohlkehle",
+        "abgerundete Innenecke",
+        "weicher Übergang zwischen Wänden",
+        "Rundung innen"
+      ]
+    },
+    "016": {
+      "term": "Freistich",
+      "definition": "Aussparung für ein Werkzeug oder Gegenstück.",
+      "search": [
+        "Werkzeugauslauf",
+        "kleine Nut in der Innenecke",
+        "Freiraum für Werkzeug",
+        "Aussparung in der Ecke"
+      ]
+    },
+    "017": {
+      "term": "Ausklinkung",
+      "definition": "Einschnitt vom Rand eines Bauteils aus.",
+      "search": [
+        "Kerbe",
+        "Einschnitt am Rand",
+        "Ausschnitt an der Seite",
+        "Lücke in der Kante"
+      ]
+    },
+    "018": {
+      "term": "Tasche",
+      "definition": "Vertiefung mit Boden und umlaufenden Wänden.",
+      "search": [
+        "Frästasche",
+        "ausgefräste Vertiefung",
+        "Mulde mit Boden",
+        "eingelassene Fläche"
+      ]
+    },
+    "019": {
+      "term": "Erleichterungsöffnung",
+      "definition": "Ausschnitt zur Gewichtsreduzierung.",
+      "search": [
+        "Leichtbauausschnitt",
+        "Löcher zum Gewicht sparen",
+        "Aussparung damit es leichter wird",
+        "Fenster in der Platte"
+      ]
+    },
+    "020": {
+      "term": "Rändelung",
+      "definition": "Rillenmuster für besseren Halt.",
+      "search": [
+        "Rändel",
+        "Rändeln",
+        "griffiges Muster am Drehknopf",
+        "Riffelung",
+        "rutschfeste Oberfläche"
+      ]
+    },
+    "021": {
+      "term": "Durchgangsbohrung",
+      "definition": "Reicht bis zur gegenüberliegenden Fläche.",
+      "search": [
+        "Durchgangsloch",
+        "Loch ganz durch",
+        "geht auf der anderen Seite raus",
+        "beidseitig offen"
+      ]
+    },
+    "022": {
+      "term": "Sackloch",
+      "definition": "Bohrung, die im Werkstoff endet.",
+      "search": [
+        "Grundloch",
+        "Sackbohrung",
+        "Loch mit Boden",
+        "nicht durchgehendes Loch",
+        "Loch das innen endet"
+      ]
+    },
+    "023": {
+      "term": "Stufenbohrung",
+      "definition": "Bohrung mit mehreren Durchmessern.",
+      "search": [
+        "abgesetzte Bohrung",
+        "Loch mit zwei Durchmessern",
+        "oben breit unten schmal",
+        "abgestuftes Loch"
+      ]
+    },
+    "024": {
+      "term": "Flachsenkung",
+      "definition": "Zylindrische Vertiefung mit ebenem Grund für einen Schraubenkopf.",
+      "search": [
+        "Zylindersenkung",
+        "Plansenken",
+        "Loch für den Schraubenkopf",
+        "Schraubenkopf versenken",
+        "flache Vertiefung für Zylinderkopf"
+      ]
+    },
+    "025": {
+      "term": "Kegelsenkung",
+      "definition": "Kegelförmiger Sitz für eine Senkschraube.",
+      "search": [
+        "konische Senkung",
+        "kegelförmige Vertiefung für Senkkopf",
+        "Schraube bündig mit Oberfläche",
+        "schräge Vertiefung für den Schraubenkopf"
+      ]
+    },
+    "026": {
+      "term": "Durchgangsloch für Schrauben",
+      "definition": "Lässt den Schraubenschaft mit Spiel hindurch.",
+      "search": [
+        "Schraubendurchgangsloch",
+        "Spielbohrung",
+        "Loch etwas größer als die Schraube",
+        "Schraube geht frei durch",
+        "Loch ohne Gewinde"
+      ]
+    },
+    "027": {
+      "term": "Gewindebohrung",
+      "definition": "Bohrung mit Innengewinde.",
+      "search": [
+        "Gewindeloch",
+        "Loch mit Gewinde innen",
+        "direkt ins Teil schrauben"
+      ]
+    },
+    "028": {
+      "term": "Vorbohrung",
+      "definition": "Kleinere Bohrung vor dem Bohren, Gewindeschneiden oder Reiben.",
+      "search": [
+        "Pilotbohrung",
+        "Kernloch",
+        "kleines Loch zuerst bohren",
+        "Führungsloch",
+        "vorbohren"
+      ]
+    },
+    "029": {
+      "term": "Geriebene Bohrung",
+      "definition": "Mit einer Reibahle auf Maß gebracht und geglättet.",
+      "search": [
+        "Reibbohrung",
+        "Passbohrung",
+        "sehr genaues Loch",
+        "glattes präzises Loch",
+        "Passbohrung für Stift"
+      ]
+    },
+    "030": {
+      "term": "Langloch",
+      "definition": "Längliche Öffnung zum geradlinigen Verstellen.",
+      "search": [
+        "Schlitz",
+        "längliches Loch",
+        "ovales Loch zum Verstellen",
+        "Schraube kann verschoben werden"
+      ]
+    },
+    "031": {
+      "term": "Bogenlangloch",
+      "definition": "Gebogene Öffnung zum Verstellen um einen Drehpunkt.",
+      "search": [
+        "Kreisbogenschlitz",
+        "gebogenes Loch",
+        "bananenförmiges Loch",
+        "Winkel verstellen"
+      ]
+    },
+    "032": {
+      "term": "Vierkantloch",
+      "definition": "Öffnung mit vier gleich langen Seiten und rechten Winkeln.",
+      "search": [
+        "Quadratloch",
+        "quadratisches Loch",
+        "Loch mit vier Ecken",
+        "viereckige Öffnung"
+      ]
+    },
+    "033": {
+      "term": "Profilbohrung",
+      "definition": "Öffnung mit der Kontur des Gegenstücks.",
+      "search": [
+        "Formloch",
+        "D förmiges Loch",
+        "unrundes Loch",
+        "Loch mit besonderer Form"
+      ]
+    },
+    "034": {
+      "term": "Querbohrung",
+      "definition": "Bohrung quer zur Bauteilachse.",
+      "search": [
+        "Loch seitlich durch die Welle",
+        "Bohrung quer",
+        "Loch durch den Zylinder"
+      ]
+    },
+    "035": {
+      "term": "Sich kreuzende Bohrungen",
+      "definition": "Bohrungen, die im Bauteil aufeinandertreffen.",
+      "search": [
+        "Kreuzbohrung",
+        "Löcher treffen sich innen",
+        "zwei Löcher kreuzen sich",
+        "innen verbundene Löcher"
+      ]
+    },
+    "036": {
+      "term": "Passfedernut",
+      "definition": "Nimmt die Passfeder zwischen Welle und Nabe auf.",
+      "search": [
+        "Keilnut",
+        "Federnut",
+        "Schlitz in der Welle",
+        "Nut damit das Rad nicht rutscht",
+        "Längsnut"
+      ]
+    },
+    "037": {
+      "term": "Ringnut",
+      "definition": "Kreisförmige Nut um eine Achse.",
+      "search": [
+        "umlaufende Nut",
+        "Nut für O-Ring",
+        "ringförmige Rille",
+        "Rille rund um die Welle"
+      ]
+    },
+    "038": {
+      "term": "T-Nut",
+      "definition": "Nut mit Vorsprüngen, die den Schraubenkopf halten.",
+      "search": [
+        "T Nut",
+        "Nut wie im Aluprofil",
+        "Nut für Schraubenkopf",
+        "T förmige Schiene",
+        "Kanal für einen Schraubenkopf"
+      ]
+    },
+    "039": {
+      "term": "Schwalbenschwanznut",
+      "definition": "Schräge Flanken halten den Schieber in der Führung.",
+      "search": [
+        "Schwalbenschwanzführung",
+        "unten breitere Nut",
+        "trapezförmige Nut",
+        "Teil zum Einschieben"
+      ]
+    },
+    "040": {
+      "term": "V-Nut",
+      "definition": "Schräge Flanken zentrieren einen Rundstab.",
+      "search": [
+        "Prismennut",
+        "V förmige Rille",
+        "Nut für runde Stange",
+        "keilförmige Nut"
+      ]
+    },
+    "041": {
+      "term": "Narbung",
+      "definition": "Von der Form übertragene Oberflächenstruktur.",
+      "search": [
+        "Textur",
+        "Körnung",
+        "lederartige Kunststoffoberfläche",
+        "strukturierter Kunststoff",
+        "Muster am Gehäuse"
+      ]
+    },
+    "042": {
+      "term": "Wanddicke",
+      "definition": "Abstand zwischen den beiden Wandflächen.",
+      "search": [
+        "Wandstärke",
+        "wie dick die Wand ist",
+        "Dicke des Kunststoffs",
+        "Gehäusedicke"
+      ]
+    },
+    "043": {
+      "term": "Gleichmäßige Wanddicke",
+      "definition": "Aushöhlen vermeidet örtliche Materialanhäufungen.",
+      "search": [
+        "Auskernen",
+        "überall gleich dick",
+        "dicke Stellen aushöhlen",
+        "keine dicken Stellen"
+      ]
+    },
+    "044": {
+      "term": "Entformungsrichtung",
+      "definition": "Bewegungsrichtung der Formhälfte beim Entformen.",
+      "search": [
+        "Öffnungsrichtung",
+        "Richtung in der die Form öffnet",
+        "Teil aus der Form ziehen",
+        "Entnahmerichtung"
+      ]
+    },
+    "045": {
+      "term": "Entformungsschräge",
+      "definition": "Wandneigung, die das Entformen erleichtert.",
+      "search": [
+        "Formschräge",
+        "Aushebeschräge",
+        "schräge Wände zum Entformen",
+        "leichte Neigung für die Form",
+        "Teil löst sich leichter"
+      ]
+    },
+    "046": {
+      "term": "Hinterschnitt",
+      "definition": "Behindert das geradlinige Entformen.",
+      "search": [
+        "Teil hängt in der Form fest",
+        "Haken blockiert das Entformen",
+        "Form lässt sich nicht öffnen"
+      ]
+    },
+    "047": {
+      "term": "Formtrennlinie",
+      "definition": "Sichtbare Naht am Übergang der Formhälften.",
+      "search": [
+        "Trennfuge",
+        "Trennnaht",
+        "Linie rund um das Kunststoffteil",
+        "Naht am Kunststoff",
+        "wo die Formhälften zusammenkommen"
+      ]
+    },
+    "048": {
+      "term": "Anschnitt",
+      "definition": "Eintritt der Schmelze in den Formhohlraum.",
+      "search": [
+        "Anspritzpunkt",
+        "wo der Kunststoff einfließt",
+        "Einspritzpunkt",
+        "Einspritzstelle"
+      ]
+    },
+    "049": {
+      "term": "Verteilerkanal",
+      "definition": "Leitet die Schmelze zu einem oder mehreren Anschnitten.",
+      "search": [
+        "Angusskanal",
+        "Kanal für flüssigen Kunststoff",
+        "Rahmen am Modellbausatz"
+      ]
+    },
+    "050": {
+      "term": "Auswerferstift",
+      "definition": "Drückt das Teil aus der Form.",
+      "search": [
+        "Ausstoßer",
+        "Stift der das Teil herausdrückt",
+        "runde Abdrücke im Kunststoff",
+        "Teil auswerfen"
+      ]
+    },
+    "051": {
+      "term": "Formkern",
+      "definition": "Vorsprung im Werkzeug, der eine Innenfläche formt.",
+      "search": [
+        "Kern",
+        "innere Hälfte der Form",
+        "macht den Hohlraum im Teil",
+        "männliche Formhälfte"
+      ]
+    },
+    "052": {
+      "term": "Kavität",
+      "definition": "Hohlraum im Werkzeug, der dem Teil seine Form gibt.",
+      "search": [
+        "Formnest",
+        "Formhohlraum",
+        "Hohlraum der Form",
+        "weibliche Formhälfte",
+        "leerer Raum für Kunststoff"
+      ]
+    },
+    "053": {
+      "term": "Einfallstelle",
+      "definition": "Delle durch Schwindung beim Abkühlen.",
+      "search": [
+        "Einfall",
+        "Delle im Kunststoff",
+        "eingesunkene Stelle",
+        "Vertiefung über einer Rippe"
+      ]
+    },
+    "054": {
+      "term": "Verzug",
+      "definition": "Verformung durch ungleichmäßige Schwindung oder Spannungen.",
+      "search": [
+        "Verwerfung",
+        "verbogenes Teil",
+        "nach dem Abkühlen krumm",
+        "Ecken heben sich"
+      ]
+    },
+    "055": {
+      "term": "Bindenaht",
+      "definition": "Naht am Zusammentreffen zweier Schmelzefronten.",
+      "search": [
+        "Fließnaht",
+        "Linie wo Kunststoff zusammenfließt",
+        "schwache Stelle hinter dem Loch",
+        "sichtbare Linie im Kunststoff"
+      ]
+    },
+    "056": {
+      "term": "Unvollständige Füllung",
+      "definition": "Die Schmelze füllt die Form nur teilweise aus.",
+      "search": [
+        "Kurzschuss",
+        "Unterfüllung",
+        "unvollständiges Kunststoffteil",
+        "Form nicht gefüllt",
+        "fehlende Ecke"
+      ]
+    },
+    "057": {
+      "term": "Schnappverbindung",
+      "definition": "Eine Lasche federt zurück und rastet ein.",
+      "search": [
+        "Rasthaken",
+        "Schnapphaken",
+        "einrasten ohne Schrauben",
+        "Klickverbindung",
+        "Haken aus Kunststoff",
+        "Clip"
+      ]
+    },
+    "058": {
+      "term": "Scharnier",
+      "definition": "Erlaubt Bauteilen, um eine Achse zu schwenken.",
+      "search": [
+        "Gelenk",
+        "Türscharnier",
+        "Deckel aufklappen",
+        "Drehgelenk für Klappe"
+      ]
+    },
+    "059": {
+      "term": "Umspritzen",
+      "definition": "Kunststoff umschließt ein eingelegtes Teil.",
+      "search": [
+        "Einlegeteil",
+        "Einlegetechnik",
+        "Metallmutter im Kunststoff",
+        "Metall mit Kunststoff umspritzt",
+        "eingegossenes Metallteil"
+      ]
+    },
+    "060": {
+      "term": "Anlagefläche",
+      "definition": "Berührt nach der Montage das Gegenstück.",
+      "search": [
+        "Kontaktfläche",
+        "Fügefläche",
+        "wo sich zwei Teile berühren",
+        "Trennfläche am Gehäuse"
+      ]
+    },
+    "061": {
+      "term": "Feinkörnige Struktur",
+      "definition": "Feine Unebenheiten streuen das Licht.",
+      "search": [
+        "Seidenmatt",
+        "feinkörnige Oberfläche",
+        "leicht rauhes Metall",
+        "sandige Struktur"
+      ]
+    },
+    "062": {
+      "term": "Strichschliff",
+      "definition": "Feine parallele Schleifspuren an der Oberfläche.",
+      "search": [
+        "Bürstschliff",
+        "gebürstet",
+        "gebürstetes Metall",
+        "feine gerade Linien",
+        "gebürstetes Aluminium"
+      ]
+    },
+    "063": {
+      "term": "Spiegelpolitur",
+      "definition": "Glatte Oberfläche mit scharfem Spiegelbild.",
+      "search": [
+        "Hochglanzpolitur",
+        "poliert wie ein Spiegel",
+        "glänzendes Metall",
+        "man sieht sich darin"
+      ]
+    },
+    "064": {
+      "term": "Matte Oberfläche",
+      "definition": "Streut Licht und glänzt kaum.",
+      "search": [
+        "Mattierung",
+        "nicht glänzend",
+        "stumpfe Oberfläche",
+        "keine Spiegelung"
+      ]
+    },
+    "065": {
+      "term": "Glanz",
+      "definition": "Maß für die gerichtete Lichtreflexion.",
+      "search": [
+        "Glanzgrad",
+        "wie stark es glänzt",
+        "glänzende Oberfläche",
+        "Lichtreflexion"
+      ]
+    },
+    "066": {
+      "term": "Oberflächenrauheit",
+      "definition": "Kleine Erhebungen und Vertiefungen einer Oberfläche.",
+      "search": [
+        "Rauigkeit",
+        "Rauheit",
+        "Ra",
+        "wie rau es ist",
+        "kleine Unebenheiten",
+        "glatt oder rau",
+        "Ra Wert"
+      ]
+    },
+    "067": {
+      "term": "Grat",
+      "definition": "Dünner Materialüberstand an einer Schnittkante.",
+      "search": [
+        "Schnittgrat",
+        "scharfer Rest an der Kante",
+        "rauer Rand nach dem Schneiden",
+        "Metallrest nach dem Bohren"
+      ]
+    },
+    "068": {
+      "term": "Entgraten",
+      "definition": "Beseitigen scharfer Rückstände an Schnittkanten.",
+      "search": [
+        "Grat entfernen",
+        "scharfe Kanten entfernen",
+        "nach dem Schneiden säubern",
+        "Kanten feilen"
+      ]
+    },
+    "069": {
+      "term": "Strahlen",
+      "definition": "Auftreffende Körner reinigen oder strukturieren die Oberfläche.",
+      "search": [
+        "Sandstrahlen",
+        "Strahlbearbeitung",
+        "mit Sand reinigen",
+        "Perlstrahlen"
+      ]
+    },
+    "070": {
+      "term": "Schwabbeln",
+      "definition": "Eine weiche Scheibe poliert die Oberfläche durch Reibung.",
+      "search": [
+        "Polieren",
+        "Glanzpolieren",
+        "mit weicher Scheibe polieren",
+        "Polierscheibe",
+        "Metall zum Glänzen bringen"
+      ]
+    },
+    "071": {
+      "term": "Lackieren",
+      "definition": "Flüssiger Lack bildet einen Schutzfilm.",
+      "search": [
+        "Anstrich",
+        "Farbe sprühen",
+        "Farbschicht",
+        "mit Lack besprühen"
+      ]
+    },
+    "072": {
+      "term": "Pulverbeschichten",
+      "definition": "Aufgeschmolzenes Pulver bildet eine geschlossene Schicht.",
+      "search": [
+        "Pulverlackieren",
+        "Pulverbeschichtung",
+        "Pulver im Ofen eingebrannt",
+        "trockene Farbe backen",
+        "Beschichtung am Fahrradrahmen"
+      ]
+    },
+    "073": {
+      "term": "Metallbeschichtung",
+      "definition": "Eine dünne Metallschicht wird auf dem Bauteil abgeschieden.",
+      "search": [
+        "Galvanisieren",
+        "Metallisieren",
+        "verchromen",
+        "vernickeln",
+        "dünne Metallschicht",
+        "verzinken"
+      ]
+    },
+    "074": {
+      "term": "Eloxieren",
+      "definition": "Elektrochemischer Aufbau einer Oxidschicht.",
+      "search": [
+        "Anodisieren",
+        "Eloxal",
+        "farbiges Aluminium",
+        "harte Schicht auf Aluminium",
+        "Alu eloxiert"
+      ]
+    },
+    "075": {
+      "term": "Brünieren",
+      "definition": "Auf Stahl entsteht eine dünne schwarze Oxidschicht.",
+      "search": [
+        "Schwarzoxidieren",
+        "schwarze Schrauben",
+        "Stahl schwärzen",
+        "brünierter Stahl"
+      ]
+    },
+    "076": {
+      "term": "Abdecken",
+      "definition": "Schützt Bereiche vor dem Beschichten.",
+      "search": [
+        "Maskieren",
+        "Abkleben",
+        "abkleben vor dem Lackieren",
+        "Klebeband",
+        "vor Farbe schützen"
+      ]
+    },
+    "077": {
+      "term": "Schichtdicke",
+      "definition": "Dicke der auf dem Grundwerkstoff liegenden Schicht.",
+      "search": [
+        "Beschichtungsdicke",
+        "wie dick der Lack ist",
+        "Dicke der Farbschicht",
+        "wie viele Mikrometer"
+      ]
+    },
+    "078": {
+      "term": "Prägemarkierung",
+      "definition": "Ein Stempel drückt ein Zeichen in den Werkstoff.",
+      "search": [
+        "Stempeln",
+        "Schlagzahlen",
+        "Buchstaben ins Metall geschlagen",
+        "eingeschlagene Nummer",
+        "Schlagstempel"
+      ]
+    },
+    "079": {
+      "term": "Siebdruck",
+      "definition": "Farbe gelangt durch die offenen Stellen eines Siebs.",
+      "search": [
+        "Druck durch ein Sieb",
+        "Farbe durch Schablone",
+        "Logo aufdrucken"
+      ]
+    },
+    "080": {
+      "term": "Laserbeschriftung",
+      "definition": "Ein gebündelter Strahl verändert die Oberfläche gezielt.",
+      "search": [
+        "Lasermarkierung",
+        "Lasergravur",
+        "Text mit Laser einbrennen",
+        "mit Licht graviert"
+      ]
+    },
+    "081": {
+      "term": "Sechskantschraube",
+      "definition": "Kopf mit sechs Flächen für den Schraubenschlüssel.",
+      "search": [
+        "Außensechskant",
+        "Schraube für Schraubenschlüssel",
+        "Schraube mit sechs Ecken",
+        "normale Schraube"
+      ]
+    },
+    "082": {
+      "term": "Zylinderschraube mit Innensechskant",
+      "definition": "Zylindrischer Kopf mit sechskantiger Aufnahme.",
+      "search": [
+        "Inbusschraube",
+        "Inbus",
+        "Innensechskantschraube",
+        "Schraube für Inbusschlüssel",
+        "Schraube mit Sechskantloch",
+        "runder Kopf mit Loch"
+      ]
+    },
+    "083": {
+      "term": "Senkschraube",
+      "definition": "Der konische Kopf schließt bündig mit der Oberfläche ab.",
+      "search": [
+        "Senkkopfschraube",
+        "Schraube mit flachem Kopf",
+        "kegeliger Kopf",
+        "Schraube schließt bündig ab"
+      ]
+    },
+    "084": {
+      "term": "Linsenschraube",
+      "definition": "Flach gewölbter Kopf mit ebener Unterseite.",
+      "search": [
+        "Linsenkopfschraube",
+        "Flachrundschraube",
+        "Schraube mit rundem Kopf",
+        "gewölbter Kopf",
+        "Kopf steht über"
+      ]
+    },
+    "085": {
+      "term": "Gewindestift",
+      "definition": "Drückt zum Feststellen gegen ein Bauteil.",
+      "search": [
+        "Madenschraube",
+        "Stellschraube",
+        "Schraube ohne Kopf",
+        "kleine Schraube hält Rad auf Welle",
+        "Wurmschraube"
+      ]
+    },
+    "086": {
+      "term": "Selbstschneidende Schraube",
+      "definition": "Erzeugt beim Eindrehen ihr Gegengewinde.",
+      "search": [
+        "Blechschraube",
+        "Gewindeschneidschraube",
+        "Schraube schneidet eigenes Gewinde",
+        "Schraube für Kunststoff"
+      ]
+    },
+    "087": {
+      "term": "Stiftschraube",
+      "definition": "Kopfloser Bolzen mit Gewinde an beiden Enden.",
+      "search": [
+        "Stehbolzen",
+        "Gewindestange",
+        "Gewinde an beiden Enden",
+        "Schraubenbolzen ohne Kopf"
+      ]
+    },
+    "088": {
+      "term": "Sechskantmutter",
+      "definition": "Sechs Außenflächen und ein Innengewinde.",
+      "search": [
+        "Mutter",
+        "sechseckige Mutter",
+        "wird auf die Schraube gedreht",
+        "Schraubenmutter"
+      ]
+    },
+    "089": {
+      "term": "Unterlegscheibe",
+      "definition": "Flacher Ring zur Verteilung der Klemmkraft.",
+      "search": [
+        "Beilagscheibe",
+        "U-Scheibe",
+        "Ring unter der Schraube",
+        "flacher Ring",
+        "Scheibe unter der Mutter"
+      ]
+    },
+    "090": {
+      "term": "Federring",
+      "definition": "Geschlitzter, schraubenförmiger Ring, der unter Last federt.",
+      "search": [
+        "geteilter Federring",
+        "Schraubenfederring",
+        "geschlitzter Ring",
+        "damit sich die Mutter nicht löst",
+        "federnder Ring"
+      ]
+    },
+    "091": {
+      "term": "Gewindesteigung",
+      "definition": "Axialer Abstand benachbarter Gewindespitzen.",
+      "search": [
+        "Steigung",
+        "Abstand zwischen den Gewindegängen",
+        "feines oder grobes Gewinde",
+        "Gewindeabstand"
+      ]
+    },
+    "092": {
+      "term": "Nutzbare Gewindetiefe",
+      "definition": "Länge der vollständigen Gewindegänge in einer Bohrung.",
+      "search": [
+        "Gewindelänge",
+        "wie tief die Schraube geht",
+        "nutzbares Gewinde",
+        "Tiefe des Gewindes"
+      ]
+    },
+    "093": {
+      "term": "Länge unter Kopf",
+      "definition": "Abstand von der Kopfunterseite bis zum Schraubenende.",
+      "search": [
+        "Schraubenlänge",
+        "wie lang die Schraube ist",
+        "Schraubenlänge ohne Kopf",
+        "Länge der Schraube"
+      ]
+    },
+    "094": {
+      "term": "Schlüsselweite",
+      "definition": "Abstand gegenüberliegender paralleler Schlüsselflächen.",
+      "search": [
+        "SW",
+        "welcher Schlüssel passt",
+        "Breite der Mutter",
+        "Abstand der flachen Seiten"
+      ]
+    },
+    "095": {
+      "term": "Auflagefläche",
+      "definition": "Kontaktfläche zur Übertragung der Klemmkraft.",
+      "search": [
+        "Kopfauflage",
+        "Unterseite des Schraubenkopfs",
+        "wo der Kopf aufliegt",
+        "Fläche unter dem Kopf"
+      ]
+    },
+    "096": {
+      "term": "Anziehdrehmoment",
+      "definition": "Drehmoment zum Anziehen einer Schraubverbindung.",
+      "search": [
+        "Anzugsmoment",
+        "Anzugsdrehmoment",
+        "wie fest anziehen",
+        "Schraube festziehen",
+        "Drehmomentschlüssel"
+      ]
+    },
+    "097": {
+      "term": "Passstift",
+      "definition": "Genau eingepasster Stift zur Ausrichtung von Teilen.",
+      "search": [
+        "Zylinderstift",
+        "Stift zum Ausrichten",
+        "Metallstift zwischen zwei Teilen"
+      ]
+    },
+    "098": {
+      "term": "Niet",
+      "definition": "Durch Stauchen eines Endes verbindet der Schaft mehrere Lagen.",
+      "search": [
+        "Niete",
+        "Popniete",
+        "Bleche dauerhaft verbinden",
+        "ohne Schrauben verbinden"
+      ]
+    },
+    "099": {
+      "term": "Sicherungsring",
+      "definition": "Begrenzt in einer Nut die axiale Bewegung.",
+      "search": [
+        "Seegerring",
+        "Sprengring",
+        "Ring in der Nut",
+        "hält das Lager auf der Welle",
+        "Federring für Wellen"
+      ]
+    },
+    "100": {
+      "term": "Splint",
+      "definition": "Nach dem Einstecken werden die Schenkel aufgebogen.",
+      "search": [
+        "Sicherungssplint",
+        "gebogener Drahtstift",
+        "Stift zum Umbiegen",
+        "sichert die Mutter"
+      ]
+    },
+    "101": {
+      "term": "Blechdicke",
+      "definition": "Abstand zwischen den beiden Blechflächen.",
+      "search": [
+        "Blechstärke",
+        "wie dick das Blech ist",
+        "Stärke des Blechs"
+      ]
+    },
+    "102": {
+      "term": "Zuschnitt",
+      "definition": "Vor dem Umformen zugeschnittenes Blechstück.",
+      "search": [
+        "Platine",
+        "flaches Stück vor dem Biegen",
+        "ausgeschnittenes Blech",
+        "Rohteil aus Blech"
+      ]
+    },
+    "103": {
+      "term": "Abwicklung",
+      "definition": "Ebene Kontur des aufgefalteten Blechteils.",
+      "search": [
+        "Blechabwicklung",
+        "aufgeklappte Form",
+        "flache Zeichnung vom Biegeteil",
+        "Schnittmuster fürs Blech"
+      ]
+    },
+    "104": {
+      "term": "Biegelinie",
+      "definition": "Kennzeichnet die Stelle, an der das Blech gebogen wird.",
+      "search": [
+        "Kantlinie",
+        "wo gefaltet wird",
+        "Knicklinie",
+        "Linie zum Biegen"
+      ]
+    },
+    "105": {
+      "term": "Innenbiegeradius",
+      "definition": "Radius auf der Innenseite einer Biegung.",
+      "search": [
+        "Biegeradius",
+        "wie eng die Biegung ist",
+        "Rundung innen im Knick"
+      ]
+    },
+    "106": {
+      "term": "Biegefreistellung",
+      "definition": "Einschnitt gegen Risse am Ende einer Biegung.",
+      "search": [
+        "Biegefreischnitt",
+        "Freischnitt",
+        "Biegefreistich",
+        "kleiner Schnitt damit das Blech nicht reißt",
+        "Kerbe am Ende der Biegung",
+        "Schlitz neben dem Knick"
+      ]
+    },
+    "107": {
+      "term": "L-Biegung",
+      "definition": "Eine rechtwinklige Biegung im Blech.",
+      "search": [
+        "Winkelprofil",
+        "einmal gebogenes Blech",
+        "90 Grad Biegung",
+        "Blechwinkel"
+      ]
+    },
+    "108": {
+      "term": "U-Biegung",
+      "definition": "Beide Seiten werden in dieselbe Richtung gebogen.",
+      "search": [
+        "U-Profil",
+        "Blech wie eine Rinne",
+        "zweimal in gleiche Richtung gebogen",
+        "U Profil"
+      ]
+    },
+    "109": {
+      "term": "Z-Biegung",
+      "definition": "Gegenläufige Biegungen versetzen parallele Flächen.",
+      "search": [
+        "Kröpfung",
+        "Versatz",
+        "Blech mit Stufe",
+        "zwei entgegengesetzte Biegungen",
+        "versetztes Blech"
+      ]
+    },
+    "110": {
+      "term": "Umschlag",
+      "definition": "Umgelegter Rand verdeckt die Schnittkante und versteift das Blech.",
+      "search": [
+        "Saum",
+        "Umbördelung",
+        "umgeschlagene Kante",
+        "Blechrand umgelegt",
+        "sichere Blechkante"
+      ]
+    },
+    "111": {
+      "term": "Blechdurchzug",
+      "definition": "Geformter Kragen verlängert die Lochwand.",
+      "search": [
+        "Kragendurchzug",
+        "Durchzug",
+        "Kragenziehen",
+        "Loch mit hochgezogenem Rand",
+        "Kragen aus dem Blech",
+        "mehr Gewinde im dünnen Blech"
+      ]
+    },
+    "112": {
+      "term": "Sicke",
+      "definition": "Schmale längliche Erhebung zur Blechversteifung.",
+      "search": [
+        "Versteifungssicke",
+        "längliche Wölbung im Blech",
+        "gepresste Rippe",
+        "Blech versteifen"
+      ]
+    },
+    "113": {
+      "term": "Prägung",
+      "definition": "Örtlich in ein Blech gedrückte Form.",
+      "search": [
+        "Einprägung",
+        "erhabene Form im Blech",
+        "von hinten gedrückte Beule",
+        "gepresstes Logo"
+      ]
+    },
+    "114": {
+      "term": "Tiefziehen",
+      "definition": "Ein Stempel zieht das Blech in eine Matrize zu einem Napf.",
+      "search": [
+        "Napfziehen",
+        "Becher aus flachem Blech",
+        "Topf pressen",
+        "Napf ziehen"
+      ]
+    },
+    "115": {
+      "term": "Lüftungskieme",
+      "definition": "Schlitz mit aufgestellter Kante zur Luftführung.",
+      "search": [
+        "Lüftungsschlitz",
+        "Luftschlitze im Blech",
+        "Lüftungsöffnungen",
+        "Belüftungsgitter"
+      ]
+    },
+    "116": {
+      "term": "Stumpfstoß",
+      "definition": "Kanten liegen in einer Ebene aneinander.",
+      "search": [
+        "Stumpfverbindung",
+        "Kante an Kante verbunden",
+        "Enden nebeneinander",
+        "stumpf verbunden",
+        "Bleche stoßen Kante an Kante"
+      ]
+    },
+    "117": {
+      "term": "Überlappstoß",
+      "definition": "Ein Blech überdeckt einen Teil des anderen.",
+      "search": [
+        "Überlappung",
+        "überlappende Bleche",
+        "ein Blech über dem anderen"
+      ]
+    },
+    "118": {
+      "term": "Kehlnaht",
+      "definition": "Annähernd dreieckige Naht zwischen angewinkelten Flächen.",
+      "search": [
+        "Schweißnaht",
+        "Schweißnaht in der Ecke",
+        "dreieckige Schweißnaht",
+        "T Stoß schweißen"
+      ]
+    },
+    "119": {
+      "term": "Schweißpunkt",
+      "definition": "Eine Schweißlinse verbindet überlappende Bleche lokal.",
+      "search": [
+        "Punktschweißen",
+        "Schweißpunkte",
+        "Punkte an der Autokarosserie",
+        "kleine runde Schweißungen"
+      ]
+    },
+    "120": {
+      "term": "Durchgehende Schweißnaht",
+      "definition": "Verläuft ohne Unterbrechung entlang der Fuge.",
+      "search": [
+        "Endlosnaht",
+        "Schweißnaht ohne Lücken",
+        "lange durchgehende Naht",
+        "dichte Schweißnaht"
+      ]
+    },
+    "121": {
+      "term": "Welle",
+      "definition": "Drehendes Bauteil, das Drehmoment überträgt oder Teile trägt.",
+      "search": [
+        "Antriebswelle",
+        "drehende Stange",
+        "Achse",
+        "runder Stab der sich dreht"
+      ]
+    },
+    "122": {
+      "term": "Wellenabsatz",
+      "definition": "Durchmesserstufe zur axialen Positionierung von Teilen.",
+      "search": [
+        "Wellenschulter",
+        "Absatz auf der Welle",
+        "dickerer Teil der Welle",
+        "Anschlag für das Lager"
+      ]
+    },
+    "123": {
+      "term": "Nabe",
+      "definition": "Mittlerer Teil eines Rades, der auf der Welle sitzt.",
+      "search": [
+        "Radnabe",
+        "Mitte vom Rad",
+        "Zentrum des Zahnrads",
+        "Teil des Rades auf der Achse"
+      ]
+    },
+    "124": {
+      "term": "Passfeder",
+      "definition": "Rechteckige Leiste zur Drehmomentübertragung an der Welle.",
+      "search": [
+        "Parallelkeil",
+        "Passfederverbindung",
+        "kleiner Stab zwischen Welle und Rad",
+        "verhindert Durchrutschen",
+        "Metallklotz in der Welle"
+      ]
+    },
+    "125": {
+      "term": "Keilwellenprofil",
+      "definition": "Mehrere Zähne verbinden Welle und Nabe.",
+      "search": [
+        "Keilwelle",
+        "Vielkeilprofil",
+        "Welle mit Rillen",
+        "gezahnte Welle",
+        "Welle mit vielen Rippen"
+      ]
+    },
+    "126": {
+      "term": "Kupplung",
+      "definition": "Überträgt Drehmoment zwischen Wellen.",
+      "search": [
+        "Wellenkupplung",
+        "verbindet zwei Wellen",
+        "Motor mit Spindel verbinden",
+        "Wellenverbinder"
+      ]
+    },
+    "127": {
+      "term": "Kugellager",
+      "definition": "Kugeln rollen zwischen Laufbahnen und stützen die Welle.",
+      "search": [
+        "Wälzlager",
+        "Ring mit Kugeln",
+        "dreht sich leicht",
+        "Skateboard Lager"
+      ]
+    },
+    "128": {
+      "term": "Rollenlager",
+      "definition": "Rollen übertragen Lasten zwischen den Laufbahnen.",
+      "search": [
+        "Zylinderrollenlager",
+        "Wälzlager",
+        "Ring mit Zylindern",
+        "Lager für schwere Last",
+        "Rollen statt Kugeln"
+      ]
+    },
+    "129": {
+      "term": "Gleitlager",
+      "definition": "Eine Gleitfläche stützt die bewegte Welle.",
+      "search": [
+        "Buchse",
+        "Lagerbuchse",
+        "Gleitbuchse",
+        "Lager ohne Kugeln",
+        "Messinghülse auf der Welle"
+      ]
+    },
+    "130": {
+      "term": "Linearführung",
+      "definition": "Schiene und Wagen führen eine geradlinige Bewegung.",
+      "search": [
+        "Führungsschiene",
+        "Schiene mit Schlitten",
+        "gerade gleiten",
+        "Schiene im 3D Drucker"
+      ]
+    },
+    "131": {
+      "term": "Kugelgewindetrieb",
+      "definition": "Umlaufende Kugeln wandeln Drehung in Vorschub um.",
+      "search": [
+        "Kugelumlaufspindel",
+        "Kugelspindel",
+        "Spindel mit Kugeln",
+        "CNC Achse",
+        "wandelt Drehung in Linearbewegung"
+      ]
+    },
+    "132": {
+      "term": "Geradverzahntes Stirnrad",
+      "definition": "Zähne verlaufen parallel zur Radachse.",
+      "search": [
+        "Stirnrad",
+        "Zahnrad",
+        "normales Zahnrad",
+        "gerade Zähne",
+        "Rad mit Zähnen"
+      ]
+    },
+    "133": {
+      "term": "Schrägverzahntes Stirnrad",
+      "definition": "Zähne verlaufen schraubenförmig um das Rad.",
+      "search": [
+        "Schrägverzahnung",
+        "Zahnrad",
+        "Zahnrad mit schrägen Zähnen",
+        "schräge Zähne",
+        "leises Zahnrad"
+      ]
+    },
+    "134": {
+      "term": "Kegelrad",
+      "definition": "Kegelförmiges Zahnrad für sich schneidende Achsen.",
+      "search": [
+        "Kegelzahnrad",
+        "kegelförmiges Zahnrad",
+        "Zahnräder im rechten Winkel",
+        "Drehrichtung um 90 Grad ändern"
+      ]
+    },
+    "135": {
+      "term": "Zahnstange und Ritzel",
+      "definition": "Zahnrad und Zahnstange wandeln Drehung in Vorschub um.",
+      "search": [
+        "Zahnstangengetriebe",
+        "Zahnrad auf einer Zahnstange",
+        "gerade Stange mit Zähnen",
+        "Lenkung"
+      ]
+    },
+    "136": {
+      "term": "Riemenscheibe",
+      "definition": "Rad mit einer Rille für Riemen oder Seil.",
+      "search": [
+        "Seilrolle",
+        "Rad für einen Riemen",
+        "Rad mit Rille",
+        "Rolle für ein Seil"
+      ]
+    },
+    "137": {
+      "term": "Zahnriemen",
+      "definition": "Die Zähne halten die Wellen im Gleichlauf.",
+      "search": [
+        "Synchronriemen",
+        "Riemen mit Zähnen",
+        "gezahnter Gummiriemen",
+        "Riemen im 3D Drucker",
+        "GT2"
+      ]
+    },
+    "138": {
+      "term": "Kettenrad",
+      "definition": "Die Zähne greifen in eine Kette ein.",
+      "search": [
+        "Kettenritzel",
+        "Fahrrad Kettenblatt",
+        "Zahnrad für die Kette",
+        "Ritzel am Fahrrad"
+      ]
+    },
+    "139": {
+      "term": "Modul",
+      "definition": "Teilkreisdurchmesser geteilt durch Zähnezahl.",
+      "search": [
+        "Zahnradmodul",
+        "Größe der Zähne",
+        "wie groß die Zähne sind",
+        "Zahngröße"
+      ]
+    },
+    "140": {
+      "term": "Zahnflankenspiel",
+      "definition": "Spiel zwischen Zahnflanken bei Änderung der Drehrichtung.",
+      "search": [
+        "Umkehrspiel",
+        "Flankenspiel",
+        "Spiel zwischen Zahnrädern",
+        "Zahnräder wackeln",
+        "lockeres Getriebe"
+      ]
+    },
+    "141": {
+      "term": "Durchmesser",
+      "definition": "Strecke durch den Mittelpunkt von Kreisrand zu Kreisrand.",
+      "search": [
+        "Ø",
+        "wie breit der Kreis ist",
+        "Breite des runden Lochs",
+        "quer durch den Kreis"
+      ]
+    },
+    "142": {
+      "term": "Radius",
+      "definition": "Abstand vom Mittelpunkt zur Kreislinie.",
+      "search": [
+        "Halbmesser",
+        "halber Durchmesser",
+        "von der Mitte zum Rand",
+        "halbe Breite vom Kreis"
+      ]
+    },
+    "143": {
+      "term": "Teilung",
+      "definition": "Abstand aufeinanderfolgender gleichartiger Elemente.",
+      "search": [
+        "Raster",
+        "Abstand zwischen Löchern",
+        "Lochabstand",
+        "regelmäßiger Abstand"
+      ]
+    },
+    "144": {
+      "term": "Lochkreisdurchmesser",
+      "definition": "Durchmesser des Kreises durch die Lochmitten.",
+      "search": [
+        "LK",
+        "Lochkreis",
+        "PCD",
+        "Löcher im Kreis",
+        "Schrauben rund um die Mitte"
+      ]
+    },
+    "145": {
+      "term": "Achsabstand",
+      "definition": "Abstand zwischen zwei Achsen oder Mittelpunkten.",
+      "search": [
+        "Mittenabstand",
+        "Abstand zwischen zwei Wellen",
+        "wie weit Zahnräder auseinander sind",
+        "Mitte zu Mitte"
+      ]
+    },
+    "146": {
+      "term": "Randabstand",
+      "definition": "Abstand von der Lochmitte zu einer festgelegten Kante.",
+      "search": [
+        "Kantenabstand",
+        "wie nah das Loch am Rand ist",
+        "Loch zu nah an der Kante",
+        "Abstand zum Rand"
+      ]
+    },
+    "147": {
+      "term": "Maßtoleranz",
+      "definition": "Differenz zwischen Höchstmaß und Mindestmaß.",
+      "search": [
+        "Toleranz",
+        "erlaubter Maßfehler",
+        "wie genau das Teil sein muss",
+        "plus minus",
+        "erlaubte Abweichung"
+      ]
+    },
+    "148": {
+      "term": "Einseitige Toleranz",
+      "definition": "Abweichung nur zu einer Seite des Nennmaßes erlaubt.",
+      "search": [
+        "nur größer nie kleiner",
+        "nur plus",
+        "Abweichung nur in eine Richtung"
+      ]
+    },
+    "149": {
+      "term": "Bezug",
+      "definition": "Ideale Referenz zum Positionieren oder Ausrichten.",
+      "search": [
+        "Bezugsebene",
+        "Bezugsfläche",
+        "von hier messen",
+        "Referenzfläche"
+      ]
+    },
+    "150": {
+      "term": "Geradheit",
+      "definition": "Abweichung einer Linie von einer Geraden.",
+      "search": [
+        "Geradheitstoleranz",
+        "ob die Linie gerade ist",
+        "wie gerade die Kante ist"
+      ]
+    },
+    "151": {
+      "term": "Ebenheit",
+      "definition": "Abweichung einer Fläche von einer Ebene.",
+      "search": [
+        "Planheit",
+        "ob die Fläche eben ist",
+        "wellige Oberfläche",
+        "wie flach die Platte ist"
+      ]
+    },
+    "152": {
+      "term": "Rundheit",
+      "definition": "Abweichung eines runden Querschnitts vom Kreis.",
+      "search": [
+        "Kreisform",
+        "ob es wirklich rund ist",
+        "unrund",
+        "oval statt rund"
+      ]
+    },
+    "153": {
+      "term": "Parallelität",
+      "definition": "Abweichung von der parallelen Ausrichtung zum Bezug.",
+      "search": [
+        "zwei Flächen überall gleich weit",
+        "ob die Flächen parallel sind",
+        "nicht geneigt"
+      ]
+    },
+    "154": {
+      "term": "Rechtwinkligkeit",
+      "definition": "Abweichung vom rechten Winkel zum Bezug.",
+      "search": [
+        "Senkrechtheit",
+        "ob es im rechten Winkel steht",
+        "Wand steht schief",
+        "90 Grad zur Fläche"
+      ]
+    },
+    "155": {
+      "term": "Position",
+      "definition": "Abweichung von der Sollposition.",
+      "search": [
+        "Positionstoleranz",
+        "Loch an der falschen Stelle",
+        "Loch verschoben",
+        "sitzt das Loch richtig"
+      ]
+    },
+    "156": {
+      "term": "Spiel",
+      "definition": "Freier Raum zwischen zwei Flächen.",
+      "search": [
+        "Spalt",
+        "Luft",
+        "Spalt zwischen Teilen",
+        "Abstand damit sich Teile nicht berühren",
+        "Platz zum Bewegen"
+      ]
+    },
+    "157": {
+      "term": "Kollision",
+      "definition": "Zwei Teile beanspruchen teilweise denselben Raum.",
+      "search": [
+        "Durchdringung",
+        "Überschneidung",
+        "Teile überschneiden sich",
+        "Teile stoßen zusammen",
+        "zwei Teile am gleichen Ort"
+      ]
+    },
+    "158": {
+      "term": "Spielpassung",
+      "definition": "Die Welle ist nie größer als die Bohrung.",
+      "search": [
+        "lose Passung",
+        "lockere Passung",
+        "lässt sich leicht einschieben",
+        "Welle dreht sich frei",
+        "Welle sitzt locker im Loch"
+      ]
+    },
+    "159": {
+      "term": "Übergangspassung",
+      "definition": "Je nach Istmaßen entsteht Spiel oder Übermaß.",
+      "search": [
+        "Übergangssitz",
+        "kann locker oder fest sein",
+        "mit leichtem Schlag",
+        "zwischen locker und fest"
+      ]
+    },
+    "160": {
+      "term": "Übermaßpassung",
+      "definition": "Die Welle ist nie kleiner als die Bohrung.",
+      "search": [
+        "Presspassung",
+        "Presssitz",
+        "mit Kraft einpressen",
+        "sehr fest",
+        "Welle größer als das Loch"
+      ]
+    }
+  }
+}

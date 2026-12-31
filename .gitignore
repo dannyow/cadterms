@@ -1,0 +1,15 @@
+/CLAUDE.local.md
+.DS_Store
+.env
+*.local
+/.pio/
+/build/
+/dist/
+/node_modules/
+/media/
+/data/
+/.venv/
+/.tmp/
+__pycache__/
+/fonts/source/*.ttf
+.vercel/

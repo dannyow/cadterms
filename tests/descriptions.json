@@ -1,0 +1,2970 @@
+{
+ "en": {
+  "001": {
+   "q": "L shaped metal piece to hold a shelf to the wall",
+   "also": [
+    "002"
+   ]
+  },
+  "002": {
+   "q": "big flat plate that a motor sits on",
+   "also": []
+  },
+  "003": {
+   "q": "round plate with bolt holes at the end of a pipe",
+   "also": []
+  },
+  "004": {
+   "q": "small triangle piece in a corner to stop it flexing",
+   "also": [
+    "005",
+    "112"
+   ]
+  },
+  "005": {
+   "q": "thin fin on the back of a plastic wall to make it stiffer",
+   "also": [
+    "004"
+   ]
+  },
+  "006": {
+   "q": "round raised ring around a screw hole",
+   "also": []
+  },
+  "007": {
+   "q": "little tube between pcb and case to lift it up",
+   "also": []
+  },
+  "008": {
+   "q": "paper thin sheet under a part to fix the height",
+   "also": []
+  },
+  "009": {
+   "q": "rod connecting two points so they cant move",
+   "also": []
+  },
+  "010": {
+   "q": "c clamp thing to hold wood while gluing",
+   "also": []
+  },
+  "011": {
+   "q": "sudden jump in height on a surface",
+   "also": []
+  },
+  "012": {
+   "q": "shaft that gets thinner toward one end",
+   "also": []
+  },
+  "013": {
+   "q": "sanded down corner at 45 degrees",
+   "also": [
+    "014"
+   ]
+  },
+  "014": {
+   "q": "rounded outside corner so it doesnt cut my hand",
+   "also": []
+  },
+  "015": {
+   "q": "smooth rounded inside corner to avoid stress cracks",
+   "also": []
+  },
+  "016": {
+   "q": "small cut in the corner so the mating part fits",
+   "also": []
+  },
+  "017": {
+   "q": "small v shaped cut in the edge of a plate",
+   "also": []
+  },
+  "018": {
+   "q": "rectangular recess milled into a block",
+   "also": []
+  },
+  "019": {
+   "q": "holes cut in a plate to make it lighter",
+   "also": []
+  },
+  "020": {
+   "q": "diamond pattern on knob for grip",
+   "also": []
+  },
+  "021": {
+   "q": "hole that goes all the way through",
+   "also": []
+  },
+  "022": {
+   "q": "hole that does not go through the other side",
+   "also": []
+  },
+  "023": {
+   "q": "hole with a wide part and a narrow part",
+   "also": [
+    "024",
+    "025"
+   ]
+  },
+  "024": {
+   "q": "recess so the bolt head sits below the surface",
+   "also": [
+    "025"
+   ]
+  },
+  "025": {
+   "q": "cone shaped hole so the screw sits flush",
+   "also": [
+    "024"
+   ]
+  },
+  "026": {
+   "q": "hole a bit bigger than the bolt",
+   "also": []
+  },
+  "027": {
+   "q": "hole with threads inside for a screw",
+   "also": [
+    "028"
+   ]
+  },
+  "028": {
+   "q": "small hole drilled first before the real one",
+   "also": [
+    "027"
+   ]
+  },
+  "029": {
+   "q": "very accurate smooth hole for a pin",
+   "also": []
+  },
+  "030": {
+   "q": "long hole so i can adjust the position",
+   "also": [
+    "031"
+   ]
+  },
+  "031": {
+   "q": "curved slot for rotating adjustment",
+   "also": [
+    "030"
+   ]
+  },
+  "032": {
+   "q": "rectangular hole in a plate",
+   "also": [
+    "033"
+   ]
+  },
+  "033": {
+   "q": "hole cut to the exact outline of a part",
+   "also": [
+    "032"
+   ]
+  },
+  "034": {
+   "q": "hole drilled sideways through a round rod",
+   "also": [
+    "035"
+   ]
+  },
+  "035": {
+   "q": "two drilled channels that meet inside",
+   "also": [
+    "034"
+   ]
+  },
+  "036": {
+   "q": "slot in a shaft for a small rectangular wedge",
+   "also": [
+    "124"
+   ]
+  },
+  "037": {
+   "q": "ring shaped groove around a round part",
+   "also": [
+    "099"
+   ]
+  },
+  "038": {
+   "q": "channel that holds a bolt head and lets it slide",
+   "also": []
+  },
+  "039": {
+   "q": "groove with angled sides for a sliding rail",
+   "also": []
+  },
+  "040": {
+   "q": "v shaped groove to hold a round bar",
+   "also": []
+  },
+  "041": {
+   "q": "leather like texture on a plastic case",
+   "also": [
+    "061"
+   ]
+  },
+  "042": {
+   "q": "how thick the plastic walls are",
+   "also": []
+  },
+  "043": {
+   "q": "hollowing out thick plastic so walls stay the same",
+   "also": []
+  },
+  "044": {
+   "q": "which way the two mould halves open",
+   "also": [
+    "045",
+    "046"
+   ]
+  },
+  "045": {
+   "q": "slight angle on walls so plastic part comes out of the mould",
+   "also": [
+    "044"
+   ]
+  },
+  "046": {
+   "q": "small hook shape that stops part from pulling out of mould",
+   "also": [
+    "044"
+   ]
+  },
+  "047": {
+   "q": "visible line around a plastic part where the mould splits",
+   "also": []
+  },
+  "048": {
+   "q": "spot where plastic goes into the mould",
+   "also": [
+    "049"
+   ]
+  },
+  "049": {
+   "q": "channel that feeds plastic to the part in the mould",
+   "also": [
+    "048"
+   ]
+  },
+  "050": {
+   "q": "little round marks on the back of a plastic part from pushers",
+   "also": []
+  },
+  "051": {
+   "q": "mould piece that makes the hollow inside",
+   "also": [
+    "052"
+   ]
+  },
+  "052": {
+   "q": "the negative shape in the mould",
+   "also": [
+    "051"
+   ]
+  },
+  "053": {
+   "q": "dimple on the surface above a thick rib",
+   "also": []
+  },
+  "054": {
+   "q": "plastic part bends and twists after cooling",
+   "also": []
+  },
+  "055": {
+   "q": "thin line where plastic flows came together",
+   "also": []
+  },
+  "056": {
+   "q": "plastic part not completely filled at the corner",
+   "also": []
+  },
+  "057": {
+   "q": "tab that clicks into place without screws",
+   "also": []
+  },
+  "058": {
+   "q": "flexible joint to open and close a lid",
+   "also": []
+  },
+  "059": {
+   "q": "plastic poured around a metal nut",
+   "also": []
+  },
+  "060": {
+   "q": "the face that touches the other part",
+   "also": []
+  },
+  "061": {
+   "q": "fine bumpy orange peel surface",
+   "also": [
+    "041"
+   ]
+  },
+  "062": {
+   "q": "brushed metal look with straight lines",
+   "also": []
+  },
+  "063": {
+   "q": "shiny surface like a mirror",
+   "also": [
+    "065"
+   ]
+  },
+  "064": {
+   "q": "dull non shiny surface",
+   "also": [
+    "061"
+   ]
+  },
+  "065": {
+   "q": "how shiny a surface is",
+   "also": [
+    "063",
+    "064"
+   ]
+  },
+  "066": {
+   "q": "how rough the surface feels under the finger",
+   "also": []
+  },
+  "067": {
+   "q": "sharp bit of metal left after cutting",
+   "also": [
+    "068"
+   ]
+  },
+  "068": {
+   "q": "taking off sharp edges after machining",
+   "also": [
+    "067"
+   ]
+  },
+  "069": {
+   "q": "sand blasting a part",
+   "also": []
+  },
+  "070": {
+   "q": "polishing with a cloth wheel",
+   "also": [
+    "063"
+   ]
+  },
+  "071": {
+   "q": "spraying colour on a part",
+   "also": [
+    "072"
+   ]
+  },
+  "072": {
+   "q": "baked on powder paint finish",
+   "also": [
+    "071"
+   ]
+  },
+  "073": {
+   "q": "thin chrome or zinc layer on a part",
+   "also": [
+    "074"
+   ]
+  },
+  "074": {
+   "q": "coloured oxide coating on aluminium",
+   "also": []
+  },
+  "075": {
+   "q": "black finish on steel bolts",
+   "also": []
+  },
+  "076": {
+   "q": "taping off an area before painting",
+   "also": []
+  },
+  "077": {
+   "q": "how thick the paint layer is",
+   "also": []
+  },
+  "078": {
+   "q": "stamping a logo into metal",
+   "also": [
+    "080"
+   ]
+  },
+  "079": {
+   "q": "printing a logo with ink on a panel",
+   "also": []
+  },
+  "080": {
+   "q": "engraving text with a laser",
+   "also": [
+    "078"
+   ]
+  },
+  "081": {
+   "q": "bolt with six sided head",
+   "also": [
+    "088"
+   ]
+  },
+  "082": {
+   "q": "bolt with a hex hole in the cylindrical head",
+   "also": []
+  },
+  "083": {
+   "q": "screw that sits flat in a cone hole",
+   "also": [
+    "025"
+   ]
+  },
+  "084": {
+   "q": "screw with low rounded head",
+   "also": []
+  },
+  "085": {
+   "q": "grub screw without a head",
+   "also": []
+  },
+  "086": {
+   "q": "screw that cuts its own thread in plastic",
+   "also": []
+  },
+  "087": {
+   "q": "threaded rod with threads on both ends",
+   "also": []
+  },
+  "088": {
+   "q": "six sided nut",
+   "also": [
+    "081"
+   ]
+  },
+  "089": {
+   "q": "flat ring under the bolt head",
+   "also": [
+    "090"
+   ]
+  },
+  "090": {
+   "q": "split ring that stops a nut from loosening",
+   "also": [
+    "089"
+   ]
+  },
+  "091": {
+   "q": "distance between threads",
+   "also": []
+  },
+  "092": {
+   "q": "how deep the usable thread goes",
+   "also": []
+  },
+  "093": {
+   "q": "bolt length measured without the head",
+   "also": []
+  },
+  "094": {
+   "q": "size of a nut for the spanner",
+   "also": []
+  },
+  "095": {
+   "q": "surface under the head where the bolt presses",
+   "also": []
+  },
+  "096": {
+   "q": "how tight to turn a bolt",
+   "also": []
+  },
+  "097": {
+   "q": "small pin to line up two parts",
+   "also": []
+  },
+  "098": {
+   "q": "metal pin you hammer flat to join two sheets",
+   "also": []
+  },
+  "099": {
+   "q": "clip that sits in a groove on a shaft",
+   "also": []
+  },
+  "100": {
+   "q": "split pin through a hole in a bolt",
+   "also": []
+  },
+  "101": {
+   "q": "thickness of the metal sheet",
+   "also": []
+  },
+  "102": {
+   "q": "cut out flat piece before bending",
+   "also": []
+  },
+  "103": {
+   "q": "unfolded layout of a bent metal part",
+   "also": []
+  },
+  "104": {
+   "q": "line where the metal will be folded",
+   "also": []
+  },
+  "105": {
+   "q": "curve on the inside of a folded sheet",
+   "also": []
+  },
+  "106": {
+   "q": "small cut at the end of a fold so metal doesnt tear",
+   "also": []
+  },
+  "107": {
+   "q": "single 90 degree fold in sheet metal",
+   "also": [
+    "108"
+   ]
+  },
+  "108": {
+   "q": "metal channel with two folds",
+   "also": [
+    "107"
+   ]
+  },
+  "109": {
+   "q": "step shape in a bent sheet",
+   "also": []
+  },
+  "110": {
+   "q": "folded over edge on sheet metal",
+   "also": []
+  },
+  "111": {
+   "q": "raised round collar around a hole in sheet metal",
+   "also": []
+  },
+  "112": {
+   "q": "raised line pressed in sheet to stiffen it",
+   "also": []
+  },
+  "113": {
+   "q": "pressed in logo shape on sheet metal",
+   "also": []
+  },
+  "114": {
+   "q": "making a deep cup shape from flat sheet",
+   "also": []
+  },
+  "115": {
+   "q": "cooling vent slits in a sheet metal case",
+   "also": []
+  },
+  "116": {
+   "q": "two plates joined edge to edge",
+   "also": [
+    "117"
+   ]
+  },
+  "117": {
+   "q": "two sheets overlapping and fastened",
+   "also": [
+    "116"
+   ]
+  },
+  "118": {
+   "q": "triangular weld in a corner joint",
+   "also": []
+  },
+  "119": {
+   "q": "welded dots joining two overlapping plates",
+   "also": []
+  },
+  "120": {
+   "q": "weld that runs the full length of the seam",
+   "also": []
+  },
+  "121": {
+   "q": "long round rod that spins and carries gears",
+   "also": []
+  },
+  "122": {
+   "q": "step on a shaft where a bearing rests against",
+   "also": []
+  },
+  "123": {
+   "q": "centre part of a wheel that sits on the shaft",
+   "also": []
+  },
+  "124": {
+   "q": "small rectangular bar between shaft and gear",
+   "also": [
+    "036"
+   ]
+  },
+  "125": {
+   "q": "shaft with many grooves along it for a gear",
+   "also": [
+    "124"
+   ]
+  },
+  "126": {
+   "q": "connecting two motor shafts together",
+   "also": []
+  },
+  "127": {
+   "q": "bearing with small steel balls",
+   "also": []
+  },
+  "128": {
+   "q": "bearing with cylinders inside",
+   "also": []
+  },
+  "129": {
+   "q": "bushing that a shaft slides in",
+   "also": []
+  },
+  "130": {
+   "q": "rail with a sliding block for straight movement",
+   "also": []
+  },
+  "131": {
+   "q": "screw that moves a table using balls",
+   "also": []
+  },
+  "132": {
+   "q": "gear with straight teeth",
+   "also": []
+  },
+  "133": {
+   "q": "gear with slanted teeth that runs quieter",
+   "also": []
+  },
+  "134": {
+   "q": "gears that turn the drive ninety degrees",
+   "also": []
+  },
+  "135": {
+   "q": "toothed bar and small gear to move linearly",
+   "also": []
+  },
+  "136": {
+   "q": "wheel with groove for a belt",
+   "also": []
+  },
+  "137": {
+   "q": "rubber belt with teeth for 3d printer motors",
+   "also": []
+  },
+  "138": {
+   "q": "toothed wheel for a bike chain",
+   "also": []
+  },
+  "139": {
+   "q": "gear size standard measure like 1 or 2",
+   "also": []
+  },
+  "140": {
+   "q": "slop in gears when changing direction",
+   "also": []
+  },
+  "141": {
+   "q": "width of a circle across the middle",
+   "also": []
+  },
+  "142": {
+   "q": "half of the width of a circle",
+   "also": []
+  },
+  "143": {
+   "q": "distance between each hole in a row",
+   "also": []
+  },
+  "144": {
+   "q": "diameter of the circle on which bolt holes sit",
+   "also": []
+  },
+  "145": {
+   "q": "how far apart two shafts are",
+   "also": []
+  },
+  "146": {
+   "q": "how far the hole is from the edge",
+   "also": []
+  },
+  "147": {
+   "q": "allowed plus minus size variation",
+   "also": []
+  },
+  "148": {
+   "q": "tolerance that only goes one way",
+   "also": []
+  },
+  "149": {
+   "q": "reference surface for measuring everything",
+   "also": []
+  },
+  "150": {
+   "q": "how straight an edge is",
+   "also": []
+  },
+  "151": {
+   "q": "how flat a surface is",
+   "also": []
+  },
+  "152": {
+   "q": "how round a cylinder really is",
+   "also": []
+  },
+  "153": {
+   "q": "two faces that are parallel to each other",
+   "also": []
+  },
+  "154": {
+   "q": "face at exact right angle to another",
+   "also": []
+  },
+  "155": {
+   "q": "how accurate is the location of a hole",
+   "also": []
+  },
+  "156": {
+   "q": "small gap between two parts",
+   "also": []
+  },
+  "157": {
+   "q": "two parts colliding in the cad assembly",
+   "also": []
+  },
+  "158": {
+   "q": "shaft always loose in the hole",
+   "also": []
+  },
+  "159": {
+   "q": "fit that might be loose or tight",
+   "also": []
+  },
+  "160": {
+   "q": "shaft always tighter than the hole press fit",
+   "also": []
+  }
+ },
+ "pl": {
+  "001": {
+   "q": "kątownik do mocowania półki do ściany",
+   "also": [
+    "002"
+   ]
+  },
+  "002": {
+   "q": "duża płaska płyta pod silnik",
+   "also": []
+  },
+  "003": {
+   "q": "kołnierz z otworami na końcu rury",
+   "also": []
+  },
+  "004": {
+   "q": "trójkątne żeberko w narożniku wzmacniające",
+   "also": [
+    "005",
+    "112"
+   ]
+  },
+  "005": {
+   "q": "cienkie żebro z tyłu plastikowej ścianki",
+   "also": [
+    "004"
+   ]
+  },
+  "006": {
+   "q": "okrągłe wypiętrzenie wokół otworu na śrubę",
+   "also": []
+  },
+  "007": {
+   "q": "tulejka dystansowa między płytką a obudową",
+   "also": []
+  },
+  "008": {
+   "q": "cienka przekładka do regulacji wysokości",
+   "also": []
+  },
+  "009": {
+   "q": "pręt łączący dwa punkty żeby się nie ruszały",
+   "also": []
+  },
+  "010": {
+   "q": "ścisk stolarski do klejenia",
+   "also": []
+  },
+  "011": {
+   "q": "nagła zmiana wysokości powierzchni",
+   "also": []
+  },
+  "012": {
+   "q": "wałek zwężający się ku końcowi",
+   "also": []
+  },
+  "013": {
+   "q": "ścięta krawędź pod kątem 45 stopni",
+   "also": [
+    "014"
+   ]
+  },
+  "014": {
+   "q": "zaokrąglona krawędź zewnętrzna żeby nie kaleczyła",
+   "also": []
+  },
+  "015": {
+   "q": "zaokrąglenie w wewnętrznym rogu",
+   "also": []
+  },
+  "016": {
+   "q": "małe wycięcie w rogu żeby część pasowała",
+   "also": []
+  },
+  "017": {
+   "q": "małe wcięcie w krawędzi blachy",
+   "also": []
+  },
+  "018": {
+   "q": "prostokątne wgłębienie we frezowanym bloku",
+   "also": []
+  },
+  "019": {
+   "q": "dziury w płycie żeby była lżejsza",
+   "also": []
+  },
+  "020": {
+   "q": "rowki na pokrętle żeby się nie ślizgało",
+   "also": []
+  },
+  "021": {
+   "q": "otwór na wylot",
+   "also": []
+  },
+  "022": {
+   "q": "otwór nieprzelotowy",
+   "also": []
+  },
+  "023": {
+   "q": "otwór z dwiema średnicami",
+   "also": [
+    "024",
+    "025"
+   ]
+  },
+  "024": {
+   "q": "wgłębienie żeby łeb śruby był schowany",
+   "also": [
+    "025"
+   ]
+  },
+  "025": {
+   "q": "stożkowe gniazdo na śrubę z płaskim łbem",
+   "also": [
+    "024"
+   ]
+  },
+  "026": {
+   "q": "otwór trochę większy niż śruba",
+   "also": []
+  },
+  "027": {
+   "q": "otwór z gwintem w środku",
+   "also": [
+    "028"
+   ]
+  },
+  "028": {
+   "q": "mały otwór wiercony przed właściwym",
+   "also": [
+    "027"
+   ]
+  },
+  "029": {
+   "q": "bardzo dokładny gładki otwór na kołek",
+   "also": []
+  },
+  "030": {
+   "q": "podłużny otwór do regulacji położenia",
+   "also": [
+    "031"
+   ]
+  },
+  "031": {
+   "q": "wygięty otwór do regulacji obrotowej",
+   "also": [
+    "030"
+   ]
+  },
+  "032": {
+   "q": "kwadratowy otwór w blasze",
+   "also": [
+    "033"
+   ]
+  },
+  "033": {
+   "q": "otwór o kształcie dopasowanym do części",
+   "also": [
+    "032"
+   ]
+  },
+  "034": {
+   "q": "otwór wiercony w poprzek wałka",
+   "also": [
+    "035"
+   ]
+  },
+  "035": {
+   "q": "dwa kanały które spotykają się w środku",
+   "also": [
+    "034"
+   ]
+  },
+  "036": {
+   "q": "rowek w wale na wpust",
+   "also": [
+    "124"
+   ]
+  },
+  "037": {
+   "q": "okrągły rowek dookoła wałka",
+   "also": [
+    "099"
+   ]
+  },
+  "038": {
+   "q": "kanał w którym ślizga się łeb śruby",
+   "also": []
+  },
+  "039": {
+   "q": "rowek ze skośnymi ścianami do prowadnicy",
+   "also": []
+  },
+  "040": {
+   "q": "rowek w kształcie v na pręt",
+   "also": []
+  },
+  "041": {
+   "q": "faktura skóry na plastikowej obudowie",
+   "also": [
+    "061"
+   ]
+  },
+  "042": {
+   "q": "grubość plastikowych ścianek",
+   "also": []
+  },
+  "043": {
+   "q": "odchudzenie grubych miejsc w plastiku",
+   "also": []
+  },
+  "044": {
+   "q": "w którą stronę rozchodzą się połówki formy",
+   "also": [
+    "045",
+    "046"
+   ]
+  },
+  "045": {
+   "q": "lekkie pochylenie ścianek żeby wyjąć z formy",
+   "also": [
+    "044"
+   ]
+  },
+  "046": {
+   "q": "haczyk który blokuje wyjęcie z formy",
+   "also": [
+    "044"
+   ]
+  },
+  "047": {
+   "q": "widoczna linia na plastiku gdzie dzieli się forma",
+   "also": []
+  },
+  "048": {
+   "q": "miejsce gdzie plastik wpływa do formy",
+   "also": [
+    "049"
+   ]
+  },
+  "049": {
+   "q": "kanał doprowadzający plastik do formy",
+   "also": [
+    "048"
+   ]
+  },
+  "050": {
+   "q": "małe kółka z tyłu plastiku od wypychaczy",
+   "also": []
+  },
+  "051": {
+   "q": "element formy tworzący wnętrze detalu",
+   "also": [
+    "052"
+   ]
+  },
+  "052": {
+   "q": "kształt w formie odwzorowujący część",
+   "also": [
+    "051"
+   ]
+  },
+  "053": {
+   "q": "wgłębienie na powierzchni nad żebrem",
+   "also": []
+  },
+  "054": {
+   "q": "plastik wygina się po ostygnięciu",
+   "also": []
+  },
+  "055": {
+   "q": "cienka linia gdzie spotkał się plastik",
+   "also": []
+  },
+  "056": {
+   "q": "niedolany róg plastikowej części",
+   "also": []
+  },
+  "057": {
+   "q": "zatrzask który wskakuje bez śrub",
+   "also": []
+  },
+  "058": {
+   "q": "elastyczne złącze do otwierania pokrywy",
+   "also": []
+  },
+  "059": {
+   "q": "plastik wtryskiwany wokół metalowej nakrętki",
+   "also": []
+  },
+  "060": {
+   "q": "powierzchnia która styka się z drugą częścią",
+   "also": []
+  },
+  "061": {
+   "q": "drobna powierzchnia jak skórka pomarańczy",
+   "also": [
+    "041"
+   ]
+  },
+  "062": {
+   "q": "szczotkowany metal z równoległymi rysami",
+   "also": []
+  },
+  "063": {
+   "q": "błyszcząca powierzchnia jak lustro",
+   "also": [
+    "065"
+   ]
+  },
+  "064": {
+   "q": "matowa powierzchnia bez połysku",
+   "also": [
+    "061"
+   ]
+  },
+  "065": {
+   "q": "jak bardzo powierzchnia się błyszczy",
+   "also": [
+    "063",
+    "064"
+   ]
+  },
+  "066": {
+   "q": "jak chropowata jest powierzchnia",
+   "also": []
+  },
+  "067": {
+   "q": "ostry zadzior po cięciu metalu",
+   "also": [
+    "068"
+   ]
+  },
+  "068": {
+   "q": "usuwanie ostrych krawędzi po obróbce",
+   "also": [
+    "067"
+   ]
+  },
+  "069": {
+   "q": "piaskowanie detalu",
+   "also": []
+  },
+  "070": {
+   "q": "polerowanie tarczą z materiału",
+   "also": [
+    "063"
+   ]
+  },
+  "071": {
+   "q": "malowanie natryskiem",
+   "also": [
+    "072"
+   ]
+  },
+  "072": {
+   "q": "lakier proszkowy wypiekany",
+   "also": [
+    "071"
+   ]
+  },
+  "073": {
+   "q": "cienka warstwa chromu lub cynku",
+   "also": [
+    "074"
+   ]
+  },
+  "074": {
+   "q": "kolorowa warstwa tlenku na aluminium",
+   "also": []
+  },
+  "075": {
+   "q": "czarne wykończenie śrub stalowych",
+   "also": []
+  },
+  "076": {
+   "q": "zaklejanie fragmentów przed malowaniem",
+   "also": []
+  },
+  "077": {
+   "q": "jak gruba jest warstwa lakieru",
+   "also": []
+  },
+  "078": {
+   "q": "wybijanie logo w metalu",
+   "also": [
+    "080"
+   ]
+  },
+  "079": {
+   "q": "nadruk logo na panelu",
+   "also": []
+  },
+  "080": {
+   "q": "grawerowanie napisu laserem",
+   "also": [
+    "078"
+   ]
+  },
+  "081": {
+   "q": "śruba z sześciokątnym łbem",
+   "also": [
+    "088"
+   ]
+  },
+  "082": {
+   "q": "śruba z gniazdem imbusowym w okrągłym łbie",
+   "also": []
+  },
+  "083": {
+   "q": "śruba wpuszczana równo z powierzchnią",
+   "also": [
+    "025"
+   ]
+  },
+  "084": {
+   "q": "śruba z niskim zaokrąglonym łbem",
+   "also": []
+  },
+  "085": {
+   "q": "wkręt bez łba z imbusem",
+   "also": []
+  },
+  "086": {
+   "q": "wkręt który sam nacina gwint w plastiku",
+   "also": []
+  },
+  "087": {
+   "q": "pręt gwintowany z dwóch stron",
+   "also": []
+  },
+  "088": {
+   "q": "sześciokątna nakrętka",
+   "also": [
+    "081"
+   ]
+  },
+  "089": {
+   "q": "płaska podkładka pod łeb śruby",
+   "also": [
+    "090"
+   ]
+  },
+  "090": {
+   "q": "podkładka sprężysta zapobiegająca odkręceniu",
+   "also": [
+    "089"
+   ]
+  },
+  "091": {
+   "q": "odległość między zwojami gwintu",
+   "also": []
+  },
+  "092": {
+   "q": "jak głęboko sięga użyteczny gwint",
+   "also": []
+  },
+  "093": {
+   "q": "długość śruby bez łba",
+   "also": []
+  },
+  "094": {
+   "q": "rozmiar klucza do nakrętki",
+   "also": []
+  },
+  "095": {
+   "q": "powierzchnia pod łbem na którą dociska śruba",
+   "also": []
+  },
+  "096": {
+   "q": "z jaką siłą dokręcać śrubę",
+   "also": []
+  },
+  "097": {
+   "q": "mały kołek do ustawienia dwóch części",
+   "also": []
+  },
+  "098": {
+   "q": "nit który się spłaszcza żeby połączyć blachy",
+   "also": []
+  },
+  "099": {
+   "q": "klips w rowku na wale",
+   "also": []
+  },
+  "100": {
+   "q": "zawleczka przez otwór w śrubie",
+   "also": []
+  },
+  "101": {
+   "q": "grubość blachy",
+   "also": []
+  },
+  "102": {
+   "q": "wycięty płaski kawałek przed gięciem",
+   "also": []
+  },
+  "103": {
+   "q": "rozwinięty kształt giętej blachy",
+   "also": []
+  },
+  "104": {
+   "q": "linia po której blacha będzie zgięta",
+   "also": []
+  },
+  "105": {
+   "q": "zaokrąglenie wewnątrz zagięcia blachy",
+   "also": []
+  },
+  "106": {
+   "q": "małe wycięcie na końcu gięcia żeby blacha nie pękała",
+   "also": []
+  },
+  "107": {
+   "q": "jedno zgięcie blachy pod 90 stopni",
+   "also": [
+    "108"
+   ]
+  },
+  "108": {
+   "q": "profil z blachy z dwoma zgięciami",
+   "also": [
+    "107"
+   ]
+  },
+  "109": {
+   "q": "schodek w giętej blasze",
+   "also": []
+  },
+  "110": {
+   "q": "zagięta do środka krawędź blachy",
+   "also": []
+  },
+  "111": {
+   "q": "kołnierz wokół otworu w blasze",
+   "also": []
+  },
+  "112": {
+   "q": "wytłoczone żeberko usztywniające blachę",
+   "also": []
+  },
+  "113": {
+   "q": "wytłoczony kształt w blasze",
+   "also": []
+  },
+  "114": {
+   "q": "głębokie tłoczenie kubka z płaskiej blachy",
+   "also": []
+  },
+  "115": {
+   "q": "szczeliny wentylacyjne w blaszanej obudowie",
+   "also": []
+  },
+  "116": {
+   "q": "dwie blachy połączone krawędź przy krawędzi",
+   "also": [
+    "117"
+   ]
+  },
+  "117": {
+   "q": "dwie blachy zachodzące na siebie",
+   "also": [
+    "116"
+   ]
+  },
+  "118": {
+   "q": "trójkątna spoina w narożniku",
+   "also": []
+  },
+  "119": {
+   "q": "punktowe zgrzewy łączące blachy",
+   "also": []
+  },
+  "120": {
+   "q": "spoina na całej długości szwu",
+   "also": []
+  },
+  "121": {
+   "q": "długi obrotowy pręt na którym siedzą koła zębate",
+   "also": []
+  },
+  "122": {
+   "q": "stopień na wale oparcie dla łożyska",
+   "also": []
+  },
+  "123": {
+   "q": "środek koła nałożony na wał",
+   "also": []
+  },
+  "124": {
+   "q": "mały prostokątny klin między wałem a kołem",
+   "also": [
+    "036"
+   ]
+  },
+  "125": {
+   "q": "wałek z wieloma rowkami wzdłuż",
+   "also": [
+    "124"
+   ]
+  },
+  "126": {
+   "q": "łączenie dwóch wałów silników",
+   "also": []
+  },
+  "127": {
+   "q": "łożysko z kulkami",
+   "also": []
+  },
+  "128": {
+   "q": "łożysko z wałeczkami",
+   "also": []
+  },
+  "129": {
+   "q": "tuleja w której ślizga się wałek",
+   "also": []
+  },
+  "130": {
+   "q": "szyna z wózkiem do ruchu prostoliniowego",
+   "also": []
+  },
+  "131": {
+   "q": "śruba z kulkami przesuwająca stół",
+   "also": []
+  },
+  "132": {
+   "q": "koło zębate z prostymi zębami",
+   "also": []
+  },
+  "133": {
+   "q": "koło zębate ze skośnymi zębami cichsze",
+   "also": []
+  },
+  "134": {
+   "q": "koła zębate zmieniające kierunek o 90 stopni",
+   "also": []
+  },
+  "135": {
+   "q": "listwa zębata i małe kółko do ruchu liniowego",
+   "also": []
+  },
+  "136": {
+   "q": "koło z rowkiem na pasek",
+   "also": []
+  },
+  "137": {
+   "q": "gumowy pasek z zębami do drukarki 3d",
+   "also": []
+  },
+  "138": {
+   "q": "koło zębate do łańcucha rowerowego",
+   "also": []
+  },
+  "139": {
+   "q": "standardowa wielkość zęba koła zębatego",
+   "also": []
+  },
+  "140": {
+   "q": "luz między zębami przy zmianie kierunku",
+   "also": []
+  },
+  "141": {
+   "q": "szerokość koła przez środek",
+   "also": []
+  },
+  "142": {
+   "q": "połowa szerokości koła",
+   "also": []
+  },
+  "143": {
+   "q": "odstęp między kolejnymi otworami w rzędzie",
+   "also": []
+  },
+  "144": {
+   "q": "średnica okręgu na którym leżą otwory",
+   "also": []
+  },
+  "145": {
+   "q": "jak daleko od siebie są dwa wały",
+   "also": []
+  },
+  "146": {
+   "q": "odległość otworu od krawędzi",
+   "also": []
+  },
+  "147": {
+   "q": "dopuszczalne odchyłki wymiaru",
+   "also": []
+  },
+  "148": {
+   "q": "tolerancja tylko w jedną stronę",
+   "also": []
+  },
+  "149": {
+   "q": "powierzchnia odniesienia do pomiarów",
+   "also": []
+  },
+  "150": {
+   "q": "jak prosta jest krawędź",
+   "also": []
+  },
+  "151": {
+   "q": "jak płaska jest powierzchnia",
+   "also": []
+  },
+  "152": {
+   "q": "jak okrągły jest walec",
+   "also": []
+  },
+  "153": {
+   "q": "dwie powierzchnie równoległe do siebie",
+   "also": []
+  },
+  "154": {
+   "q": "powierzchnia pod kątem prostym do drugiej",
+   "also": []
+  },
+  "155": {
+   "q": "jak dokładnie leży otwór",
+   "also": []
+  },
+  "156": {
+   "q": "mała szczelina między dwiema częściami",
+   "also": []
+  },
+  "157": {
+   "q": "dwie części kolidują w złożeniu cad",
+   "also": []
+  },
+  "158": {
+   "q": "wałek zawsze luźny w otworze",
+   "also": []
+  },
+  "159": {
+   "q": "pasowanie raz luźne raz ciasne",
+   "also": []
+  },
+  "160": {
+   "q": "wałek zawsze większy niż otwór wciskany",
+   "also": []
+  }
+ },
+ "de": {
+  "001": {
+   "q": "winkel zum befestigen eines regals an der wand",
+   "also": [
+    "002"
+   ]
+  },
+  "002": {
+   "q": "große flache platte für den motor",
+   "also": []
+  },
+  "003": {
+   "q": "ring mit schraubenlöchern am rohrende",
+   "also": []
+  },
+  "004": {
+   "q": "dreieckiges stück in der ecke zur versteifung",
+   "also": [
+    "005",
+    "112"
+   ]
+  },
+  "005": {
+   "q": "dünne rippe hinten an der plastikwand",
+   "also": [
+    "004"
+   ]
+  },
+  "006": {
+   "q": "runde erhöhung um ein schraubenloch",
+   "also": []
+  },
+  "007": {
+   "q": "kleines röhrchen zwischen platine und gehäuse",
+   "also": []
+  },
+  "008": {
+   "q": "hauchdünnes blech zum höhe ausgleichen",
+   "also": []
+  },
+  "009": {
+   "q": "stange die zwei punkte fest verbindet",
+   "also": []
+  },
+  "010": {
+   "q": "zwinge zum halten beim leimen",
+   "also": []
+  },
+  "011": {
+   "q": "plötzlicher höhenunterschied an der fläche",
+   "also": []
+  },
+  "012": {
+   "q": "welle die zum ende hin dünner wird",
+   "also": []
+  },
+  "013": {
+   "q": "abgeschrägte kante mit 45 grad",
+   "also": [
+    "014"
+   ]
+  },
+  "014": {
+   "q": "abgerundete außenkante damit sie nicht schneidet",
+   "also": []
+  },
+  "015": {
+   "q": "runde innenecke gegen risse",
+   "also": []
+  },
+  "016": {
+   "q": "kleine aussparung in der ecke damit das teil passt",
+   "also": []
+  },
+  "017": {
+   "q": "kleiner einschnitt am rand einer platte",
+   "also": []
+  },
+  "018": {
+   "q": "rechteckige vertiefung im frästeil",
+   "also": []
+  },
+  "019": {
+   "q": "löcher in der platte um gewicht zu sparen",
+   "also": []
+  },
+  "020": {
+   "q": "rillenmuster am drehknopf für besseren griff",
+   "also": []
+  },
+  "021": {
+   "q": "loch das ganz durchgeht",
+   "also": []
+  },
+  "022": {
+   "q": "loch das nicht durchgeht",
+   "also": []
+  },
+  "023": {
+   "q": "loch mit zwei verschiedenen durchmessern",
+   "also": [
+    "024",
+    "025"
+   ]
+  },
+  "024": {
+   "q": "vertiefung damit der schraubenkopf bündig sitzt",
+   "also": [
+    "025"
+   ]
+  },
+  "025": {
+   "q": "kegelförmige senkung für flache schraube",
+   "also": [
+    "024"
+   ]
+  },
+  "026": {
+   "q": "loch etwas größer als die schraube",
+   "also": []
+  },
+  "027": {
+   "q": "loch mit gewinde innen",
+   "also": [
+    "028"
+   ]
+  },
+  "028": {
+   "q": "kleines vorgebohrtes loch",
+   "also": [
+    "027"
+   ]
+  },
+  "029": {
+   "q": "sehr genaues glattes loch für einen stift",
+   "also": []
+  },
+  "030": {
+   "q": "langes loch zum verstellen",
+   "also": [
+    "031"
+   ]
+  },
+  "031": {
+   "q": "gebogenes langloch zum drehen verstellen",
+   "also": [
+    "030"
+   ]
+  },
+  "032": {
+   "q": "viereckiges loch in der platte",
+   "also": [
+    "033"
+   ]
+  },
+  "033": {
+   "q": "loch passend zur form eines bauteils",
+   "also": [
+    "032"
+   ]
+  },
+  "034": {
+   "q": "loch quer durch eine welle gebohrt",
+   "also": [
+    "035"
+   ]
+  },
+  "035": {
+   "q": "zwei bohrungen die sich innen treffen",
+   "also": [
+    "034"
+   ]
+  },
+  "036": {
+   "q": "nut in der welle für einen passstift",
+   "also": [
+    "124"
+   ]
+  },
+  "037": {
+   "q": "ringförmige nut um ein rundes teil",
+   "also": [
+    "099"
+   ]
+  },
+  "038": {
+   "q": "kanal in dem ein schraubenkopf gleiten kann",
+   "also": []
+  },
+  "039": {
+   "q": "nut mit schrägen seiten für eine führung",
+   "also": []
+  },
+  "040": {
+   "q": "v förmige rille für eine rundstange",
+   "also": []
+  },
+  "041": {
+   "q": "lederartige struktur auf plastikgehäuse",
+   "also": [
+    "061"
+   ]
+  },
+  "042": {
+   "q": "wie dick die plastikwände sind",
+   "also": []
+  },
+  "043": {
+   "q": "dicke plastikstellen aushöhlen für gleiche wand",
+   "also": []
+  },
+  "044": {
+   "q": "in welche richtung die formhälften auseinander gehen",
+   "also": [
+    "045",
+    "046"
+   ]
+  },
+  "045": {
+   "q": "leichte schräge an der wand zum entformen",
+   "also": [
+    "044"
+   ]
+  },
+  "046": {
+   "q": "haken der das entformen blockiert",
+   "also": [
+    "044"
+   ]
+  },
+  "047": {
+   "q": "sichtbare linie am plastikteil wo die form geteilt ist",
+   "also": []
+  },
+  "048": {
+   "q": "stelle wo der kunststoff in die form läuft",
+   "also": [
+    "049"
+   ]
+  },
+  "049": {
+   "q": "kanal der kunststoff zur form bringt",
+   "also": [
+    "048"
+   ]
+  },
+  "050": {
+   "q": "kleine runde abdrücke auf der rückseite vom auswerfen",
+   "also": []
+  },
+  "051": {
+   "q": "formteil das den innenraum bildet",
+   "also": [
+    "052"
+   ]
+  },
+  "052": {
+   "q": "hohlraum in der form für das teil",
+   "also": [
+    "051"
+   ]
+  },
+  "053": {
+   "q": "kleine delle über einer rippe",
+   "also": []
+  },
+  "054": {
+   "q": "plastikteil verzieht sich nach dem abkühlen",
+   "also": []
+  },
+  "055": {
+   "q": "dünne linie wo zwei kunststoffströme zusammentreffen",
+   "also": []
+  },
+  "056": {
+   "q": "teil an der ecke nicht ganz gefüllt",
+   "also": []
+  },
+  "057": {
+   "q": "nase die ohne schrauben einrastet",
+   "also": []
+  },
+  "058": {
+   "q": "flexibles gelenk zum aufklappen eines deckels",
+   "also": []
+  },
+  "059": {
+   "q": "kunststoff um eine metallmutter gespritzt",
+   "also": []
+  },
+  "060": {
+   "q": "die fläche die das andere teil berührt",
+   "also": []
+  },
+  "061": {
+   "q": "feine narbige oberfläche wie orangenhaut",
+   "also": [
+    "041"
+   ]
+  },
+  "062": {
+   "q": "gebürstetes metall mit feinen linien",
+   "also": []
+  },
+  "063": {
+   "q": "glänzende oberfläche wie ein spiegel",
+   "also": [
+    "065"
+   ]
+  },
+  "064": {
+   "q": "matte oberfläche ohne glanz",
+   "also": [
+    "061"
+   ]
+  },
+  "065": {
+   "q": "wie stark eine fläche glänzt",
+   "also": [
+    "063",
+    "064"
+   ]
+  },
+  "066": {
+   "q": "wie rau sich die oberfläche anfühlt",
+   "also": []
+  },
+  "067": {
+   "q": "scharfer grat nach dem schneiden",
+   "also": [
+    "068"
+   ]
+  },
+  "068": {
+   "q": "scharfe kanten nach dem fräsen entfernen",
+   "also": [
+    "067"
+   ]
+  },
+  "069": {
+   "q": "sandstrahlen eines teils",
+   "also": []
+  },
+  "070": {
+   "q": "polieren mit weicher scheibe",
+   "also": [
+    "063"
+   ]
+  },
+  "071": {
+   "q": "farbe aufsprühen",
+   "also": [
+    "072"
+   ]
+  },
+  "072": {
+   "q": "eingebrannte pulverfarbe",
+   "also": [
+    "071"
+   ]
+  },
+  "073": {
+   "q": "dünne chrom oder zinkschicht",
+   "also": [
+    "074"
+   ]
+  },
+  "074": {
+   "q": "farbige oxidschicht auf aluminium",
+   "also": []
+  },
+  "075": {
+   "q": "schwarze beschichtung auf stahlschrauben",
+   "also": []
+  },
+  "076": {
+   "q": "bereiche abkleben vor dem lackieren",
+   "also": []
+  },
+  "077": {
+   "q": "wie dick die lackschicht ist",
+   "also": []
+  },
+  "078": {
+   "q": "logo ins metall schlagen",
+   "also": [
+    "080"
+   ]
+  },
+  "079": {
+   "q": "logo mit farbe auf ein panel drucken",
+   "also": []
+  },
+  "080": {
+   "q": "text mit laser eingravieren",
+   "also": [
+    "078"
+   ]
+  },
+  "081": {
+   "q": "schraube mit sechskantkopf",
+   "also": [
+    "088"
+   ]
+  },
+  "082": {
+   "q": "schraube mit innensechskant im zylinderkopf",
+   "also": []
+  },
+  "083": {
+   "q": "schraube die bündig in der senkung sitzt",
+   "also": [
+    "025"
+   ]
+  },
+  "084": {
+   "q": "schraube mit flachem runden kopf",
+   "also": []
+  },
+  "085": {
+   "q": "madenschraube ohne kopf",
+   "also": []
+  },
+  "086": {
+   "q": "schraube die ihr gewinde selbst schneidet",
+   "also": []
+  },
+  "087": {
+   "q": "gewindestange mit gewinde an beiden enden",
+   "also": []
+  },
+  "088": {
+   "q": "sechskantmutter",
+   "also": [
+    "081"
+   ]
+  },
+  "089": {
+   "q": "flacher ring unter dem schraubenkopf",
+   "also": [
+    "090"
+   ]
+  },
+  "090": {
+   "q": "federring gegen lösen der mutter",
+   "also": [
+    "089"
+   ]
+  },
+  "091": {
+   "q": "abstand zwischen den gewindegängen",
+   "also": []
+  },
+  "092": {
+   "q": "wie tief das nutzbare gewinde reicht",
+   "also": []
+  },
+  "093": {
+   "q": "schraubenlänge ohne kopf",
+   "also": []
+  },
+  "094": {
+   "q": "größe der mutter für den schraubenschlüssel",
+   "also": []
+  },
+  "095": {
+   "q": "fläche unter dem kopf auf die die schraube drückt",
+   "also": []
+  },
+  "096": {
+   "q": "wie fest man die schraube anzieht",
+   "also": []
+  },
+  "097": {
+   "q": "kleiner stift zum ausrichten von zwei teilen",
+   "also": []
+  },
+  "098": {
+   "q": "nietbolzen der plattgedrückt wird um bleche zu verbinden",
+   "also": []
+  },
+  "099": {
+   "q": "sicherungsring in der nut auf der welle",
+   "also": []
+  },
+  "100": {
+   "q": "splint durch ein loch in der schraube",
+   "also": []
+  },
+  "101": {
+   "q": "dicke des blechs",
+   "also": []
+  },
+  "102": {
+   "q": "zugeschnittenes flaches blech vor dem biegen",
+   "also": []
+  },
+  "103": {
+   "q": "abgewickelte form eines biegeteils",
+   "also": []
+  },
+  "104": {
+   "q": "linie wo das blech gefaltet wird",
+   "also": []
+  },
+  "105": {
+   "q": "rundung innen an der biegung",
+   "also": []
+  },
+  "106": {
+   "q": "kleiner ausschnitt am biegeende gegen risse",
+   "also": []
+  },
+  "107": {
+   "q": "einmal 90 grad abgekantetes blech",
+   "also": [
+    "108"
+   ]
+  },
+  "108": {
+   "q": "blechprofil mit zwei abkantungen",
+   "also": [
+    "107"
+   ]
+  },
+  "109": {
+   "q": "stufe in einem gebogenen blech",
+   "also": []
+  },
+  "110": {
+   "q": "umgeschlagener rand am blech",
+   "also": []
+  },
+  "111": {
+   "q": "kragen um ein loch im blech",
+   "also": []
+  },
+  "112": {
+   "q": "eingepresste sicke zur versteifung",
+   "also": []
+  },
+  "113": {
+   "q": "eingeprägte form im blech",
+   "also": []
+  },
+  "114": {
+   "q": "tiefes becher formen aus flachem blech",
+   "also": []
+  },
+  "115": {
+   "q": "lüftungsschlitze im blechgehäuse",
+   "also": []
+  },
+  "116": {
+   "q": "zwei bleche stoßen kante an kante",
+   "also": [
+    "117"
+   ]
+  },
+  "117": {
+   "q": "zwei bleche überlappen sich",
+   "also": [
+    "116"
+   ]
+  },
+  "118": {
+   "q": "dreieckige schweißnaht in der ecke",
+   "also": []
+  },
+  "119": {
+   "q": "punktförmige schweißpunkte zwischen blechen",
+   "also": []
+  },
+  "120": {
+   "q": "schweißnaht über die ganze länge",
+   "also": []
+  },
+  "121": {
+   "q": "lange drehende stange die zahnräder trägt",
+   "also": []
+  },
+  "122": {
+   "q": "absatz an der welle für das lager",
+   "also": []
+  },
+  "123": {
+   "q": "mitte vom rad das auf der welle sitzt",
+   "also": []
+  },
+  "124": {
+   "q": "kleiner rechteckiger stift zwischen welle und zahnrad",
+   "also": [
+    "036"
+   ]
+  },
+  "125": {
+   "q": "welle mit vielen nuten längs für ein zahnrad",
+   "also": [
+    "124"
+   ]
+  },
+  "126": {
+   "q": "zwei motorwellen miteinander verbinden",
+   "also": []
+  },
+  "127": {
+   "q": "lager mit kleinen stahlkugeln",
+   "also": []
+  },
+  "128": {
+   "q": "lager mit walzen",
+   "also": []
+  },
+  "129": {
+   "q": "buchse in der eine welle gleitet",
+   "also": []
+  },
+  "130": {
+   "q": "schiene mit schlitten für geradlinige bewegung",
+   "also": []
+  },
+  "131": {
+   "q": "spindel mit kugeln zum verfahren eines tisches",
+   "also": []
+  },
+  "132": {
+   "q": "zahnrad mit geraden zähnen",
+   "also": []
+  },
+  "133": {
+   "q": "zahnrad mit schrägen zähnen leiser",
+   "also": []
+  },
+  "134": {
+   "q": "zahnräder die den antrieb um 90 grad umlenken",
+   "also": []
+  },
+  "135": {
+   "q": "zahnstange mit kleinem ritzel",
+   "also": []
+  },
+  "136": {
+   "q": "rad mit rille für einen riemen",
+   "also": []
+  },
+  "137": {
+   "q": "gummiriemen mit zähnen für 3d drucker",
+   "also": []
+  },
+  "138": {
+   "q": "zahnrad für eine fahrradkette",
+   "also": []
+  },
+  "139": {
+   "q": "standardgröße für zahngröße wie 1 oder 2",
+   "also": []
+  },
+  "140": {
+   "q": "spiel zwischen den zähnen beim richtungswechsel",
+   "also": []
+  },
+  "141": {
+   "q": "breite eines kreises durch die mitte",
+   "also": []
+  },
+  "142": {
+   "q": "halbe breite eines kreises",
+   "also": []
+  },
+  "143": {
+   "q": "abstand zwischen den löchern in einer reihe",
+   "also": []
+  },
+  "144": {
+   "q": "durchmesser des kreises auf dem die löcher liegen",
+   "also": []
+  },
+  "145": {
+   "q": "wie weit zwei wellen auseinander sind",
+   "also": []
+  },
+  "146": {
+   "q": "abstand des lochs vom rand",
+   "also": []
+  },
+  "147": {
+   "q": "erlaubte abweichung der maße",
+   "also": []
+  },
+  "148": {
+   "q": "toleranz nur in eine richtung",
+   "also": []
+  },
+  "149": {
+   "q": "bezugsfläche zum messen",
+   "also": []
+  },
+  "150": {
+   "q": "wie gerade eine kante ist",
+   "also": []
+  },
+  "151": {
+   "q": "wie eben eine fläche ist",
+   "also": []
+  },
+  "152": {
+   "q": "wie rund ein zylinder wirklich ist",
+   "also": []
+  },
+  "153": {
+   "q": "zwei flächen die zueinander parallel sind",
+   "also": []
+  },
+  "154": {
+   "q": "fläche im rechten winkel zu einer anderen",
+   "also": []
+  },
+  "155": {
+   "q": "wie genau ein loch sitzt",
+   "also": []
+  },
+  "156": {
+   "q": "kleiner spalt zwischen zwei teilen",
+   "also": []
+  },
+  "157": {
+   "q": "zwei teile überschneiden sich in der cad baugruppe",
+   "also": []
+  },
+  "158": {
+   "q": "welle sitzt immer locker im loch",
+   "also": []
+  },
+  "159": {
+   "q": "passung die locker oder fest sein kann",
+   "also": []
+  },
+  "160": {
+   "q": "welle ist immer größer als das loch presspassung",
+   "also": []
+  }
+ },
+ "ja": {
+  "001": {
+   "q": "棚を壁に付けるL字の金具",
+   "also": [
+    "002"
+   ]
+  },
+  "002": {
+   "q": "モーターを載せる大きな平らな板",
+   "also": []
+  },
+  "003": {
+   "q": "パイプの端にある穴あきの輪",
+   "also": []
+  },
+  "004": {
+   "q": "角を補強する小さな三角の板",
+   "also": [
+    "005",
+    "112"
+   ]
+  },
+  "005": {
+   "q": "プラスチックの壁裏の細い補強板",
+   "also": [
+    "004"
+   ]
+  },
+  "006": {
+   "q": "ネジ穴の周りの丸い盛り上がり",
+   "also": []
+  },
+  "007": {
+   "q": "基板とケースの間に挟む短い筒",
+   "also": []
+  },
+  "008": {
+   "q": "高さ調整に使う薄い板",
+   "also": []
+  },
+  "009": {
+   "q": "二点を動かないようにつなぐ棒",
+   "also": []
+  },
+  "010": {
+   "q": "接着中に木材を挟む道具",
+   "also": []
+  },
+  "011": {
+   "q": "表面の急な段差",
+   "also": []
+  },
+  "012": {
+   "q": "先に向かって細くなる軸",
+   "also": []
+  },
+  "013": {
+   "q": "角を斜め45度に削ったもの",
+   "also": [
+    "014"
+   ]
+  },
+  "014": {
+   "q": "手を切らないように丸めた外側の角",
+   "also": []
+  },
+  "015": {
+   "q": "応力割れを防ぐ内側の丸み",
+   "also": []
+  },
+  "016": {
+   "q": "部品が収まるように角に入れた小さな切り込み",
+   "also": []
+  },
+  "017": {
+   "q": "板の端の小さな切り欠き",
+   "also": []
+  },
+  "018": {
+   "q": "ブロックに掘った四角いくぼみ",
+   "also": []
+  },
+  "019": {
+   "q": "軽くするために板にあけた穴",
+   "also": []
+  },
+  "020": {
+   "q": "つまみの滑り止めの細かい溝模様",
+   "also": []
+  },
+  "021": {
+   "q": "反対側まで貫通した穴",
+   "also": []
+  },
+  "022": {
+   "q": "貫通していない穴",
+   "also": []
+  },
+  "023": {
+   "q": "太い部分と細い部分がある穴",
+   "also": [
+    "024",
+    "025"
+   ]
+  },
+  "024": {
+   "q": "ボルトの頭を沈める座ぐり",
+   "also": [
+    "025"
+   ]
+  },
+  "025": {
+   "q": "皿ネジが平らに収まる円錐の穴",
+   "also": [
+    "024"
+   ]
+  },
+  "026": {
+   "q": "ボルトより少し大きい穴",
+   "also": []
+  },
+  "027": {
+   "q": "内側にネジ山がある穴",
+   "also": [
+    "028"
+   ]
+  },
+  "028": {
+   "q": "本穴の前にあける小さな穴",
+   "also": [
+    "027"
+   ]
+  },
+  "029": {
+   "q": "ピン用の高精度でなめらかな穴",
+   "also": []
+  },
+  "030": {
+   "q": "位置調整ができる細長い穴",
+   "also": [
+    "031"
+   ]
+  },
+  "031": {
+   "q": "回して調整できる弧の形の穴",
+   "also": [
+    "030"
+   ]
+  },
+  "032": {
+   "q": "板にあいた四角い穴",
+   "also": [
+    "033"
+   ]
+  },
+  "033": {
+   "q": "部品の形に合わせた穴",
+   "also": [
+    "032"
+   ]
+  },
+  "034": {
+   "q": "丸棒を横に貫通した穴",
+   "also": [
+    "035"
+   ]
+  },
+  "035": {
+   "q": "内部で交わる二本の穴",
+   "also": [
+    "034"
+   ]
+  },
+  "036": {
+   "q": "軸に切った小さな四角い溝",
+   "also": [
+    "124"
+   ]
+  },
+  "037": {
+   "q": "丸い部品の周りの輪状の溝",
+   "also": [
+    "099"
+   ]
+  },
+  "038": {
+   "q": "ボルトの頭が滑る溝",
+   "also": []
+  },
+  "039": {
+   "q": "斜めの側面を持つスライド用の溝",
+   "also": []
+  },
+  "040": {
+   "q": "丸棒を受けるV字の溝",
+   "also": []
+  },
+  "041": {
+   "q": "プラスチックケースの革のような質感",
+   "also": [
+    "061"
+   ]
+  },
+  "042": {
+   "q": "プラスチックの壁の厚さ",
+   "also": []
+  },
+  "043": {
+   "q": "厚いプラスチックを肉抜きして均一にする",
+   "also": []
+  },
+  "044": {
+   "q": "金型の二つの半分が開く方向",
+   "also": [
+    "045",
+    "046"
+   ]
+  },
+  "045": {
+   "q": "金型から抜けるように壁につける傾き",
+   "also": [
+    "044"
+   ]
+  },
+  "046": {
+   "q": "金型から抜くのを邪魔する引っかかり",
+   "also": [
+    "044"
+   ]
+  },
+  "047": {
+   "q": "プラスチック部品に見える金型の合わせ目の線",
+   "also": []
+  },
+  "048": {
+   "q": "金型にプラスチックが入る入口",
+   "also": [
+    "049"
+   ]
+  },
+  "049": {
+   "q": "金型に樹脂を流す通り道",
+   "also": [
+    "048"
+   ]
+  },
+  "050": {
+   "q": "プラスチック裏側の押し出しピンの丸い跡",
+   "also": []
+  },
+  "051": {
+   "q": "内側の空洞を作る金型の凸部",
+   "also": [
+    "052"
+   ]
+  },
+  "052": {
+   "q": "金型の中の部品の形のくぼみ",
+   "also": [
+    "051"
+   ]
+  },
+  "053": {
+   "q": "リブの裏側の表面のへこみ",
+   "also": []
+  },
+  "054": {
+   "q": "冷えた後にプラスチックが反る",
+   "also": []
+  },
+  "055": {
+   "q": "樹脂の流れがぶつかってできた細い線",
+   "also": []
+  },
+  "056": {
+   "q": "角まで樹脂が届いていない成形不良",
+   "also": []
+  },
+  "057": {
+   "q": "ネジなしでカチッとはまる爪",
+   "also": []
+  },
+  "058": {
+   "q": "フタを開け閉めする曲がる継ぎ目",
+   "also": []
+  },
+  "059": {
+   "q": "金属ナットを包んで成形したプラスチック",
+   "also": []
+  },
+  "060": {
+   "q": "相手の部品と接する面",
+   "also": []
+  },
+  "061": {
+   "q": "ミカンの皮のような細かいザラザラ面",
+   "also": [
+    "041"
+   ]
+  },
+  "062": {
+   "q": "細かい線が並んだヘアライン仕上げ",
+   "also": []
+  },
+  "063": {
+   "q": "鏡のようにピカピカな表面",
+   "also": [
+    "065"
+   ]
+  },
+  "064": {
+   "q": "つや消しの表面",
+   "also": [
+    "061"
+   ]
+  },
+  "065": {
+   "q": "表面がどれだけ光るか",
+   "also": [
+    "063",
+    "064"
+   ]
+  },
+  "066": {
+   "q": "表面のざらざらの度合い",
+   "also": []
+  },
+  "067": {
+   "q": "切断後に残る金属のとがり",
+   "also": [
+    "068"
+   ]
+  },
+  "068": {
+   "q": "加工後の鋭いエッジを取る作業",
+   "also": [
+    "067"
+   ]
+  },
+  "069": {
+   "q": "砂を吹き付けて表面を整える",
+   "also": []
+  },
+  "070": {
+   "q": "柔らかい布の輪で磨く",
+   "also": [
+    "063"
+   ]
+  },
+  "071": {
+   "q": "スプレーで色を塗る",
+   "also": [
+    "072"
+   ]
+  },
+  "072": {
+   "q": "焼き付けた粉体塗装",
+   "also": [
+    "071"
+   ]
+  },
+  "073": {
+   "q": "薄いクロムや亜鉛のめっき層",
+   "also": [
+    "074"
+   ]
+  },
+  "074": {
+   "q": "アルミに色をつける酸化皮膜",
+   "also": []
+  },
+  "075": {
+   "q": "鉄ボルトの黒い表面処理",
+   "also": []
+  },
+  "076": {
+   "q": "塗装前に部分をテープで覆う",
+   "also": []
+  },
+  "077": {
+   "q": "塗膜の厚み",
+   "also": []
+  },
+  "078": {
+   "q": "金属にロゴを打ち込む",
+   "also": [
+    "080"
+   ]
+  },
+  "079": {
+   "q": "パネルにインクでロゴを印刷",
+   "also": []
+  },
+  "080": {
+   "q": "レーザーで文字を彫る",
+   "also": [
+    "078"
+   ]
+  },
+  "081": {
+   "q": "六角頭のボルト",
+   "also": [
+    "088"
+   ]
+  },
+  "082": {
+   "q": "円柱の頭に六角穴があるネジ",
+   "also": []
+  },
+  "083": {
+   "q": "面一に収まる皿頭のネジ",
+   "also": [
+    "025"
+   ]
+  },
+  "084": {
+   "q": "低くて丸い頭のネジ",
+   "also": []
+  },
+  "085": {
+   "q": "頭のない止めネジ",
+   "also": []
+  },
+  "086": {
+   "q": "プラスチックに自分でネジ山を切るビス",
+   "also": []
+  },
+  "087": {
+   "q": "両端にネジ山がある棒",
+   "also": []
+  },
+  "088": {
+   "q": "六角形のナット",
+   "also": [
+    "081"
+   ]
+  },
+  "089": {
+   "q": "ボルト頭の下に入れる平らな輪",
+   "also": [
+    "090"
+   ]
+  },
+  "090": {
+   "q": "ナットの緩み止めの割れた輪",
+   "also": [
+    "089"
+   ]
+  },
+  "091": {
+   "q": "ネジ山と山の間隔",
+   "also": []
+  },
+  "092": {
+   "q": "使える有効なネジ山の深さ",
+   "also": []
+  },
+  "093": {
+   "q": "頭を除いたボルトの長さ",
+   "also": []
+  },
+  "094": {
+   "q": "スパナのサイズに当たるナットの幅",
+   "also": []
+  },
+  "095": {
+   "q": "ボルトが押し付ける頭の下の面",
+   "also": []
+  },
+  "096": {
+   "q": "ボルトを締める力の大きさ",
+   "also": []
+  },
+  "097": {
+   "q": "二つの部品の位置を合わせる小さなピン",
+   "also": []
+  },
+  "098": {
+   "q": "つぶして板を留める金属ピン",
+   "also": []
+  },
+  "099": {
+   "q": "軸の溝にはめる止め輪",
+   "also": []
+  },
+  "100": {
+   "q": "ボルトの穴に通して曲げる割ピン",
+   "also": []
+  },
+  "101": {
+   "q": "金属板の厚み",
+   "also": []
+  },
+  "102": {
+   "q": "曲げる前に切り出した平らな板",
+   "also": []
+  },
+  "103": {
+   "q": "曲げ部品を広げた展開した形",
+   "also": []
+  },
+  "104": {
+   "q": "板を折り曲げる位置の線",
+   "also": []
+  },
+  "105": {
+   "q": "折り曲げの内側の丸み",
+   "also": []
+  },
+  "106": {
+   "q": "曲げの端に入れる割れ防止の小さな切り込み",
+   "also": []
+  },
+  "107": {
+   "q": "板金を直角に一回曲げる",
+   "also": [
+    "108"
+   ]
+  },
+  "108": {
+   "q": "二回曲げたコの字の板金",
+   "also": [
+    "107"
+   ]
+  },
+  "109": {
+   "q": "曲げ板のクランク形の段差",
+   "also": []
+  },
+  "110": {
+   "q": "板金の端を折り返した部分",
+   "also": []
+  },
+  "111": {
+   "q": "板金の穴の周りに立ち上げた縁",
+   "also": []
+  },
+  "112": {
+   "q": "板金を補強する盛り上がった線",
+   "also": []
+  },
+  "113": {
+   "q": "板金に押し出した形",
+   "also": []
+  },
+  "114": {
+   "q": "平らな板から深いカップを作る",
+   "also": []
+  },
+  "115": {
+   "q": "板金ケースの通気用スリット",
+   "also": []
+  },
+  "116": {
+   "q": "板の端同士を突き合わせる継ぎ手",
+   "also": [
+    "117"
+   ]
+  },
+  "117": {
+   "q": "板を重ねて留める継ぎ手",
+   "also": [
+    "116"
+   ]
+  },
+  "118": {
+   "q": "角の三角形の溶接",
+   "also": []
+  },
+  "119": {
+   "q": "重ねた板を点で溶着する",
+   "also": []
+  },
+  "120": {
+   "q": "継ぎ目の全長にわたる溶接",
+   "also": []
+  },
+  "121": {
+   "q": "ギアを載せて回転する長い棒",
+   "also": []
+  },
+  "122": {
+   "q": "軸の段差でベアリングを当てる部分",
+   "also": []
+  },
+  "123": {
+   "q": "軸に付ける車輪の中心部分",
+   "also": []
+  },
+  "124": {
+   "q": "軸とギアの間に入れる小さな四角い棒",
+   "also": [
+    "036"
+   ]
+  },
+  "125": {
+   "q": "ギアと噛み合う縦溝がいくつもある軸",
+   "also": [
+    "124"
+   ]
+  },
+  "126": {
+   "q": "二つのモーター軸をつなぐ部品",
+   "also": []
+  },
+  "127": {
+   "q": "小さな鋼球が入った軸受け",
+   "also": []
+  },
+  "128": {
+   "q": "円筒のころが入った軸受け",
+   "also": []
+  },
+  "129": {
+   "q": "軸が滑るブッシュ",
+   "also": []
+  },
+  "130": {
+   "q": "レールとスライダーで直線に動く",
+   "also": []
+  },
+  "131": {
+   "q": "ボールで動くテーブル送りネジ",
+   "also": []
+  },
+  "132": {
+   "q": "まっすぐな歯の歯車",
+   "also": []
+  },
+  "133": {
+   "q": "斜めの歯で静かな歯車",
+   "also": []
+  },
+  "134": {
+   "q": "回転方向を90度変える歯車",
+   "also": []
+  },
+  "135": {
+   "q": "歯付きの棒と小さな歯車で直線に動かす",
+   "also": []
+  },
+  "136": {
+   "q": "ベルトをかける溝付きの車",
+   "also": []
+  },
+  "137": {
+   "q": "3Dプリンタ用の歯付きゴムベルト",
+   "also": []
+  },
+  "138": {
+   "q": "自転車のチェーンが掛かる歯車",
+   "also": []
+  },
+  "139": {
+   "q": "歯の大きさを表す1や2のような規格値",
+   "also": []
+  },
+  "140": {
+   "q": "回転方向を変えるときの歯のあそび",
+   "also": []
+  },
+  "141": {
+   "q": "円の中心を通る幅",
+   "also": []
+  },
+  "142": {
+   "q": "円の幅の半分",
+   "also": []
+  },
+  "143": {
+   "q": "列になった穴の間隔",
+   "also": []
+  },
+  "144": {
+   "q": "ボルト穴が並ぶ円の直径",
+   "also": []
+  },
+  "145": {
+   "q": "二つの軸の離れている距離",
+   "also": []
+  },
+  "146": {
+   "q": "穴から端までの距離",
+   "also": []
+  },
+  "147": {
+   "q": "寸法の許される誤差",
+   "also": []
+  },
+  "148": {
+   "q": "片側だけに許す誤差",
+   "also": []
+  },
+  "149": {
+   "q": "測定の基準にする面",
+   "also": []
+  },
+  "150": {
+   "q": "縁がどれだけまっすぐか",
+   "also": []
+  },
+  "151": {
+   "q": "面がどれだけ平らか",
+   "also": []
+  },
+  "152": {
+   "q": "円柱がどれだけ丸いか",
+   "also": []
+  },
+  "153": {
+   "q": "互いに平行な二つの面",
+   "also": []
+  },
+  "154": {
+   "q": "他の面に対して直角な面",
+   "also": []
+  },
+  "155": {
+   "q": "穴の位置がどれだけ正確か",
+   "also": []
+  },
+  "156": {
+   "q": "二つの部品の間の小さな隙間",
+   "also": []
+  },
+  "157": {
+   "q": "CADの組み立てで部品がぶつかる",
+   "also": []
+  },
+  "158": {
+   "q": "軸がいつも穴より小さくゆるい",
+   "also": []
+  },
+  "159": {
+   "q": "ゆるくもきつくもなるはめあい",
+   "also": []
+  },
+  "160": {
+   "q": "軸がいつも穴より大きい圧入",
+   "also": []
+  }
+ }
+}
