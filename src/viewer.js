@@ -3,7 +3,8 @@ import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 import {toCreasedNormals} from 'three/addons/utils/BufferGeometryUtils.js'
 const {root,colors,ui,labels}=window.catalog
 const $=s=>document.querySelector(s), dialog=$('dialog'),stage=$('#stage'),svg=$('#notes')
-let bounds,widest
+let bounds,widest,middle,scale,running,last,moved=0,held=false,drift=0
+const turn={x:0,y:0}, calm=matchMedia('(prefers-reduced-motion:reduce)')
 let current, floor, rim,renderer,controls,scene,camera,mesh,notes,span,script,opening
 function free(){
  if(renderer)renderer.domElement.hidden=true
@@ -25,6 +26,7 @@ function free(){
  svg.replaceChildren()
  if(script)script.remove()
  opening=null
+ turn.x=turn.y=0
 }
 // Project only triangles near the support plane. Higher parts of assemblies
 // should not cast a second, floating silhouette below the model.
@@ -68,11 +70,20 @@ function repaint(){
  }).join('')
  svg.innerHTML='<defs><marker id="tip" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto-start-reverse"><path stroke-width=".28" d="M0 0L6 2.5 0 5Z"/></marker></defs>'+edges+marks
 }
+// Label sizes in CSS pixels, measured once per part and stage size.
+function measure(){
+ const ctx=document.createElement('canvas').getContext('2d'),style=getComputedStyle(svg)
+ ctx.font='bold '+style.fontSize+' '+style.fontFamily
+ return notes.map(([,,label,type])=>{
+  if(!label)return null
+  const m=ctx.measureText(label),dy=type=='text'?5:-9
+  return [m.width/2+4,m.actualBoundingBoxDescent+dy+4,m.actualBoundingBoxAscent-dy+4]
+ })
+}
 // The size of the part with its marks on screen, as seen from the present side.
-function outline(vertices,center,quaternion){
- const inverse=quaternion.clone().invert()
- const local=p=>p.sub(center).applyQuaternion(inverse)
- const box=new T.Box3(),e=new T.Matrix4().makeRotationFromQuaternion(inverse).elements
+function outline(vertices,center,labels,pose){
+ const e=new T.Matrix4().makeRotationFromQuaternion(pose.clone().invert()).elements
+ const local=(a,b,c)=>[e[0]*(a-center.x)+e[4]*(b-center.y)+e[8]*(c-center.z),e[1]*(a-center.x)+e[5]*(b-center.y)+e[9]*(c-center.z)]
  let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9
  for(let i=0;i<vertices.length;i+=3){
   const a=vertices[i]-center.x,b=vertices[i+1]-center.y,c=vertices[i+2]-center.z
@@ -82,57 +93,108 @@ function outline(vertices,center,quaternion){
   if(y<y0)y0=y
   if(y>y1)y1=y
  }
- box.min.set(x0,y0,0);box.max.set(x1,y1,0)
  const marks=[]
- const ctx=document.createElement('canvas').getContext('2d'),style=getComputedStyle(svg)
- ctx.font='bold '+style.fontSize+' '+style.fontFamily
- for(const [a,b,label,type] of notes){
-  const p=local(new T.Vector3(...a)),q=local(new T.Vector3(...b))
+ notes.forEach(([a,b,,type],i)=>{
+  const p=local(...a),q=local(...b)
   if(type!='text'){
    const pad=type=='dim'||type=='arrow'?7:2
-   for(const v of [p,q])marks.push([v,pad,pad,pad])
+   for(const v of [p,q])marks.push([v[0],v[1],pad,pad,pad])
   }
-  if(label){
-   const m=ctx.measureText(label),dy=type=='text'?5:-9
-   marks.push([p.lerp(q,.5),m.width/2+4,m.actualBoundingBoxDescent+dy+4,m.actualBoundingBoxAscent-dy+4])
-  }
- }
- return scale=>{
-  let l=box.min.x*scale,r=box.max.x*scale,b=box.min.y*scale,t=box.max.y*scale
-  for(const [p,half,below,above] of marks){
-   l=Math.min(l,p.x*scale-half);r=Math.max(r,p.x*scale+half)
-   b=Math.min(b,p.y*scale-below);t=Math.max(t,p.y*scale+above)
+  if(labels[i])marks.push([(p[0]+q[0])/2,(p[1]+q[1])/2,...labels[i]])
+ })
+ return s=>{
+  let l=x0*s,r=x1*s,b=y0*s,t=y1*s
+  for(const [x,y,half,below,above] of marks){
+   l=Math.min(l,x*s-half);r=Math.max(r,x*s+half)
+   b=Math.min(b,y*s-below);t=Math.max(t,y*s+above)
   }
   return {l,r,b,t}
  }
 }
-// The largest scale at which an outline fits the stage.
-function fit(size){
+// The largest scale at which an outline fits the stage around a fixed middle point.
+// Without one the outline is centred by itself.
+function fit(size,point){
  const w=stage.clientWidth,h=stage.clientHeight,margin=(w<500?.055:.10)*Math.min(w,h)
  // Text and arrowheads stay in CSS pixels while the geometry scales.
  let low=0,high=Math.max(w,h)
  for(let i=0;i<22;i++){
   const s=(low+high)/2,{l,r,b,t}=size(s)
-  if(r-l<=w-2*margin&&t-b<=h-2*margin)low=s
+  const wide=point?2*Math.max(r-point.x*s,point.x*s-l):r-l
+  const tall=point?2*Math.max(t-point.y*s,point.y*s-b):t-b
+  if(wide<=w-2*margin&&tall<=h-2*margin)low=s
   else high=s
  }
  return low
 }
-// Step back while a turned part would leave the stage, but never come closer than
-// the opening view. Zooming and panning by hand still work on top of this.
-function frame(){
- if(!mesh||!dialog.open||!opening)return
- const w=stage.clientWidth,h=stage.clientHeight
- if(!w||!h)return
- const now=bounds(camera.quaternion),s=Math.min(widest,fit(now)),{l,r,b,t}=now(s)
- Object.assign(camera,{left:(l+r-w)/(2*s),right:(l+r+w)/(2*s),top:(t+b+h)/(2*s),bottom:(t+b-h)/(2*s)})
+function draw(){
+ const w=stage.clientWidth/(2*scale),h=stage.clientHeight/(2*scale)
+ Object.assign(camera,{left:middle.x-w,right:middle.x+w,top:middle.y+h,bottom:middle.y-h})
  camera.updateProjectionMatrix();repaint()
 }
+const ready=()=>mesh&&dialog.open&&opening&&stage.clientWidth&&stage.clientHeight
+// One step per screen refresh. The part turns around a point that stays put on the
+// stage. While it moves the view only steps back, so it never pulses. Once the part
+// rests, the view eases to the best size for that side, up to the opening size.
+function tick(now){
+ if(!ready()){running=false;return}
+ const dt=Math.min(50,now-last)
+ last=now
+ const before=camera.quaternion.clone()
+ const ease=time=>calm.matches?1:1-Math.exp(-dt/time)
+ if(Math.abs(turn.x)+Math.abs(turn.y)>.0005){
+  const part=ease(70),v=camera.position.sub(controls.target)
+  v.applyAxisAngle(camera.up,turn.x*part).applyAxisAngle(new T.Vector3(1,0,0).applyQuaternion(camera.quaternion),turn.y*part)
+  v.add(controls.target)
+  turn.x-=turn.x*part;turn.y-=turn.y*part
+ }
+ const gliding=controls.update()
+ // The last, invisible part of the glide counts as rest.
+ if(before.angleTo(camera.quaternion)>.004)moved=now
+ const resting=!held&&now-moved>120
+ let goal=Math.min(widest,fit(bounds(),middle))
+ if(!resting){
+  // The spring lags a little, so make room for where the part is heading.
+  const step=camera.quaternion.clone().multiply(before.invert()),half=Math.hypot(step.x,step.y,step.z)
+  if(half>1e-5){
+   const axis=new T.Vector3(step.x,step.y,step.z).multiplyScalar(Math.sign(step.w||1)/half)
+   const ahead=Math.min(1.2,2*Math.asin(Math.min(1,half))*110/Math.max(dt,4))
+   for(const part of [.5,1])goal=Math.min(goal,fit(bounds(new T.Quaternion().setFromAxisAngle(axis,ahead*part).multiply(camera.quaternion)),middle))
+  }
+ }
+ const aim=resting?goal:Math.min(scale,goal)
+ // A critically damped spring on the size: no sudden start, no overshoot.
+ if(calm.matches)scale=aim
+ else{
+  const w=2/(resting?300:80),x=w*dt,off=Math.log(scale/aim),step=(drift+w*off)*dt,fade=1/(1+x+.48*x*x+.235*x*x*x)
+  drift=(drift-w*step)*fade
+  scale=aim*Math.exp((off+step)*fade)
+ }
+ draw()
+ if(gliding||!resting||Math.abs(goal/scale-1)>.001)requestAnimationFrame(tick)
+ else running=false
+}
+function wake(){
+ if(running||!ready())return
+ running=true;last=performance.now()
+ requestAnimationFrame(tick)
+}
+// Show the best size at once, for a new part, a new stage size or a reset.
+function settle(){
+ drift=0
+ scale=Math.min(widest,fit(bounds(),middle))
+ draw()
+}
 function resize(){
- if(!mesh||!dialog.open||!opening||!stage.clientWidth||!stage.clientHeight)return
+ if(!ready())return
  renderer.setSize(stage.clientWidth,stage.clientHeight)
- widest=fit(opening)
- frame()
+ const {center,vertices}=opening
+ const labels=measure()
+ bounds=(pose=camera.quaternion)=>outline(vertices,center,labels,pose)
+ const first=bounds(opening.pose)
+ widest=fit(first)
+ const {l,r,b,t}=first(widest)
+ middle={x:(l+r)/(2*widest),y:(b+t)/(2*widest)}
+ settle()
 }
 new ResizeObserver(resize).observe(stage)
 function fallback(){
@@ -192,8 +254,8 @@ window.showPart=(k,[nv,nf,str,n])=>{
  span=2*rad
  controls.target.copy(center);camera.position.copy(center).add(new T.Vector3(.397,-.779,.485).multiplyScalar(180))
  camera.zoom=1;controls.update();controls.saveState()
- bounds=quaternion=>outline(v,center,quaternion)
- opening=bounds(camera.quaternion)
+ opening={center,vertices:v,pose:camera.quaternion.clone()}
+ renderer.shadowMap.needsUpdate=true
  if(!dialog.open)return;$('#still').hidden=true;renderer.domElement.hidden=false;resize()
 }
 function open(k){
@@ -203,6 +265,8 @@ function open(k){
  renderer=new T.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(2,devicePixelRatio))
  renderer.shadowMap.enabled=true
  renderer.shadowMap.type=T.PCFShadowMap
+ // Light and part stay still, only the camera moves.
+ renderer.shadowMap.autoUpdate=false
  stage.insertBefore(renderer.domElement,svg)
  camera=new T.OrthographicCamera(-1,1,1,-1,.1,600);camera.up.set(0,0,1)
  scene=new T.Scene();scene.add(new T.HemisphereLight(0xfffefd,0xcdd8ec,1.77))
@@ -218,23 +282,31 @@ function open(k){
  const fill=new T.DirectionalLight(0xeaf0ff,.56)
  fill.position.set(-6,-4,1)
  scene.add(key,fill)
- controls=new OrbitControls(camera,renderer.domElement);controls.minZoom=.25;controls.maxZoom=14;controls.addEventListener('change',frame)
+ controls=new OrbitControls(camera,renderer.domElement);controls.minZoom=.25;controls.maxZoom=14;controls.enableDamping=!calm.matches;controls.dampingFactor=.14
+ controls.addEventListener('change',wake)
+ controls.addEventListener('start',()=>{held=true;turn.x=turn.y=0;wake()})
+ controls.addEventListener('end',()=>{held=false;moved=performance.now();wake()})
  }catch{return fallback()}
  }
  renderer.domElement.hidden=true;$('#guide').textContent=''
  $('#reset').hidden=false;script=document.createElement('script');script.src=root+'data/'+k+'.js';script.onerror=()=>{if(current===k)fallback()};document.body.append(script)
 }
-$('#reset').onclick=()=>{controls?.reset();frame()}
+$('#reset').onclick=()=>{
+ turn.x=turn.y=0
+ controls?.reset()
+ if(ready())settle()
+}
 window.viewer={open,free}
 stage.addEventListener('keydown',e=>{
  if(mesh&&['+','=','-','w','a','s','d','W','A','S','D'].includes(e.key)){
   e.preventDefault()
-  const v=camera.position.sub(controls.target)
-  if(e.shiftKey&&'wasd'.includes(e.key.toLowerCase())){
-   const dir=e.key.toLowerCase()
-   controls.target.add(new T.Vector3('ad'.includes(dir)?(dir==='a'?-1:1):0,'ws'.includes(dir)?(dir==='s'?-1:1):0,0).applyQuaternion(camera.quaternion).multiplyScalar(span*.05/camera.zoom))
-  }else if('wasd'.includes(e.key.toLowerCase()))v.applyAxisAngle('ad'.includes(e.key)?camera.up:new T.Vector3(1,0,0).applyQuaternion(camera.quaternion),'wd'.includes(e.key)?.14:-.14)
+  const key=e.key.toLowerCase()
+  if(e.shiftKey&&'wasd'.includes(key)){
+   const shift=new T.Vector3('ad'.includes(key)?(key==='a'?-1:1):0,'ws'.includes(key)?(key==='s'?-1:1):0,0).applyQuaternion(camera.quaternion).multiplyScalar(span*.05/camera.zoom)
+   controls.target.add(shift);camera.position.add(shift)
+  }else if('ad'.includes(key))turn.x+=key==='d'?.14:-.14
+  else if('ws'.includes(key))turn.y+=key==='w'?.14:-.14
   else camera.zoom=T.MathUtils.clamp(camera.zoom*(e.key=='-'?.8:1.25),.25,14)
-  v.add(controls.target);controls.update();frame()
+  moved=performance.now();wake()
  }
 })
