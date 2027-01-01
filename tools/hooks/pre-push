@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# A push to the public repository is a release, so only main goes there.
+case "${2%.git}" in *[/:]dannyow/cadterms) ;; *) exit 0;; esac
+while read -r _ _ remote_ref _; do
+  [ "$remote_ref" = refs/heads/main ] && continue
+  echo "pre-push: $remote_ref stays here, only main goes to the public repository"; exit 1
+done

@@ -1,15 +1,20 @@
 """Print layout. Text and illustrations occupy disjoint, checked rectangles."""
 from pathlib import Path
+import json
 import numpy as np
 from PIL import Image, ImageDraw
-from catalog import NAME, SECTIONS, IDS
+from catalog import BASE_URL, NAME, SECTIONS, IDS
 from fonts import family, font, JP
 from geometry import palette
 from models import image_id
+from pages import folder
 
 WIDTH = 9024  # full poster, as tall as its sections need
 ROW = 516
 SHEET = 2480, 3508  # A4 upright at 300 dpi, one section
+HEAD = 430  # depth of the full poster's title row
+# One code for each page address, as rows of dark and light squares.
+CODES = json.loads(Path("src/qr.json").read_text())
 INK, MUTED, BLUE = "#20242a", "#515966", "#375f99"
 
 
@@ -55,8 +60,8 @@ def poster(locales, lang, only=None, measure_only=False):
     # Four sections side by side in two bands. A band is as deep as its longest section.
     numbers = list(SECTIONS)
     depth = [max(-(-len(SECTIONS[s])//4) for s in numbers[b:b+4]) for b in range(0, len(numbers), 4)]
-    tops = [310+sum(210+ROW*d for d in depth[:b]) for b in range(len(depth))]
-    foot = 310+sum(210+ROW*d for d in depth)+35
+    tops = [HEAD+sum(210+ROW*d for d in depth[:b]) for b in range(len(depth))]
+    foot = HEAD+sum(210+ROW*d for d in depth)+35
     W, H = SHEET if only else (WIDTH, foot+135)
     data = locales[lang]
     ui = data["ui"]
@@ -100,6 +105,22 @@ def poster(locales, lang, only=None, measure_only=False):
             draw.ellipse((x+n*step,y,x+n*step+48,y+48), fill=palette[index])
             label(ui[key], x+n*step+76, y-9, step-114, 70, 47, floor=36)
 
+    def address(right, y, size, width, height, px):
+        """Page address with its code to the right. Returns the left edge."""
+        url = BASE_URL+folder(lang)
+        text = url.split("//")[1].rstrip("/")
+        if url in CODES:
+            code = np.array([[c == "1" for c in row] for row in CODES[url]])
+            dots = size//len(code)
+            image = Image.fromarray(np.kron(~code, np.ones((dots,dots), bool)))
+            right -= image.width
+            page.paste(INK, (right,y), Image.fromarray(~np.array(image)))
+            right -= height//2
+        left = right-int(draw.textlength(text, font=font(px, 520, family(text))))-8
+        assert right-left <= width, text
+        label(text, left, y+(size-height)//2 if not only else y, right-left, height, px, 520)
+        return left
+
     def entry(k, left, top, s):
         nonlocal context
         context = f"{lang} {k}"
@@ -117,9 +138,10 @@ def poster(locales, lang, only=None, measure_only=False):
 
     if only:
         label(NAME, 104, 90, 390, 82, 62, 520)
-        label(ui["title"], 480, 90, 1896, 82, 62, 380, BLUE)
+        left = address(W-104, 90, 210, 700, 82, 50)
+        label(ui["title"], 480, 90, left-520, 82, 62, 380, BLUE)
         label(only, 104, 215, 96, 96, 62, 450, BLUE)
-        label(data["sections"][only], 214, 192, 2162, 111, 87, 500, floor=60)
+        label(data["sections"][only], 214, 192, 1900, 111, 87, 500, floor=60)
         draw.line((104,318,W-104,318), "#d8dfe6", 3)
         rows = -(-len(SECTIONS[only])//4)
         pitch = min(592, 2960//rows)
@@ -131,9 +153,10 @@ def poster(locales, lang, only=None, measure_only=False):
             save(page, f"site/posters/cadterms-{lang}-{only}.png")
         return
 
-    label(NAME, 100, 66, 760, 158, 123, 520)
-    label(ui["title"], 860, 66, 3970, 158, 122, 380, BLUE)
-    legend(7050, 119, 940, True)
+    label(NAME, 100, 136, 760, 158, 123, 520)
+    left = address(W-96, 50, 360, 1100, 130, 92)-1960
+    label(ui["title"], 860, 136, left-920, 158, 122, 380, BLUE)
+    legend(left, 189, 940, True)
     for j, section in enumerate(numbers):
         x, y = 96+j%4*2232, tops[j//4]
         context = f"{lang} section {section}"

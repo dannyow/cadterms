@@ -7,7 +7,7 @@ from string import Template
 from urllib.parse import urlparse
 from PIL import Image
 
-from catalog import BASE_URL, REPO_URL, NAME, IDS, SECTIONS, LANGUAGES
+from catalog import BASE_URL, FOLLOW_URL, REPO_URL, NAME, IDS, SECTIONS, LANGUAGES
 from geometry import palette
 from models import image_id
 from fonts import family
@@ -83,7 +83,7 @@ def page(locales, lang, base):
                    sections=data["sections"], labels=data["labels"])
     payload = json.dumps(dataset, ensure_ascii=False, separators=(",",":")).replace("<","\\u003c")
     html = Template(Path("src/page.html").read_text()).substitute(
-        **ui, name=NAME, lang=lang, root=root, base=base, repo=REPO_URL, canonical=base+folder(lang),
+        **ui, name=NAME, lang=lang, root=root, base=base, repo=REPO_URL, follow_url=FOLLOW_URL, canonical=base+folder(lang),
         credit_html=credit(ui["credit"]), alternates="\n".join(alternates),
         picker=picker, theme_menu=theme_menu, cards="\n".join(cards), options="".join(options),
         dataset=payload, arrow=ARROW, chevron=CHEVRON)

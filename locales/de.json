@@ -29,7 +29,10 @@
     "light": "Hell",
     "dark": "Dunkel",
     "system": "System",
-    "credit": "Erstellt von Daniel Owsianski (@dannyow). Basiert auf der Idee und der Begriffsliste einer [japanischen Übersicht] von Atsuya Suzuki (@a28szk), Things, Inc."
+    "credit": "Erstellt von Daniel Owsianski (@dannyow). Basiert auf der Idee und der Begriffsliste einer [japanischen Übersicht] von Atsuya Suzuki (@a28szk), Things, Inc.",
+    "follow": "@dannyow folgen",
+    "follow_short": "Folgen",
+    "updates": "und sehen, was neu dazukommt"
   },
   "sections": {
     "01": "Formen und Befestigungsteile",
@@ -963,7 +966,6 @@
       "definition": "Kopfloser Bolzen mit Gewinde an beiden Enden.",
       "search": [
         "Stehbolzen",
-        "Gewindestange",
         "Gewinde an beiden Enden",
         "Schraubenbolzen ohne Kopf"
       ]
@@ -1022,7 +1024,7 @@
     },
     "093": {
       "term": "Länge unter Kopf",
-      "definition": "Abstand von der Kopfunterseite bis zum Schraubenende.",
+      "definition": "Von der Kopfunterseite bis zum Ende, bei Senkschrauben mit Kopf.",
       "search": [
         "Schraubenlänge",
         "wie lang die Schraube ist",
@@ -1758,6 +1760,17 @@
         "Bretter ineinander stecken",
         "Steg der in eine Nut passt",
         "ineinandergreifende Kanten"
+      ]
+    },
+    "192": {
+      "term": "Gewindestange",
+      "definition": "Eine Stange mit Gewinde auf der ganzen Länge.",
+      "search": [
+        "Gewindestab",
+        "Vollgewinde",
+        "durchgehendes Gewinde",
+        "lange Schraube ohne Kopf",
+        "Stange mit Gewinde"
       ]
     }
   }

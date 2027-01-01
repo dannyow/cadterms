@@ -29,7 +29,10 @@
     "light": "Jasny",
     "dark": "Ciemny",
     "system": "Systemowy",
-    "credit": "Autor: Daniel Owsianski (@dannyow). Na podstawie pomysłu i listy pojęć z [japońskiej planszy] (autor: Atsuya Suzuki, @a28szk, Things, Inc.)."
+    "credit": "Autor: Daniel Owsianski (@dannyow). Na podstawie pomysłu i listy pojęć z [japońskiej planszy] (autor: Atsuya Suzuki, @a28szk, Things, Inc.).",
+    "follow": "Obserwuj @dannyow",
+    "follow_short": "Obserwuj",
+    "updates": "aby wiedzieć, co dodałem nowego"
   },
   "sections": {
     "01": "Kształty i elementy montażowe",
@@ -951,9 +954,9 @@
       "definition": "Nie ma łba i ma gwint na obu końcach.",
       "search": [
         "szpilka",
-        "pręt gwintowany",
         "gwint na obu końcach",
-        "śruba bez łba"
+        "śruba bez łba",
+        "pręt gwintowany"
       ]
     },
     "088": {
@@ -1007,7 +1010,7 @@
     },
     "093": {
       "term": "Długość pod łbem",
-      "definition": "Odległość od spodu łba do końca śruby.",
+      "definition": "Od spodu łba do końca śruby, a przy łbie stożkowym od jego wierzchu.",
       "search": [
         "długość śruby",
         "jak długa jest śruba",
@@ -1731,6 +1734,15 @@
         "wypust w rowku",
         "zamek w panelach",
         "krawędzie które się zazębiają"
+      ]
+    },
+    "192": {
+      "term": "Pręt gwintowany",
+      "definition": "Pręt z gwintem na całej długości.",
+      "search": [
+        "gwint na całej długości",
+        "długa śruba bez łba",
+        "pręt z gwintem"
       ]
     }
   }

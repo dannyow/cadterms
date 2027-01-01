@@ -83,5 +83,5 @@ test('everyday descriptions lead to the term', () => {
   }
   assert.deepEqual(find('en','rounded corner').slice(0,2),['014','015'])
   assert.deepEqual(find('en','xyzzy'),[])
-  for (const [q,id] of [['tab','161'],['opposite of a notch','161'],['protrusion','161'],['lug','162'],['tongue','163']]) assert.equal(find('en',q)[0],id,q)
+  for (const [q,id] of [['tab','161'],['opposite of a notch','161'],['protrusion','161'],['lug','162'],['tongue','163'],['threaded rod','192'],['hex cap screw','081'],['HHCS','081'],['flathead screw','083'],['grub screw','085'],['stud','087']]) assert.equal(find('en',q)[0],id,q)
 })

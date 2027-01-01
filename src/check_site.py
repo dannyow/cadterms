@@ -7,10 +7,10 @@ import struct
 from urllib.parse import urlparse
 from xml.etree import ElementTree
 
-from catalog import BASE_URL, REPO_URL, IDS, SECTIONS, LANGUAGES, load
+from catalog import BASE_URL, FOLLOW_URL, REPO_URL, IDS, SECTIONS, LANGUAGES, load
 
 SITE = Path("site")
-OUTSIDE = {REPO_URL, "https://x.com/dannyow", "https://x.com/a28szk",
+OUTSIDE = {REPO_URL, FOLLOW_URL, "https://x.com/dannyow", "https://x.com/a28szk",
            "https://x.com/a28szk/status/2138452776992776388"}
 
 

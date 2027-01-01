@@ -25,7 +25,7 @@ $alternates
 <body>
 <header>
 <h1>$name <span>$title</span></h1>
-<div class="tools">$theme_menu
+<div class="tools"><a class="follow" href="$follow_url" aria-label="$follow"><span>$follow</span><span class="short">$follow_short</span></a>$theme_menu
 $picker</div>
 <div class="find">
 <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input id="query" type="search" aria-label="$search" placeholder="$search" autocomplete="off"></label>
@@ -48,6 +48,7 @@ $cards
 <div class="copy" aria-live="polite">
 <div class="name"><h2 id="heading"></h2><span id="english" lang="en" aria-label="$english"></span></div>
 <p id="desc"></p><p id="guide"></p>
+<p class="updates"><a class="follow" href="$follow_url">$follow</a> <span>$updates</span></p>
 </div>
 <div class="actions">
 <button id="reset" title="$reset" aria-label="$reset"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg><span>$reset</span></button>

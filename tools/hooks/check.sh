@@ -10,7 +10,7 @@ content_ext='bin|rom|tap|tzx|sna|z80|ch8|mp4|mov|wav|mp3|flac|ogg'
 # Private words (bench host names, home network, local paths...) live OUTSIDE every repo,
 # so the list itself is never published. One fixed string per line, '#' comments.
 private_list="${LAB_PRIVATE_WORDS:-$HOME/.config/lab-private-words}"
-repo_list="$(git rev-parse --git-dir 2>/dev/null)/info/private-words"   # per project, never tracked
+repo_list="$(git rev-parse --git-common-dir 2>/dev/null)/info/private-words"   # per project, never tracked
 private_pat=$(cat "$private_list" "$repo_list" 2>/dev/null | grep -v '^#' | grep -v '^$')
 # Ignored files stay out even when they are added by force.
 ignored=$([ ${#files[@]} -gt 0 ] && printf '%s\n' "${files[@]}" | git check-ignore --no-index --stdin 2>/dev/null)

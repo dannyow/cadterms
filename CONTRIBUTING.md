@@ -8,7 +8,7 @@ The build reads the committed WOFF2 fonts, compiles the software renderer, verif
 
 1. Copy `locales/en.json` to `locales/<code>.json`. Translate the UI, section names, drawing labels, terms and definitions. Keep all keys and numbers. In the credit keep both handles and the square brackets around the linked phrase. Use a native language name for `ui.language` and name a drawing from `src/flags/` in `ui.flag`. Add the drawing there if it is new. Write `{count}` where a text gives the number of terms. Each term can have an optional `search` array of synonyms or readings.
 2. Add one line such as `"fr",` to `LANGUAGES` in `src/catalog.py`. English stays first. A new locale automatically gets a directory, search, language options, alternate links, a sitemap entry and a poster.
-3. Run `python src/build.py`. Fix any missing or unexpected keys, unsupported glyphs or text overflow reported by the build. Inspect the result. Add the generated poster path to `.large-files-allowed` for repository review if it exceeds 1 MiB.
+3. Run `python src/build.py`. Fix any missing or unexpected keys, unsupported glyphs or text overflow reported by the build. Inspect the result. Add the generated poster path to `.large-files-allowed` for repository review if it exceeds 1 MiB. Posters show the page address. To add its QR code, store the squares in `src/qr.json` under the full address. Without an entry the poster has the address only.
 
 English supplies fallback values for absent translations. Publication requires all mandatory keys in each locale. Geometry, term numbers and section membership are independent of translation order.
 

@@ -29,7 +29,10 @@
     "light": "Light",
     "dark": "Dark",
     "system": "System",
-    "credit": "Created by Daniel Owsianski (@dannyow). Based on the idea and term list of a [Japanese sheet] by Atsuya Suzuki (@a28szk), Things, Inc."
+    "credit": "Created by Daniel Owsianski (@dannyow). Based on the idea and term list of a [Japanese sheet] by Atsuya Suzuki (@a28szk), Things, Inc.",
+    "follow": "Follow @dannyow",
+    "follow_short": "Follow",
+    "updates": "to see what I add next"
   },
   "sections": {
     "01": "Form and mounting parts",
@@ -912,7 +915,11 @@
         "hex head bolt",
         "bolt for a wrench",
         "bolt with six sided head",
-        "ordinary bolt"
+        "ordinary bolt",
+        "hex cap screw",
+        "hex head cap screw",
+        "HHCS",
+        "fully threaded bolt"
       ]
     },
     "082": {
@@ -936,7 +943,8 @@
       "search": [
         "flat head screw",
         "cone shaped head",
-        "screw that sits flush"
+        "screw that sits flush",
+        "flathead screw"
       ]
     },
     "084": {
@@ -951,7 +959,7 @@
     },
     "085": {
       "term": "Set screw",
-      "definition": "A screw that bears on a part to lock it.",
+      "definition": "Locks a part by pressing on it. In the UK, also a fully threaded hex bolt.",
       "search": [
         "grub screw",
         "headless screw",
@@ -975,7 +983,6 @@
       "definition": "A headless fastener threaded at both ends.",
       "search": [
         "stud",
-        "threaded rod",
         "bolt with thread on both ends",
         "rod without head"
       ]
@@ -1033,7 +1040,7 @@
     },
     "093": {
       "term": "Length under head",
-      "definition": "Distance from the underside of a head to the tip.",
+      "definition": "Head underside to tip, or from the top if countersunk.",
       "search": [
         "how long the bolt is",
         "screw length without the head",
@@ -1760,6 +1767,19 @@
         "interlocking edges",
         "laminate flooring edge",
         "lip and groove"
+      ]
+    },
+    "192": {
+      "term": "Threaded rod",
+      "definition": "A rod threaded along its whole length.",
+      "search": [
+        "all thread",
+        "allthread",
+        "fully threaded rod",
+        "threaded bar",
+        "studding",
+        "long screw without a head",
+        "rod with thread all the way"
       ]
     }
   }

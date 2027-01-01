@@ -748,6 +748,10 @@
   },
   "163": {
    "q": "how floor boards lock together"
+  },
+  "192": {
+   "q": "long metal rod with thread from end to end",
+   "also": []
   }
  },
  "pl": {
@@ -1499,6 +1503,10 @@
   },
   "163": {
    "q": "jak łączą się panele podłogowe"
+  },
+  "192": {
+   "q": "długi pręt z gwintem od końca do końca",
+   "also": []
   }
  },
  "de": {
@@ -2250,6 +2258,10 @@
   },
   "163": {
    "q": "wie laminat ineinander greift"
+  },
+  "192": {
+   "q": "lange stange mit gewinde von ende zu ende",
+   "also": []
   }
  },
  "ja": {
@@ -3001,6 +3013,10 @@
   },
   "163": {
    "q": "床板同士のはめ合わせ"
+  },
+  "192": {
+   "q": "端から端までねじ山がある長い棒",
+   "also": []
   }
  }
 }

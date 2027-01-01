@@ -350,6 +350,7 @@ def model(i):
             if i==93:
                 b=(h*cos(radians(12)),-h*sin(radians(12)),19)
                 dash((0,0,6),(0,0,21));dash((*b[:2],10),(*b[:2],21));note((0,0,19),b,True)
+    if i==192:add(X(screw(6,72)),teal)
     if i in [88,94]:
         add(C(22,14,n=6)-at(thread(11,18,4,2),z=-2),teal,lambda x,y,z,*_:(x*x+y*y<125)&(z>.01)&(z<13.99),ink)
         if i==94:note((0,-19.05,14),(0,19.05,14),True)
