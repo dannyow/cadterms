@@ -83,7 +83,7 @@ dialog::backdrop{background:var(--page)}
 .follow{display:flex;align-items:center;justify-content:center;flex:none;min-height:40px;padding:0 18px;border-radius:22px;background:var(--ink);color:var(--page);text-decoration:none;font-weight:520;white-space:nowrap;transition:opacity .17s}
 .follow .short{display:none}
 .updates{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin-top:16px;font-size:14px;color:var(--muted)}
-.updates .follow{min-height:36px;padding:0 15px}
+.updates .follow{min-height:36px;padding:0 15px;background:var(--button);color:var(--text)}
 .round{background:var(--button);width:46px;height:46px;border-radius:50%;flex:none}
 #stage{position:relative;flex:1;min-height:200px;isolation:isolate;cursor:grab}
 #stage:active{cursor:grabbing}
@@ -104,6 +104,7 @@ dialog::backdrop{background:var(--page)}
   a:hover,button:hover,select:hover,.card:hover h3{color:var(--accent)}
   #group button:hover{text-decoration:underline;text-underline-offset:3px}
   a.follow:hover{color:var(--page);opacity:.82}
+  .updates a.follow:hover{background:var(--hover);color:var(--text);opacity:1}
   .round:hover{background:var(--hover)}
   .card:hover img{transform:translateY(-3px) scale(1.025)}
 }
