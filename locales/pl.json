@@ -25,6 +25,7 @@
     "missing": "Nie znaleziono strony",
     "home": "Wszystkie pojęcia",
     "english": "Nazwa angielska",
+    "listen": "Posłuchaj po angielsku",
     "theme": "Wygląd",
     "light": "Jasny",
     "dark": "Ciemny",
@@ -42,7 +43,8 @@
     "05": "Gwinty i elementy złączne",
     "06": "Blacha i łączenie części",
     "07": "Łożyska i napędy",
-    "08": "Wymiary i tolerancje"
+    "08": "Wymiary i tolerancje",
+    "09": "Druk 3D"
   },
   "labels": {
     "045": "α",
@@ -260,7 +262,8 @@
         "gniazdo",
         "wybrane zagłębienie",
         "wgłębienie z dnem",
-        "wyfrezowana wnęka"
+        "wyfrezowana wnęka",
+        "gniazdo na magnes"
       ]
     },
     "019": {
@@ -624,7 +627,8 @@
         "zwichrowanie",
         "wygięta część",
         "odkształcenie po ostygnięciu",
-        "podwinięte rogi wydruku"
+        "podwinięte rogi wydruku",
+        "wydruk odkleja się od stołu"
       ]
     },
     "055": {
@@ -1054,7 +1058,8 @@
         "kołek walcowy",
         "kołek ustalający pozycję",
         "metalowy bolec",
-        "żeby części się pokrywały"
+        "żeby części się pokrywały",
+        "kołek pozycjonujący"
       ]
     },
     "098": {
@@ -1734,6 +1739,372 @@
         "wypust w rowku",
         "zamek w panelach",
         "krawędzie które się zazębiają"
+      ]
+    },
+    "164": {
+      "term": "Layer lines",
+      "definition": "Prążki, które zostawiają ułożone na sobie warstwy.",
+      "search": [
+        "linie warstw",
+        "wysokość warstwy",
+        "warstwy wydruku",
+        "paski na wydruku",
+        "poziome linie na boku",
+        "widoczne warstwy",
+        "schodki na wydruku"
+      ]
+    },
+    "165": {
+      "term": "Build orientation",
+      "definition": "Ustawienie części na stole podczas druku.",
+      "search": [
+        "orientacja wydruku",
+        "ustawienie na stole",
+        "kierunek druku",
+        "którą stroną do dołu",
+        "jak położyć model",
+        "druk na stojąco",
+        "obrócić model"
+      ]
+    },
+    "166": {
+      "term": "Perimeter (wall)",
+      "definition": "Obrys drukowany wzdłuż krawędzi każdej warstwy.",
+      "search": [
+        "obrys",
+        "obrysy",
+        "ścianka wydruku",
+        "liczba ścianek",
+        "liczba obrysów",
+        "zewnętrzne linie",
+        "skorupa wydruku",
+        "perymetr",
+        "ściany"
+      ]
+    },
+    "167": {
+      "term": "Infill",
+      "definition": "Rzadki wzór wypełniający wnętrze wydruku.",
+      "search": [
+        "wypełnienie",
+        "procent wypełnienia",
+        "kratka w środku",
+        "siatka wewnątrz części",
+        "pusty w środku",
+        "siatka",
+        "trójkąty"
+      ]
+    },
+    "168": {
+      "term": "Seam",
+      "definition": "Ślad w miejscu, gdzie zaczyna się i kończy obrys warstwy.",
+      "search": [
+        "szew",
+        "szew Z",
+        "szew na wydruku",
+        "pionowa linia na boku",
+        "kropki w jednej linii",
+        "blizna na wydruku",
+        "początek warstwy",
+        "rowek ukrywający szew"
+      ]
+    },
+    "169": {
+      "term": "Layer separation",
+      "definition": "Pęknięcie w miejscu, gdzie rozeszły się warstwy.",
+      "search": [
+        "rozwarstwienie",
+        "delaminacja",
+        "pęknięcie między warstwami",
+        "warstwy się rozchodzą",
+        "wydruk pękł wzdłuż warstwy",
+        "słabe łączenie warstw"
+      ]
+    },
+    "170": {
+      "term": "Overhang",
+      "definition": "Część wydruku wychylona nad pustą przestrzeń.",
+      "search": [
+        "nawis",
+        "zwis",
+        "reguła 45 stopni",
+        "wystaje w powietrzu",
+        "pochylona ściana",
+        "skos bez podparcia",
+        "opadający spód",
+        "opada przy drukowaniu"
+      ]
+    },
+    "171": {
+      "term": "Bridge",
+      "definition": "Płaski odcinek drukowany w powietrzu nad przerwą.",
+      "search": [
+        "most",
+        "mostek",
+        "mostkowanie",
+        "druk w powietrzu",
+        "przęsło nad przerwą",
+        "sufit nad otworem",
+        "zwisające nitki"
+      ]
+    },
+    "172": {
+      "term": "Support",
+      "definition": "Materiał do usunięcia, który podtrzymuje wydruk od dołu.",
+      "search": [
+        "podpora",
+        "podpory",
+        "struktura podporowa",
+        "rusztowanie",
+        "podpory drzewiaste",
+        "podpory organiczne",
+        "słupki do wyłamania",
+        "odłamywane po wydruku"
+      ]
+    },
+    "173": {
+      "term": "Teardrop hole",
+      "definition": "Poziomy otwór ze szpicem u góry, drukowany bez podpór.",
+      "search": [
+        "otwór łezka",
+        "otwór w kształcie kropli",
+        "otwór łezkowy",
+        "otwór ze szpicem",
+        "poziomy otwór bez podpór",
+        "otwór który nie opada",
+        "łezka ze ściętym szczytem"
+      ]
+    },
+    "174": {
+      "term": "Sacrificial layer",
+      "definition": "Cienka błona w poprzek otworu, wycinana po wydruku.",
+      "search": [
+        "warstwa poświęcana",
+        "warstwa do przewiercenia",
+        "błona w otworze",
+        "zaślepiony otwór",
+        "pogłębienie do góry nogami",
+        "sacrificial bridge",
+        "warstwa pomocnicza"
+      ]
+    },
+    "175": {
+      "term": "Brim",
+      "definition": "Cienki rant wokół podstawy, który trzyma wydruk na stole.",
+      "search": [
+        "rant",
+        "obrzeże",
+        "rondo",
+        "skirt",
+        "raft",
+        "przyczepność do stołu",
+        "kołnierz pierwszej warstwy",
+        "cienki brzeg do oderwania",
+        "tratwa",
+        "obwódka",
+        "żeby wydruk się nie odkleił"
+      ]
+    },
+    "176": {
+      "term": "Mouse ears",
+      "definition": "Cienkie krążki, które chronią rogi przed podwijaniem.",
+      "search": [
+        "uszy myszki",
+        "mysie uszy",
+        "brim ears",
+        "krążki w rogach",
+        "okrągłe podkładki pod rogami",
+        "żeby rogi się nie odklejały",
+        "uszy brim",
+        "ucho myszy"
+      ]
+    },
+    "177": {
+      "term": "Elephant foot",
+      "definition": "Zgrubienie u dołu, gdzie rozlała się pierwsza warstwa.",
+      "search": [
+        "stopa słonia",
+        "słoniowa stopa",
+        "rozlana pierwsza warstwa",
+        "za szeroki dół",
+        "rozgnieciona pierwsza warstwa",
+        "wybrzuszenie na dole",
+        "szerszy dół wydruku"
+      ]
+    },
+    "178": {
+      "term": "Heat-set insert",
+      "definition": "Metalowa tulejka z gwintem wtapiana w otwór.",
+      "search": [
+        "insert",
+        "wkładka gwintowana",
+        "mufa gwintowana",
+        "mosiężna wkładka",
+        "wtapiana nakrętka",
+        "tulejka wciskana lutownicą",
+        "metalowy gwint w plastiku"
+      ]
+    },
+    "179": {
+      "term": "Captive nut",
+      "definition": "Nakrętka w gnieździe, które nie pozwala jej się obracać.",
+      "search": [
+        "uwięziona nakrętka",
+        "gniazdo na nakrętkę",
+        "kieszeń na nakrętkę",
+        "nakrętka w wydruku",
+        "sześciokątne gniazdo",
+        "nakrętka która się nie kręci"
+      ]
+    },
+    "180": {
+      "term": "Crush ribs",
+      "definition": "Małe żeberka w otworze, które zgniatają się i trzymają część.",
+      "search": [
+        "żeberka zgniatane",
+        "żebra w otworze",
+        "żeberka dociskowe",
+        "wcisk z żeberkami",
+        "wypustki trzymające łożysko",
+        "ciasny otwór na łożysko"
+      ]
+    },
+    "181": {
+      "term": "Print-in-place joint",
+      "definition": "Ruchome części drukowane razem, z luzem między nimi.",
+      "search": [
+        "print in place",
+        "druk gotowego mechanizmu",
+        "bez składania",
+        "ruchome części w jednym wydruku",
+        "zawias drukowany w całości",
+        "przegub"
+      ]
+    },
+    "182": {
+      "term": "Living hinge",
+      "definition": "Cienki pasek tej samej części, który zgina się jak zawias.",
+      "search": [
+        "zawias foliowy",
+        "żywy zawias",
+        "zawias zintegrowany",
+        "cienki plastik który się zgina",
+        "zawias korka",
+        "giętki pasek przy pokrywce",
+        "zawias bez sworznia",
+        "butelka szamponu"
+      ]
+    },
+    "183": {
+      "term": "Flexure",
+      "definition": "Cienki fragment, który umożliwia ruch przez ugięcie.",
+      "search": [
+        "element podatny",
+        "mechanizm podatny",
+        "przegub sprężysty",
+        "sprężyste ramię",
+        "sprężyna płaska",
+        "cienkie nóżki które się zginają",
+        "ruch bez przegubu"
+      ]
+    },
+    "184": {
+      "term": "Gyroid infill",
+      "definition": "Wypełnienie z jednej gładkiej, falistej powierzchni.",
+      "search": [
+        "gyroid",
+        "żyroid",
+        "giroidalne",
+        "faliste wypełnienie",
+        "falisty wzór w środku",
+        "fale wewnątrz wydruku",
+        "gyroidalne",
+        "falowany wzór",
+        "esy floresy"
+      ]
+    },
+    "185": {
+      "term": "Honeycomb infill",
+      "definition": "Wypełnienie z sześciokątnych komórek.",
+      "search": [
+        "plaster miodu",
+        "sześciokątne wypełnienie",
+        "sześciokąty w środku",
+        "wzór jak w ulu",
+        "heksagony"
+      ]
+    },
+    "186": {
+      "term": "Lightning infill",
+      "definition": "Rozgałęzione wypełnienie, które podpiera tylko górę.",
+      "search": [
+        "błyskawica",
+        "wypełnienie błyskawica",
+        "gałęzie w środku wydruku",
+        "wypełnienie jak drzewo",
+        "wypełnienie tylko pod górą",
+        "najmniej materiału w środku"
+      ]
+    },
+    "187": {
+      "term": "Concentric infill",
+      "definition": "Wypełnienie z pierścieni powtarzających obrys.",
+      "search": [
+        "koncentryczne",
+        "wypełnienie koncentryczne",
+        "współśrodkowe",
+        "pierścienie w środku",
+        "obrysy jeden w drugim",
+        "wypełnienie do elastycznych części"
+      ]
+    },
+    "188": {
+      "term": "Sequential bridging",
+      "definition": "Widok od spodu: mosty na krzyż, stopniowo zwężające otwór.",
+      "search": [
+        "mosty na krzyż",
+        "stopniowe mostkowanie",
+        "sequential overhangs",
+        "wiszący otwór",
+        "pogłębienie bez podpór",
+        "kwadratowy otwór nad pogłębieniem"
+      ]
+    },
+    "189": {
+      "term": "Support fins",
+      "definition": "Cienkie żebra podporowe w modelu, odłamywane po wydruku.",
+      "search": [
+        "płetwy podporowe",
+        "żebra podporowe",
+        "wbudowane podpory",
+        "własne podpory w modelu",
+        "płetwy pod pochyloną częścią",
+        "podpory do odłamania"
+      ]
+    },
+    "190": {
+      "term": "Grip fins",
+      "definition": "Sprężyste listki w otworze, które trzymają część.",
+      "search": [
+        "płetwy zaciskowe",
+        "sprężysty otwór",
+        "elastyczne płetwy w otworze",
+        "wcisk wielokrotnego użytku",
+        "nacięcia wokół otworu",
+        "listki w otworze"
+      ]
+    },
+    "191": {
+      "term": "Breakaway tabs",
+      "definition": "Małe łączniki, które trzymają części aż do odłamania.",
+      "search": [
+        "zaczepy do odłamania",
+        "mostki do wyłamania",
+        "ramka modelarska",
+        "części w ramce",
+        "wyłamywane łączniki",
+        "łączniki do oderwania",
+        "wypraska"
       ]
     },
     "192": {

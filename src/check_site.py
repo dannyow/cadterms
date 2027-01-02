@@ -96,7 +96,7 @@ def verify():
         stl = (SITE/f"stl/{k}.stl").read_bytes()
         assert len(stl) == 84+50*nf and struct.unpack_from("<I",stl,80)[0] == nf
     size = sum(p.stat().st_size for p in SITE.rglob("*") if p.is_file())
-    assert size < 80_000_000, size
+    assert size < 90_000_000, size
     print(len(IDS), "STL and viewer pairs verified,", size, "site bytes")
 
 

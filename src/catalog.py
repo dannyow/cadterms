@@ -20,7 +20,7 @@ assert len(set(IDS)) == len(IDS), "a term is listed twice"
 LABELS = "045 074 075 077 091 093 094 101 139 141 142 143 144 147 148 149 153 154 158 159 160".split()
 UI = """language flag title description search filter all languages results none clear close
 previous next reset download model still finish poster feature clash
-missing home english theme light dark system credit follow follow_short updates""".split()
+missing home english listen theme light dark system credit follow follow_short updates""".split()
 
 
 def unique(pairs):

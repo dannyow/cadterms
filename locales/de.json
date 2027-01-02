@@ -25,6 +25,7 @@
     "missing": "Seite nicht gefunden",
     "home": "Alle Begriffe",
     "english": "Englischer Begriff",
+    "listen": "Auf Englisch anhören",
     "theme": "Erscheinungsbild",
     "light": "Hell",
     "dark": "Dunkel",
@@ -42,7 +43,8 @@
     "05": "Gewinde und Verbindungselemente",
     "06": "Blech und Fügetechnik",
     "07": "Lager und Antriebe",
-    "08": "Maße und Toleranzen"
+    "08": "Maße und Toleranzen",
+    "09": "3D-Druck"
   },
   "labels": {
     "045": "α",
@@ -252,7 +254,8 @@
         "Frästasche",
         "ausgefräste Vertiefung",
         "Mulde mit Boden",
-        "eingelassene Fläche"
+        "eingelassene Fläche",
+        "Tasche für einen Magneten"
       ]
     },
     "019": {
@@ -620,7 +623,8 @@
         "Verwerfung",
         "verbogenes Teil",
         "nach dem Abkühlen krumm",
-        "Ecken heben sich"
+        "Ecken heben sich",
+        "Druck löst sich vom Bett"
       ]
     },
     "055": {
@@ -1069,7 +1073,8 @@
       "search": [
         "Zylinderstift",
         "Stift zum Ausrichten",
-        "Metallstift zwischen zwei Teilen"
+        "Metallstift zwischen zwei Teilen",
+        "Ausrichtstift"
       ]
     },
     "098": {
@@ -1760,6 +1765,366 @@
         "Bretter ineinander stecken",
         "Steg der in eine Nut passt",
         "ineinandergreifende Kanten"
+      ]
+    },
+    "164": {
+      "term": "Layer lines",
+      "definition": "Rillen, die die gestapelten Schichten hinterlassen.",
+      "search": [
+        "Schichtlinien",
+        "Schichthöhe",
+        "Schichten sichtbar",
+        "waagerechte Linien am Druck",
+        "Streifen an der Seite",
+        "Rillen im 3D-Druck"
+      ]
+    },
+    "165": {
+      "term": "Build orientation",
+      "definition": "Lage des Teils auf dem Druckbett beim Drucken.",
+      "search": [
+        "Druckausrichtung",
+        "Bauteilausrichtung",
+        "Druckrichtung",
+        "Baurichtung",
+        "welche Seite nach unten",
+        "Modell drehen",
+        "liegend oder stehend drucken"
+      ]
+    },
+    "166": {
+      "term": "Perimeter (wall)",
+      "definition": "Umriss, der am Rand jeder Schicht gedruckt wird.",
+      "search": [
+        "Kontur",
+        "Perimeter",
+        "Außenwand",
+        "Wandlinien",
+        "Anzahl der Wände",
+        "Umrisslinie",
+        "äußere Linien",
+        "Druckhülle"
+      ]
+    },
+    "167": {
+      "term": "Infill",
+      "definition": "Lockeres Muster, das den Druck innen füllt.",
+      "search": [
+        "Füllung",
+        "Füllmuster",
+        "Fülldichte",
+        "Gitter im Inneren",
+        "innen hohl mit Muster",
+        "Gitterfüllung",
+        "Dreiecke"
+      ]
+    },
+    "168": {
+      "term": "Seam",
+      "definition": "Spur, wo der Umriss jeder Schicht beginnt und endet.",
+      "search": [
+        "Naht",
+        "Z-Naht",
+        "senkrechte Linie am Druck",
+        "Punkte in einer Reihe",
+        "Narbe am Druck",
+        "Startpunkt der Schicht",
+        "Rille für die Naht"
+      ]
+    },
+    "169": {
+      "term": "Layer separation",
+      "definition": "Riss, an dem sich gedruckte Schichten trennen.",
+      "search": [
+        "Schichttrennung",
+        "Delamination",
+        "Schichtspaltung",
+        "Riss zwischen Schichten",
+        "Schichten lösen sich",
+        "entlang der Schicht gebrochen",
+        "schlechte Schichthaftung",
+        "Druck reißt auf",
+        "geht auseinander"
+      ]
+    },
+    "170": {
+      "term": "Overhang",
+      "definition": "Teil des Drucks, der frei in die Luft ragt.",
+      "search": [
+        "Überhang",
+        "45-Grad-Regel",
+        "ragt in die Luft",
+        "schräge Wand ohne Stütze",
+        "hängende Unterseite",
+        "freitragende Schräge",
+        "hängt durch",
+        "schräg herausstehend"
+      ]
+    },
+    "171": {
+      "term": "Bridge",
+      "definition": "Flache Strecke, frei über eine Lücke gedruckt.",
+      "search": [
+        "Brücke",
+        "Überbrückung",
+        "in der Luft drucken",
+        "Decke über einer Lücke",
+        "Spanne über einem Spalt",
+        "durchhängende Fäden"
+      ]
+    },
+    "172": {
+      "term": "Support",
+      "definition": "Hilfsmaterial, das den Druck von unten stützt.",
+      "search": [
+        "Stützstruktur",
+        "Stützen",
+        "Stützmaterial",
+        "Supports",
+        "Baumstützen",
+        "organische Stützen",
+        "Säulen zum Abbrechen",
+        "Gerüst",
+        "nach dem Druck abbrechen"
+      ]
+    },
+    "173": {
+      "term": "Teardrop hole",
+      "definition": "Waagerechtes Loch mit Spitze oben, ohne Stützen druckbar.",
+      "search": [
+        "Tropfenloch",
+        "Tränenloch",
+        "tropfenförmiges Loch",
+        "Loch mit Spitze",
+        "waagerechtes Loch ohne Stützen",
+        "Tropfenloch mit flacher Spitze"
+      ]
+    },
+    "174": {
+      "term": "Sacrificial layer",
+      "definition": "Dünne Haut über einem Loch, nach dem Druck entfernt.",
+      "search": [
+        "Opferschicht",
+        "Opferbrücke",
+        "Haut über dem Loch",
+        "dünne Schicht zum Aufbohren",
+        "Senkung kopfüber gedruckt",
+        "sacrificial bridge"
+      ]
+    },
+    "175": {
+      "term": "Brim",
+      "definition": "Dünner Rand am Boden, der den Druck am Bett hält.",
+      "search": [
+        "Rand",
+        "Krempe",
+        "Skirt",
+        "Raft",
+        "Betthaftung",
+        "Rand der ersten Schicht",
+        "dünner Rand zum Abziehen",
+        "Schürze",
+        "Umrandung"
+      ]
+    },
+    "176": {
+      "term": "Mouse ears",
+      "definition": "Dünne Scheiben, die das Abheben der Ecken verhindern.",
+      "search": [
+        "Mausohren",
+        "Mäuseohren",
+        "Brim Ears",
+        "Scheiben an den Ecken",
+        "runde Plättchen unter den Ecken",
+        "Ecken lösen sich vom Bett",
+        "Brim-Ohren"
+      ]
+    },
+    "177": {
+      "term": "Elephant foot",
+      "definition": "Wulst unten, wo die erste Schicht breitgedrückt ist.",
+      "search": [
+        "Elefantenfuß",
+        "erste Schicht zu breit",
+        "gequetschte erste Schicht",
+        "Wulst am Boden",
+        "unten zu breit",
+        "breiter Fuß"
+      ]
+    },
+    "178": {
+      "term": "Heat-set insert",
+      "definition": "Gewindebuchse aus Metall, in Kunststoff eingeschmolzen.",
+      "search": [
+        "Gewindeeinsatz",
+        "Einschmelzmutter",
+        "Einschmelzgewinde",
+        "Messingeinsatz",
+        "mit dem Lötkolben eingesetzt",
+        "Metallgewinde im Kunststoff",
+        "Gewindeeinsatz mit Rändelung"
+      ]
+    },
+    "179": {
+      "term": "Captive nut",
+      "definition": "Mutter in einer Tasche, die das Mitdrehen verhindert.",
+      "search": [
+        "gefangene Mutter",
+        "Mutterntasche",
+        "Mutternfalle",
+        "eingelegte Mutter",
+        "sechseckige Tasche",
+        "Mutter im Druck",
+        "Mutter dreht nicht mit",
+        "sechseckige Vertiefung"
+      ]
+    },
+    "180": {
+      "term": "Crush ribs",
+      "definition": "Kleine Rippen im Loch, die sich verformen und klemmen.",
+      "search": [
+        "Quetschrippen",
+        "Klemmrippen",
+        "Rippen im Loch",
+        "Presssitz mit Rippen",
+        "Rippen halten das Lager",
+        "enges Loch für ein Lager"
+      ]
+    },
+    "181": {
+      "term": "Print-in-place joint",
+      "definition": "Bewegliche Teile, zusammen gedruckt, mit Spalt dazwischen.",
+      "search": [
+        "Print in Place",
+        "fertig montiert gedruckt",
+        "ohne Montage",
+        "bewegliche Teile in einem Druck",
+        "gedrucktes Gelenk",
+        "gedrucktes Scharnier",
+        "Gelenk mit Spalt"
+      ]
+    },
+    "182": {
+      "term": "Living hinge",
+      "definition": "Dünner Streifen des Teils, der sich als Scharnier biegt.",
+      "search": [
+        "Filmscharnier",
+        "Folienscharnier",
+        "dünner Kunststoff zum Biegen",
+        "Scharnier am Klappdeckel",
+        "Scharnier ohne Stift",
+        "biegsamer Streifen",
+        "Shampooflasche"
+      ]
+    },
+    "183": {
+      "term": "Flexure",
+      "definition": "Dünner Bereich, der durch Biegen Bewegung ermöglicht.",
+      "search": [
+        "Festkörpergelenk",
+        "Biegegelenk",
+        "nachgiebiger Mechanismus",
+        "federnder Arm",
+        "Blattfeder",
+        "dünne Beine die sich biegen",
+        "Bewegung ohne Gelenk"
+      ]
+    },
+    "184": {
+      "term": "Gyroid infill",
+      "definition": "Füllung aus einer glatten, gewellten Fläche.",
+      "search": [
+        "Gyroid",
+        "wellige Füllung",
+        "Wellenmuster innen",
+        "Wellen im Druck"
+      ]
+    },
+    "185": {
+      "term": "Honeycomb infill",
+      "definition": "Füllung aus sechseckigen Zellen.",
+      "search": [
+        "Waben",
+        "Wabenfüllung",
+        "Bienenwaben",
+        "sechseckige Füllung",
+        "Sechsecke im Druck",
+        "Wabenmuster"
+      ]
+    },
+    "186": {
+      "term": "Lightning infill",
+      "definition": "Verzweigte Füllung, die nur die Oberseite stützt.",
+      "search": [
+        "Blitz",
+        "Blitzfüllung",
+        "Äste im Druck",
+        "baumartige Füllung",
+        "Füllung nur unter der Oberseite",
+        "wenig Material innen"
+      ]
+    },
+    "187": {
+      "term": "Concentric infill",
+      "definition": "Füllung aus Ringen, die dem Umriss folgen.",
+      "search": [
+        "konzentrisch",
+        "konzentrische Füllung",
+        "Ringe im Druck",
+        "Umrisse ineinander",
+        "Füllung für flexible Teile",
+        "Rahmen ineinander",
+        "wie eine Zwiebel"
+      ]
+    },
+    "188": {
+      "term": "Sequential bridging",
+      "definition": "Von unten: Gekreuzte Brücken verengen ein Loch in Stufen.",
+      "search": [
+        "gekreuzte Brücken",
+        "stufenweise Überbrückung",
+        "sequential overhangs",
+        "schwebendes Loch",
+        "Senkung ohne Stützen",
+        "quadratische Öffnung über der Senkung"
+      ]
+    },
+    "189": {
+      "term": "Support fins",
+      "definition": "Dünne Stützrippen im Modell, die man später abbricht.",
+      "search": [
+        "Stützrippen",
+        "eingebaute Stützen",
+        "eigene Stützen im Modell",
+        "Finnen unter schrägem Teil",
+        "Stützen zum Abbrechen",
+        "Stützlamellen"
+      ]
+    },
+    "190": {
+      "term": "Grip fins",
+      "definition": "Federnde Lamellen im Loch, die ein Teil halten.",
+      "search": [
+        "federndes Loch",
+        "biegsame Finnen im Loch",
+        "wiederverwendbarer Presssitz",
+        "Schlitze um ein Loch",
+        "Klemmlamellen",
+        "Lamellen im Loch"
+      ]
+    },
+    "191": {
+      "term": "Breakaway tabs",
+      "definition": "Kleine Stege, die Teile bis zum Abbrechen halten.",
+      "search": [
+        "Sollbruchstege",
+        "Abbrechstege",
+        "Stege zum Abbrechen",
+        "Gussrahmen",
+        "Teile im Rahmen",
+        "Modellbausatz Rahmen",
+        "Verbindungsstege",
+        "Sollbruchstelle"
       ]
     },
     "192": {

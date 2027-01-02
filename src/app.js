@@ -1,4 +1,5 @@
 import {listen, search} from './search.mjs'
+import {speaker} from './speech.mjs'
 
 const $ = s => document.querySelector(s)
 const {root, ui, sections, rows} = window.catalog
@@ -104,6 +105,16 @@ document.addEventListener('keydown', e => {
 if (query.value || filter.value) overview()
 
 let index, viewer
+const say = $('#say')
+// Without an English voice the button is only the English name.
+const speech = speaker(on => {
+  const name = rows[index]?.english
+  say.disabled = !on
+  say.title = on ? ui.listen : ui.english
+  say.ariaLabel = say.title+': '+name
+}, on => say.classList.toggle('speaking', on))
+say.onclick = () => speech.say(rows[index].english)
+window.addEventListener('pagehide', speech.stop)
 function loadViewer() {
   if (!viewer) viewer = new Promise((resolve,reject) => {
     const script = document.createElement('script')
@@ -116,6 +127,7 @@ function loadViewer() {
 }
 async function route() {
   window.viewer?.free()
+  speech.stop()
   index = rows.findIndex(r=>r.id===location.hash.slice(1))
   if (index<0) {
     dialog.close()
@@ -124,7 +136,8 @@ async function route() {
   }
   const row = rows[index]
   $('#heading').textContent = row.term
-  $('#english').textContent = lang==='en' ? '' : row.english
+  $('#english').textContent = row.english===row.term ? '' : row.english
+  speech.ready()
   $('#group span').textContent = row.id+'　/　'
   $('#group button').textContent = sections[row.section]
   $('#group button').title = ui.filter+': '+sections[row.section]

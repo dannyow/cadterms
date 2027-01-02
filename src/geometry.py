@@ -585,6 +585,153 @@ def model(i):
         add(B(24,36,14,-20))
         add(B(9,36,5,-3.5,0,4.5),teal)
         add(B(28,36,14,26)-B(10,38,5.4,16.5,0,4.3),steel,lambda x,y,z,u,v,w:(x>12.01)&(x<21.6)&(z>4)&(z<10)&(abs(v)<.5))
+    # 3D printing. Layers, flares and gaps are drawn far larger than life to stay readable.
+    def bead(w,d,h,z,r=4,e=.55):
+        # one printed layer with a bulging edge
+        return plus([rounded(w-2*e,d-2*e,h+.02,r-e,z),rounded(w,d,h*.4,r,z+h*.3)])
+    def beads(w,d,h,n,z=0):return M.batch_boolean([bead(w,d,h,z+j*h) for j in range(n)],OpType.Add)
+    if i==164:add(beads(48,34,3.4,9),steel,lambda x,y,z,u,v,w:abs(w)<.95)
+    if i==165:
+        add(B(78,44,2.5,z=-2.6),blue)
+        p=[(0,0),(24,0),(24,6),(6,6),(6,26),(0,26)]
+        for s in (at(profile(p,16),-32),at(extr(p,16),6,-13)):
+            add(s^B(200,200,3,z=0));parts[-1][2][:]=teal
+            add(s^B(200,200,60,z=3.05))
+        arrow((-2,0,4),(-2,0,34))
+    if i in (166,167):
+        walls=rounded(54,40,18,6)-rounded(49,35,20,3.5,-1)+rounded(46.6,32.6,18,2.8)-rounded(41.6,27.6,20,1,-1)
+        floor=rounded(54,40,3,6,-3)
+        bars=M.batch_boolean([Z(B(1.7,90,18,x),a) for a in (45,-45) for x in range(-36,37,9)],OpType.Add)
+        bars^=rounded(41.5,27.5,18,1)
+        if i==166:add(at(floor,z=-.05)+at(bars,z=-.05));add(walls,teal)
+        else:add(floor+walls);add(at(bars,z=.05),teal)
+    if i==168:
+        h=3.6;p=[(0,0)]
+        for j in range(10):p+=[(17.4,j*h+.02),(18,j*h+.3*h),(18,j*h+.7*h),(17.4,j*h+h-.02)]
+        s=lathe(p+[(0,10*h)])
+        rng=np.random.default_rng(i)
+        for j in range(10):
+            a=radians(-66+rng.uniform(-3,3))
+            s+=at(M.sphere(1,24).scale((1.7,1.7,1.65)),18*cos(a),18*sin(a),(j+.5)*h)
+        add(s,steel,lambda x,y,z,u,v,w:np.hypot(x,y)>18.02)
+    if i==169:
+        lower=beads(52,32,3.4,4)
+        upper=beads(52,32,3.4,4,13.6).refine_to_length(2.5).warp_batch(
+            lambda v:np.c_[v[:,:2],v[:,2]+.0065*np.maximum(0,v[:,0]+14)**2])
+        add(lower+upper,steel,lambda x,y,z,u,v,w:(x>-14)&(abs(w)>.8)&(z>13)&(z<14+.0065*np.maximum(0,x+14)**2))
+    if i==170:
+        add(B(20,26,36,-14));add(profile([(-3.95,8),(20,32),(20,36),(-3.95,36)],26),teal)
+        dash((-4,-13,8),(-4,-13,36))
+    if i==171:
+        for x in (-22,22):add(B(14,24,28,x))
+        add(B(29.9,24,5,z=23),teal)
+    if i==172:
+        add(B(14,24,26)+B(58,24,8,z=26))
+        for a in (-1,1):
+            s=B(20,22,1.2,a*18.5)
+            for x in (-7,0,7):
+                for y in (-8,0,8):s+=C(1.6,22,a*18.5+x,y,1)+C(1.6,2.9,a*18.5+x,y,23,r2=.7)
+            add(s,teal)
+    if i==173:
+        tool=[(0,17+11*sqrt(2))]+arc(0,17,11,135,405,60)
+        add(B(48,26,40)-profile(tool,40),steel,lambda x,y,z,u,v,w:(abs(v)<.1)&(abs(x)<11.5)&(z>5)&(z<33))
+    if i==174:
+        add(cut(B(54,36,30)-C(14,15,z=-1)-C(7,30,z=13)))
+        add(cut(C(6.95,2,z=14)),teal)
+    if i==175:
+        s=rounded(74,58,1,9)
+        for r in (0,3,6):s-=rounded(71-2*r,55-2*r,1,7.5-r,.6)-rounded(70-2*r,54-2*r,3,7-r,0)
+        add(rounded(46,30,22,3));add(s-rounded(46.1,30.1,4,3,-1),teal)
+    if i==176:
+        add(B(50,32,7))
+        for x,y in corners(25,16):add(C(9,1.4,x,y)-B(50.1,32.1,9,z=-1),teal)
+    if i==177:
+        s=plus([rounded(49,33,.1,4),rounded(52.5,36.5,1.6,5.5,1.2),rounded(50.5,34.5,.1,4.8,4),rounded(46.2,30.2,.1,3.1,6.5)])
+        add(s+rounded(46,30,30,3),steel,lambda x,y,z,*_:z<6.61)
+    if i==178:
+        add(cut(B(52,40,5)+C(17,27,z=5)-C(8.6,30,z=11)))
+        s=C(7.4,18)
+        for z,t in ((1,14),(10,-14)):
+            n=20;p=[((8.5 if j%2 else 7.6)*cos(pi*j/n),(8.5 if j%2 else 7.6)*sin(pi*j/n)) for j in range(2*n)]
+            s+=section(p).extrude(7,4,t).translate((0,0,z))
+        add(at(s-at(thread(5.4,24,3,1.1),z=-2),z=15),teal,lambda x,y,z,u,v,w:(x*x+y*y<30)&(abs(w)<.95),ink)
+    if i==179:
+        add(B(50,38,18)-C(15,20,z=6,n=6)-C(5,20,z=-1))
+        add(at(C(14.4,9,n=6)-at(thread(7.4,14,3.4,1.5),z=-2),z=6.05),teal,lambda x,y,z,u,v,w:(x*x+y*y<56)&(abs(w)<.95),ink)
+    if i==180:
+        s=ring(25,17,13)
+        for a in range(18,378,45):s+=C(2.6,12,18*cos(radians(a)),18*sin(radians(a)),n=40)
+        add(s,steel,lambda x,y,z,u,v,w:(np.hypot(x,y)<16.9)&(z>.01))
+    if i==181:
+        pin=lathe([(0,-20),(3.5,-20),(8.5,-12.5),(11,-12.5),(11,12.5),(8.5,12.5),(3.5,20),(0,20)])
+        void=lathe([(0,-21.8),(4.3,-21.8),(10.3,-14.3),(14,-14.3),(14,14.3),(10.3,14.3),(4.3,21.8),(0,21.8)])
+        fork=X(C(12,60),-30)+B(60,24,8,z=-20)+B(60,24,13,z=-13)-B(28.6,40,40,z=-13)-X(void)
+        add(cut(fork));add(X(pin)+B(25,9,30),teal)
+    if i==182:
+        t=radians(40)
+        def bent(p):
+            # turn a flat profile about the end of the hinge's bend
+            ex,ez=-4+15*sin(t),15-15*cos(t)
+            return [(ex+x*cos(t)-z*sin(t),ez+x*sin(t)+z*cos(t)) for x,z in p]
+        add(profile([(-34,0),(-4.05,0),(-4.05,1.5),(-6,6),(-34,6)],36))
+        add(profile(arc(-4,15,15,270,310,16)+arc(-4,15,13.5,310,270,16),36),teal)
+        add(profile(bent([(.05,0),(28,0),(28,6),(2,6),(.05,1.5)]),36))
+    if i==183:
+        add(B(56,24,7));add(B(44,24,8,7,0,37))
+        zs=np.linspace(7.05,36.95,25)
+        bend=lambda x,t:[(x+7*(3*q*q-2*q**3)+t,z) for z in zs for q in [(z-7.05)/29.9]]
+        for x in (-16,16):add(profile(bend(x,-.8)+bend(x,.8)[::-1],24),teal)
+        arrow((-32,0,41),(-18,0,41))
+    def strokes(lines,t,d):
+        # thick lines drawn in the front plane, swept back
+        return M.batch_boolean([plus([Y(C(t/2,d,n=16),p[0],-d/2,p[1]),Y(C(t/2,d,n=16),q[0],-d/2,q[1])]) for p,q in lines],OpType.Add)
+    if i in (184,185,187):
+        room=rounded(41.5,27.5,18,1,.05)
+        if i==184:
+            k=2*pi/19
+            def half(c):
+                # one side of the gyroid surface, moved by c
+                return M.level_set(lambda x,y,z:sin(k*x)*cos(k*y)+sin(k*y)*cos(k*z)+sin(k*z)*cos(k*x)+c,(-23,-16,-3,23,16,21),1.5)
+            s=((half(.3)-half(-.3))^room).simplify(.06)
+        if i==185:
+            s=room
+            for a in range(-4,5):
+                for b in range(-3,4):s-=Z(C(4.5,30,z=-2,n=6),30).translate((8.7*(a+b%2/2),7.55*b,0))
+        if i==187:
+            s=M()
+            for r in range(0,12,4):s+=rounded(39-2*r,25-2*r,18,2.2,.05)-rounded(35.6-2*r,21.6-2*r,30,.6,-2)
+        add(rounded(54,40,3,6,-3)+rounded(54,40,18,6)-rounded(49,35,20,3.5)+rounded(46.6,32.6,18,2.8)-rounded(41.6,27.6,20,1))
+        add(s,teal)
+    if i==186:
+        add(B(66,20,40)-B(60,20,34,0,-3,3))
+        tree=[((-30,8),(-17,20)),((-17,20),(-22,37)),((-17,20),(-7,37)),((-20,28),(-14,37)),((30,5),(14,19)),((14,19),(22,37)),((14,19),(6,29)),((6,29),(9,37)),((6,29),(0,37)),((18,28),(15,37))]
+        add(strokes(tree,2.2,16.8).translate((0,-1.55,0))^B(59.9,16.9,33.9,0,-1.5,3.05),teal)
+    if i==188:
+        add(rounded(56,46,16,5)-C(17,20,z=8)-C(6.5,40,z=-2))
+        add(C(16.95,2.5,z=8.05)-B(13,13,9,z=6),teal)
+        add(C(16.95,2.5,z=10.6)-B(40,13,9,z=9),teal)
+    if i==189:
+        slab=profile([(0,0),(8,0),(44,36),(38,42),(-2,2),(-2,0)],36)
+        add(slab)
+        fin=[(12,0),(46,0),(46,34.4)]
+        s=M()
+        for y in (-14,0,14):
+            f=extr(fin,1.8)
+            for t in (6,14,22,30):f+=extr([(9.6+t-1,t+1),(9.6+t+1.6,t-1.6),(9.6+t+3,t-.2),(8.07+t+.9,t+.9),(8.07+t,t)],1.8)
+            s+=at(f.rotate((90,0,0)),y=y+.9)
+        add(s-at(slab,.06,0,-.06)-slab+B(3,30,1.6,44.5),teal)
+    if i==190:
+        # Short fins slanted one way, each with room behind it to bend into.
+        s=rounded(56,50,14,5)-C(20.5,30,z=-1)
+        for a in range(0,360,20):
+            s+=plus([C(.9,13.2,r*cos(radians(b)),r*sin(radians(b)),n=20) for r,b in ((21.5,a),(16.5,a+20))])
+        add(s,steel,lambda x,y,z,u,v,w:(np.hypot(x,y)<20.2)&(z>.01))
+    if i==191:
+        add(rounded(70,50,5,5)-rounded(58,38,9,3,-1))
+        add(rounded(42,22,5,5)-C(5,9,-11,z=-1)-C(5,9,11,z=-1))
+        for x in (-11,11):
+            for a in (-1,1):add(B(3,7.9,2.2,x,15*a,1.4),teal)
+        for a in (-1,1):add(B(7.9,3,2.2,25*a,0,1.4),teal)
     # A single accent for the named feature, gold only for a counterpart.
     if i not in (10,26,49,80):
         for _,_,colors in parts:

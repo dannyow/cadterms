@@ -54,21 +54,34 @@ function contact(vertices, indices, bounds) {
  plane.position.set(center.x,center.y,z-.04)
  return plane
 }
+// One closed path for an arrow on screen, with a second head for a dimension.
+// A head never takes more than its share of the length, so end-on arrows shrink to nothing.
+// Where the arrow ends a curve of lines, that length (run) includes the lines before it.
+function arrow(x,y,u,v,both,run){
+ const length=Math.hypot(u-x,v-y)
+ if(length<.1)return ''
+ const head=Math.min(13.2,both?length*.4:run),wide=head/2.4,thin=Math.min(1.1,wide),neck=length-head,start=Math.min(0,neck)
+ const e=(u-x)/length,f=(v-y)/length
+ const front=[[neck,thin],[neck,wide],[length,0],[neck,-wide],[neck,-thin]]
+ const tail=both?[[head,-thin],[head,-wide],[0,0],[head,wide],[head,thin]]:[[start,-thin],[start,thin]]
+ return 'M'+[...front,...tail].map(([a,b])=>(x+a*e-b*f)+' '+(y+a*f+b*e)).join('L')+'Z'
+}
 function repaint(){
  if(!mesh||!dialog.open)return
  renderer.render(scene,camera)
  const w=stage.clientWidth,h=stage.clientHeight
  const project=a=>{let v=new T.Vector3(...a).project(camera);return [(1+v.x)*w/2,(1-v.y)*h/2]}
  // All outlines go below all lines, or they would notch the joints of a circle.
- let edges=''
+ let edges='',run=0,end
  const marks=notes.map(([a,b,label,type])=>{
  let [x,y]=project(a),[u,v]=project(b)
+ run=Math.hypot(u-x,v-y)+(end==a.join()?run:0);end=b.join()
  const at='x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" '+(type=='dash'?'stroke-dasharray="6 4" ':'')
- const ends=type=='line'||type=='dash'?'':'marker-end="url(#tip)" '+(type=='dim'?'marker-start="url(#tip)"':'')
- if(type!='text')edges+='<line class="edge" '+at+'/>'
- return (type=='text'?'':'<line '+at+ends+'/>')+(label?'<text x="'+(x+u)/2+'" y="'+((y+v)/2+(type=='text'?5:-9))+'" text-anchor="middle" font-weight="bold" stroke-width="5" paint-order="stroke">'+label.replaceAll('&','&amp;').replaceAll('<','&lt;')+'</text>':'')
+ const shape=type=='text'?'':type=='line'||type=='dash'?'line '+at:'path d="'+arrow(x,y,u,v,type=='dim',run)+'"'
+ if(shape)edges+='<'+shape+' class="edge"/>'
+ return (shape&&'<'+shape+'/>')+(label?'<text x="'+(x+u)/2+'" y="'+((y+v)/2+(type=='text'?5:-9))+'" text-anchor="middle" font-weight="bold" stroke-width="5" paint-order="stroke">'+label.replaceAll('&','&amp;').replaceAll('<','&lt;')+'</text>':'')
  }).join('')
- svg.innerHTML='<defs><marker id="tip" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto-start-reverse"><path stroke-width=".28" d="M0 0L6 2.5 0 5Z"/></marker></defs>'+edges+marks
+ svg.innerHTML=edges+marks
 }
 // Label sizes in CSS pixels, measured once per part and stage size.
 function measure(){

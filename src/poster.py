@@ -9,7 +9,7 @@ from geometry import palette
 from models import image_id
 from pages import folder
 
-WIDTH = 9024  # full poster, as tall as its sections need
+WIDTH = 6792  # full poster, as tall as its sections need
 ROW = 516
 SHEET = 2480, 3508  # A4 upright at 300 dpi, one section
 HEAD = 430  # depth of the full poster's title row
@@ -57,9 +57,9 @@ def save(page, path):
 
 
 def poster(locales, lang, only=None, measure_only=False):
-    # Four sections side by side in two bands. A band is as deep as its longest section.
+    # Three sections side by side in each band. A band is as deep as its longest section.
     numbers = list(SECTIONS)
-    depth = [max(-(-len(SECTIONS[s])//4) for s in numbers[b:b+4]) for b in range(0, len(numbers), 4)]
+    depth = [max(-(-len(SECTIONS[s])//4) for s in numbers[b:b+3]) for b in range(0, len(numbers), 3)]
     tops = [HEAD+sum(210+ROW*d for d in depth[:b]) for b in range(len(depth))]
     foot = HEAD+sum(210+ROW*d for d in depth)+35
     W, H = SHEET if only else (WIDTH, foot+135)
@@ -158,7 +158,7 @@ def poster(locales, lang, only=None, measure_only=False):
     label(ui["title"], 860, 136, left-920, 158, 122, 380, BLUE)
     legend(left, 189, 940, True)
     for j, section in enumerate(numbers):
-        x, y = 96+j%4*2232, tops[j//4]
+        x, y = 96+j%3*2232, tops[j//3]
         context = f"{lang} section {section}"
         label(section, x, y+14, 88, 64, 46, 450, BLUE)
         label(data["sections"][section], x+110, y, 2010, 96, 72, 500, floor=54)

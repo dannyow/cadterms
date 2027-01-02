@@ -19,7 +19,7 @@ button,input,select,a{color:inherit;font:inherit;letter-spacing:inherit;min-widt
 a{text-underline-offset:3px}
 button,input,select{border:0;background:none;margin:0;padding:0}
 button,select,.actions a{cursor:pointer;min-height:44px}
-button,.download,.poster,.repo,.links,.name,.actions,.select,.search,header,footer,.bottom,.bar,.matches{display:flex;align-items:center}
+button,.download,.poster,.repo,.links,.actions,.select,.search,header,footer,.bottom,.bar,.matches{display:flex;align-items:center}
 button,.download,.poster,.repo{gap:7px;justify-content:center;text-decoration:none}
 button,select,.download,.card img,.card h3,.poster,.repo{transition:color .17s,background-color .17s,transform .2s}
 button:active,.download:active{transform:scale(.97)}
@@ -91,12 +91,30 @@ dialog::backdrop{background:var(--page)}
 #notes{stroke:none;fill:var(--mark);font-size:17px}
 #notes line{stroke:var(--mark);stroke-width:2.2}
 #notes .edge{stroke:var(--edge);stroke-width:5}
-#notes text,#notes path{stroke:var(--halo)}
+#notes path.edge{fill:none;stroke-width:2.8}
+#notes text{stroke:var(--halo)}
 .bottom{justify-content:space-between;gap:32px}
 .copy{overflow-wrap:anywhere;hyphens:auto}
-.name{align-items:baseline;gap:8px 18px;flex-wrap:wrap}
+/* The title size sits here, so the button is centred on the letters of the title. */
+.name{font-size:var(--title);line-height:1.15}
+#heading{display:inline;font-size:inherit;padding-right:14px}
+#say{position:relative;display:inline-flex;min-height:0;max-width:100%;padding:3px 12px 3px 9px;margin:7px 0 3px;gap:6px;font-size:15px;line-height:1.5;border-radius:16px;background:var(--button);color:var(--text);vertical-align:middle;top:-2px;text-align:left}
+#say svg{width:18px;height:18px}
+/* A finger needs more room than the eye. */
+#say::after{content:"";position:absolute;inset:-7px -4px}
+/* With no second name, a round button. The padding keeps it beside the last word of the title. */
+#heading:has(+#say>#english:empty){padding-right:48px}
+#say:has(>#english:empty){width:36px;height:36px;padding:0;margin:-4px 0 -4px -36px;border-radius:50%}
+#say:focus-visible{outline-offset:2px}
+#say:has(>#english:empty) svg{width:20px;height:20px}
+#say.speaking{background:var(--accent);color:var(--page)}
+.speaking .wave{animation:wave .9s ease-in-out infinite alternate}
+.speaking .wave+.wave{animation-delay:.25s}
+@keyframes wave{from{opacity:.25}}
+#say:disabled{background:none;padding:0;color:var(--muted);cursor:auto;transform:none}
+#say:disabled svg,#say:disabled:has(>#english:empty){display:none}
 #desc{font-size:18px;margin-top:9px}
-#guide,#english{color:var(--muted)}
+#guide{color:var(--muted)}
 #guide{margin-top:6px;font-size:14px}
 .actions{gap:12px;flex:none}
 .download{margin:0 22px 0 16px}
@@ -105,7 +123,8 @@ dialog::backdrop{background:var(--page)}
   #group button:hover{text-decoration:underline;text-underline-offset:3px}
   a.follow:hover{color:var(--page);opacity:.82}
   .updates a.follow:hover{background:var(--hover);color:var(--text);opacity:1}
-  .round:hover{background:var(--hover)}
+  .round:hover,#say:enabled:not(.speaking):hover{background:var(--hover)}
+  #say.speaking:hover{color:var(--page)}
   .card:hover img{transform:translateY(-3px) scale(1.025)}
 }
 @media(min-width:741px) and (min-height:561px){
@@ -159,7 +178,7 @@ dialog::backdrop{background:var(--page)}
   .detail{padding-block:16px max(26px,env(safe-area-inset-bottom))}
   .bar,.actions{gap:9px}
   #group{font-size:13px}
-  #heading{font-size:28px}
+  .name{font-size:28px}
   #desc{font-size:16px}
   #notes{font-size:14px}
 }
@@ -181,8 +200,9 @@ dialog::backdrop{background:var(--page)}
 @media(max-height:560px){
   .detail{padding-block:10px;gap:4px}
   .bottom{flex-direction:row;align-items:center}
+  .actions{width:auto}
   #reset span{display:none}
-  #heading{font-size:22px}
+  .name{font-size:22px}
   #desc{font-size:14px;margin-top:3px}
   #stage{min-height:145px}
   .updates{display:none}

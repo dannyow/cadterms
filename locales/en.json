@@ -25,6 +25,7 @@
     "missing": "Page not found",
     "home": "All terms",
     "english": "English term",
+    "listen": "Listen to this term",
     "theme": "Appearance",
     "light": "Light",
     "dark": "Dark",
@@ -42,7 +43,8 @@
     "05": "Threads and fasteners",
     "06": "Sheet metal and joining",
     "07": "Bearings and drives",
-    "08": "Dimensions and tolerances"
+    "08": "Dimensions and tolerances",
+    "09": "3D printing"
   },
   "labels": {
     "045": "α",
@@ -262,7 +264,9 @@
         "recess",
         "hollowed out area",
         "sunken area with a floor",
-        "shallow cavity milled in"
+        "shallow cavity milled in",
+        "magnet pocket",
+        "recess for a magnet"
       ]
     },
     "019": {
@@ -641,7 +645,9 @@
         "bent after cooling",
         "part is not flat",
         "corners lifting",
-        "curled print"
+        "curled print",
+        "warped print",
+        "print lifting off the bed"
       ]
     },
     "055": {
@@ -1083,7 +1089,9 @@
         "locating pin",
         "pin for alignment",
         "metal peg between two parts",
-        "keeps parts lined up"
+        "keeps parts lined up",
+        "alignment pin",
+        "registration pin"
       ]
     },
     "098": {
@@ -1767,6 +1775,382 @@
         "interlocking edges",
         "laminate flooring edge",
         "lip and groove"
+      ]
+    },
+    "164": {
+      "term": "Layer lines",
+      "definition": "Ridges left on a print by its stacked layers.",
+      "search": [
+        "layer height",
+        "horizontal lines on a print",
+        "stripes on the side",
+        "visible layers",
+        "ridges on a 3D print",
+        "rough printed surface"
+      ]
+    },
+    "165": {
+      "term": "Build orientation",
+      "definition": "Which way up a part stands on the bed while it prints.",
+      "search": [
+        "print orientation",
+        "part orientation",
+        "build direction",
+        "which side down",
+        "which way to print it",
+        "lay it flat",
+        "print it standing up",
+        "turn the model on the bed"
+      ]
+    },
+    "166": {
+      "term": "Perimeter (wall)",
+      "definition": "An outline printed around the edge of every layer.",
+      "search": [
+        "wall",
+        "shell",
+        "outline",
+        "wall loops",
+        "wall line count",
+        "number of walls",
+        "outer lines of a print",
+        "printed skin"
+      ]
+    },
+    "167": {
+      "term": "Infill",
+      "definition": "The sparse pattern that fills the inside of a print.",
+      "search": [
+        "infill percentage",
+        "grid inside the part",
+        "lattice inside a print",
+        "how solid it is",
+        "hollow inside with a pattern",
+        "grid infill",
+        "triangles",
+        "cubic",
+        "rectilinear"
+      ]
+    },
+    "168": {
+      "term": "Seam",
+      "definition": "The mark where each layer's outline starts and ends.",
+      "search": [
+        "Z seam",
+        "zipper",
+        "line up the side of a print",
+        "vertical scar",
+        "row of dots on a print",
+        "blobs in a line",
+        "layer start point",
+        "seam relief",
+        "groove that hides the seam"
+      ]
+    },
+    "169": {
+      "term": "Layer separation",
+      "definition": "A crack where printed layers come apart.",
+      "search": [
+        "delamination",
+        "layer splitting",
+        "layers coming apart",
+        "print split along a layer",
+        "crack between layers",
+        "weak layer adhesion",
+        "print snapped along the lines"
+      ]
+    },
+    "170": {
+      "term": "Overhang",
+      "definition": "A part of the print that leans out with nothing below it.",
+      "search": [
+        "45 degree rule",
+        "sticks out in the air",
+        "hanging in the air",
+        "self-supporting angle",
+        "unsupported slope",
+        "leaning wall",
+        "droopy underside",
+        "too steep to print"
+      ]
+    },
+    "171": {
+      "term": "Bridge",
+      "definition": "A flat span printed through the air across a gap.",
+      "search": [
+        "bridging",
+        "span over a gap",
+        "printing in mid-air",
+        "roof over a gap",
+        "sagging ceiling",
+        "strands across a gap"
+      ]
+    },
+    "172": {
+      "term": "Support",
+      "definition": "Throwaway material that holds up a print from below.",
+      "search": [
+        "supports",
+        "support structure",
+        "support material",
+        "scaffolding",
+        "tree support",
+        "organic support",
+        "pillars you break off",
+        "stuff to remove after printing"
+      ]
+    },
+    "173": {
+      "term": "Teardrop hole",
+      "definition": "A sideways hole with a pointed top that prints cleanly.",
+      "search": [
+        "hole with a pointed top",
+        "drop-shaped hole",
+        "horizontal hole without support",
+        "hole shaped like a water drop",
+        "hole that does not sag",
+        "pointed hole",
+        "flat-topped teardrop",
+        "truncated teardrop"
+      ]
+    },
+    "174": {
+      "term": "Sacrificial layer",
+      "definition": "A thin skin printed across a hole and cut out afterwards.",
+      "search": [
+        "sacrificial bridge",
+        "membrane over a hole",
+        "thin layer to drill out",
+        "counterbore printed upside down",
+        "bridge over a counterbore",
+        "skin closing a hole"
+      ]
+    },
+    "175": {
+      "term": "Brim",
+      "definition": "A thin rim around the base that holds a print to the bed.",
+      "search": [
+        "skirt",
+        "raft",
+        "bed adhesion",
+        "rim around the first layer",
+        "flat border to peel off",
+        "thin edge around the bottom",
+        "stop a print coming loose"
+      ]
+    },
+    "176": {
+      "term": "Mouse ears",
+      "definition": "Thin discs at the corners that stop them lifting.",
+      "search": [
+        "brim ears",
+        "ear brim",
+        "helper discs",
+        "anti-warping discs",
+        "round pads on the corners",
+        "discs under the corners",
+        "stop corners lifting"
+      ]
+    },
+    "177": {
+      "term": "Elephant foot",
+      "definition": "A bulge at the bottom where the first layer spreads.",
+      "search": [
+        "elephant's foot",
+        "first layer too wide",
+        "squashed first layer",
+        "bottom edge bulges",
+        "flared base",
+        "bottom lip",
+        "part too wide at the bottom"
+      ]
+    },
+    "178": {
+      "term": "Heat-set insert",
+      "definition": "A threaded metal bush melted into a plastic hole.",
+      "search": [
+        "threaded insert",
+        "brass insert",
+        "heat insert",
+        "knurled insert",
+        "brass nut pushed in with a soldering iron",
+        "metal thread in plastic",
+        "melt-in nut"
+      ]
+    },
+    "179": {
+      "term": "Captive nut",
+      "definition": "A nut held in a pocket that stops it turning.",
+      "search": [
+        "nut trap",
+        "nut pocket",
+        "embedded nut",
+        "nut slot",
+        "hexagon pocket for a nut",
+        "nut inside a print",
+        "nut that does not spin",
+        "hexagonal recess"
+      ]
+    },
+    "180": {
+      "term": "Crush ribs",
+      "definition": "Small ridges in a hole that deform to grip a part.",
+      "search": [
+        "crush rib",
+        "ribs inside a hole",
+        "forgiving press fit",
+        "bumps that hold a bearing",
+        "ridges that squash",
+        "tight hole for a bearing",
+        "grip ribs"
+      ]
+    },
+    "181": {
+      "term": "Print-in-place joint",
+      "definition": "Moving parts printed together with a gap between them.",
+      "search": [
+        "print in place",
+        "printed already assembled",
+        "no assembly",
+        "moving parts in one print",
+        "articulated print",
+        "captive hinge",
+        "printed hinge with a gap"
+      ]
+    },
+    "182": {
+      "term": "Living hinge",
+      "definition": "A thin strip of the part itself that bends as a hinge.",
+      "search": [
+        "film hinge",
+        "integral hinge",
+        "flip-top cap hinge",
+        "thin plastic that bends",
+        "bendy strip joining a lid",
+        "hinge without a pin",
+        "one-piece hinge"
+      ]
+    },
+    "183": {
+      "term": "Flexure",
+      "definition": "A thin section that bends so the attached part can move.",
+      "search": [
+        "flexure bearing",
+        "compliant mechanism",
+        "flexible arm",
+        "blade flexure",
+        "leaf spring",
+        "springy part",
+        "thin legs that bend",
+        "movement without a joint"
+      ]
+    },
+    "184": {
+      "term": "Gyroid infill",
+      "definition": "Infill made of one smooth, wavy surface.",
+      "search": [
+        "gyroid",
+        "wavy infill",
+        "curvy pattern inside a print",
+        "swirly infill",
+        "TPMS",
+        "minimal surface",
+        "waves inside the part"
+      ]
+    },
+    "185": {
+      "term": "Honeycomb infill",
+      "definition": "Infill made of hexagonal cells.",
+      "search": [
+        "honeycomb",
+        "hexagon infill",
+        "hexagonal pattern inside a print",
+        "hex cells",
+        "beehive pattern",
+        "bee cells"
+      ]
+    },
+    "186": {
+      "term": "Lightning infill",
+      "definition": "Branching infill that only holds up the top surface.",
+      "search": [
+        "lightning",
+        "tree-like infill",
+        "branches inside a print",
+        "infill only under the top",
+        "fast infill",
+        "least material inside",
+        "sparse branches"
+      ]
+    },
+    "187": {
+      "term": "Concentric infill",
+      "definition": "Infill made of rings that follow the outline.",
+      "search": [
+        "concentric",
+        "rings inside a print",
+        "loops that follow the outline",
+        "nested outlines",
+        "infill for flexible parts",
+        "onion rings pattern"
+      ]
+    },
+    "188": {
+      "term": "Sequential bridging",
+      "definition": "Seen from below: crosswise bridges that narrow a hole in steps.",
+      "search": [
+        "sequential overhangs",
+        "stepped bridging",
+        "hanging hole",
+        "floating hole",
+        "counterbore without support",
+        "square opening above a counterbore",
+        "crossed bridges",
+        "bridges at 90 degrees",
+        "partially bridged"
+      ]
+    },
+    "189": {
+      "term": "Support fins",
+      "definition": "Thin fins modelled in as supports and snapped off later.",
+      "search": [
+        "support fin",
+        "breakaway fins",
+        "designed-in supports",
+        "built-in supports",
+        "custom supports",
+        "fins under a tilted part",
+        "fins to hold a print upright",
+        "manual supports",
+        "walls under a slanted part",
+        "break away"
+      ]
+    },
+    "190": {
+      "term": "Grip fins",
+      "definition": "Springy fins inside a hole that flex to hold a part.",
+      "search": [
+        "grip fin",
+        "flexible fins in a hole",
+        "springy hole",
+        "reusable press fit",
+        "slots around a hole",
+        "fins that hold a shaft",
+        "hole that flexes"
+      ]
+    },
+    "191": {
+      "term": "Breakaway tabs",
+      "definition": "Small links that hold parts together until snapped off.",
+      "search": [
+        "break-away tabs",
+        "breakaway tab",
+        "sprue",
+        "snap-off tabs",
+        "small tabs to break off",
+        "parts held in a frame",
+        "model kit frame",
+        "connecting nibs"
       ]
     },
     "192": {

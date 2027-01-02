@@ -749,6 +749,118 @@
   "163": {
    "q": "how floor boards lock together"
   },
+  "164": {
+   "q": "visible stripes on the side of my 3d print",
+   "also": []
+  },
+  "165": {
+   "q": "should i lay it flat or upright on the printer",
+   "also": []
+  },
+  "166": {
+   "q": "solid outer shell of a 3d print how thick",
+   "also": []
+  },
+  "167": {
+   "q": "grid inside 3d printed part to save plastic",
+   "also": []
+  },
+  "168": {
+   "q": "vertical line of blobs on round print",
+   "also": []
+  },
+  "169": {
+   "q": "my print split open sideways halfway up",
+   "also": []
+  },
+  "170": {
+   "q": "sticking out bit that droops when printing",
+   "also": []
+  },
+  "171": {
+   "q": "printing over an empty gap from side to side",
+   "also": []
+  },
+  "172": {
+   "q": "scaffolding you peel away after printing",
+   "also": []
+  },
+  "173": {
+   "q": "water drop shaped opening in the side of a print",
+   "also": []
+  },
+  "174": {
+   "q": "thin membrane closing a screw hole you drill through later",
+   "also": []
+  },
+  "175": {
+   "q": "flat skirt attached around the bottom so it sticks better",
+   "also": []
+  },
+  "176": {
+   "q": "little round pads on the corners against warping",
+   "also": []
+  },
+  "177": {
+   "q": "bottom edge of print is too wide squished",
+   "also": []
+  },
+  "178": {
+   "q": "brass thread you push in with a soldering iron",
+   "also": []
+  },
+  "179": {
+   "q": "hexagon recess so you dont need a wrench",
+   "also": []
+  },
+  "180": {
+   "q": "little bumps inside hole for tight bearing press fit",
+   "also": []
+  },
+  "181": {
+   "q": "hinge that already works straight off the printer no assembly",
+   "also": []
+  },
+  "182": {
+   "q": "plastic lid folds like on a shampoo bottle one piece",
+   "also": []
+  },
+  "183": {
+   "q": "springy legs let platform shift sideways without bearings",
+   "also": []
+  },
+  "184": {
+   "q": "curvy 3d wave pattern inside prints",
+   "also": []
+  },
+  "185": {
+   "q": "bee hive pattern inside 3d print",
+   "also": []
+  },
+  "186": {
+   "q": "tree like stuff inside print almost hollow uses little filament",
+   "also": []
+  },
+  "187": {
+   "q": "inside of print looks like nested rectangles getting smaller",
+   "also": []
+  },
+  "188": {
+   "q": "print counterbore upside down without supports square then round",
+   "also": []
+  },
+  "189": {
+   "q": "little walls under a slanted piece you break away",
+   "also": []
+  },
+  "190": {
+   "q": "slanted flexible blades inside a hole that clamp a rod",
+   "also": []
+  },
+  "191": {
+   "q": "tiny connectors between part and frame like model kit",
+   "also": []
+  },
   "192": {
    "q": "long metal rod with thread from end to end",
    "also": []
@@ -1503,6 +1615,118 @@
   },
   "163": {
    "q": "jak łączą się panele podłogowe"
+  },
+  "164": {
+   "q": "widoczne paski na boku wydruku",
+   "also": []
+  },
+  "165": {
+   "q": "jak położyć model na stole drukarki płasko czy pionowo",
+   "also": []
+  },
+  "166": {
+   "q": "zewnętrzna skorupa wydruku ile linii",
+   "also": []
+  },
+  "167": {
+   "q": "kratka w środku wydruku żeby oszczędzić plastik",
+   "also": []
+  },
+  "168": {
+   "q": "pionowa kreska z kropek na okrągłym wydruku",
+   "also": []
+  },
+  "169": {
+   "q": "wydruk pękł w poprzek w połowie wysokości",
+   "also": []
+  },
+  "170": {
+   "q": "wystający kawałek który opada przy drukowaniu",
+   "also": []
+  },
+  "171": {
+   "q": "drukowanie nad pustą przerwą od słupka do słupka",
+   "also": []
+  },
+  "172": {
+   "q": "rusztowanie pod wydrukiem do oderwania",
+   "also": []
+  },
+  "173": {
+   "q": "otwór w kształcie kropli wody w ścianie",
+   "also": []
+  },
+  "174": {
+   "q": "cienka błonka w otworze na śrubę do przewiercenia",
+   "also": []
+  },
+  "175": {
+   "q": "płaska obwódka dookoła spodu żeby się nie odkleiło",
+   "also": []
+  },
+  "176": {
+   "q": "okrągłe placki na rogach żeby się nie podwijały",
+   "also": []
+  },
+  "177": {
+   "q": "dół wydruku szerszy niż reszta rozgnieciony",
+   "also": []
+  },
+  "178": {
+   "q": "mosiężny gwint wciskany lutownicą",
+   "also": []
+  },
+  "179": {
+   "q": "sześciokątne gniazdo żeby nie trzymać kluczem",
+   "also": []
+  },
+  "180": {
+   "q": "wypustki w otworze żeby łożysko ciasno weszło",
+   "also": []
+  },
+  "181": {
+   "q": "zawias który rusza się od razu po wydruku bez składania",
+   "also": []
+  },
+  "182": {
+   "q": "klapka jak w szamponie zgina się z jednego kawałka plastiku",
+   "also": []
+  },
+  "183": {
+   "q": "sprężyste nóżki platforma przesuwa się na boki bez łożysk",
+   "also": []
+  },
+  "184": {
+   "q": "takie falowane esy floresy w środku wydruku",
+   "also": []
+  },
+  "185": {
+   "q": "wzór jak w ulu w środku wydruku",
+   "also": []
+  },
+  "186": {
+   "q": "prawie pusty środek wydruku z gałęziami jak drzewo",
+   "also": []
+  },
+  "187": {
+   "q": "środek wydruku jak coraz mniejsze ramki jedna w drugiej",
+   "also": []
+  },
+  "188": {
+   "q": "otwór na łeb śruby od spodu bez podpór",
+   "also": []
+  },
+  "189": {
+   "q": "cienkie ścianki pod skosem do odłamania zaprojektowane w modelu",
+   "also": []
+  },
+  "190": {
+   "q": "skośne elastyczne listki w otworze trzymają wałek",
+   "also": []
+  },
+  "191": {
+   "q": "małe łączniki z ramką jak w modelach do sklejania",
+   "also": []
   },
   "192": {
    "q": "długi pręt z gwintem od końca do końca",
@@ -2259,6 +2483,118 @@
   "163": {
    "q": "wie laminat ineinander greift"
   },
+  "164": {
+   "q": "rillen an der seite vom 3d druck sichtbar",
+   "also": []
+  },
+  "165": {
+   "q": "teil liegend oder stehend drucken",
+   "also": []
+  },
+  "166": {
+   "q": "äußere hülle vom druck wie viele linien",
+   "also": []
+  },
+  "167": {
+   "q": "gitter innen im druckteil um material zu sparen",
+   "also": []
+  },
+  "168": {
+   "q": "senkrechte linie aus pickeln am runden druck",
+   "also": []
+  },
+  "169": {
+   "q": "druck reißt waagerecht auf und geht auseinander",
+   "also": []
+  },
+  "170": {
+   "q": "schräg rausstehendes stück hängt beim drucken durch",
+   "also": []
+  },
+  "171": {
+   "q": "über eine lücke drucken ohne was drunter",
+   "also": []
+  },
+  "172": {
+   "q": "gerüst unterm druck das man danach abreißt",
+   "also": []
+  },
+  "173": {
+   "q": "loch in tropfenform in der seitenwand",
+   "also": []
+  },
+  "174": {
+   "q": "dünne haut im schraubenloch die man später durchbohrt",
+   "also": []
+  },
+  "175": {
+   "q": "flache krempe unten rum damit druck besser haftet",
+   "also": []
+  },
+  "176": {
+   "q": "kleine runde scheiben an den ecken gegen warping",
+   "also": []
+  },
+  "177": {
+   "q": "unterste schicht zu breit gequetscht",
+   "also": []
+  },
+  "178": {
+   "q": "messing gewinde mit lötkolben eindrücken",
+   "also": []
+  },
+  "179": {
+   "q": "sechseckige vertiefung damit man keinen schraubenschlüssel braucht",
+   "also": []
+  },
+  "180": {
+   "q": "kleine stege im loch damit lager stramm sitzt",
+   "also": []
+  },
+  "181": {
+   "q": "gelenk fertig beweglich aus dem drucker ohne zusammenbauen",
+   "also": []
+  },
+  "182": {
+   "q": "deckel klappt wie bei shampooflasche alles ein stück",
+   "also": []
+  },
+  "183": {
+   "q": "federnde beinchen plattform verschiebt sich ohne lager",
+   "also": []
+  },
+  "184": {
+   "q": "geschwungenes wellenmuster im inneren vom druck",
+   "also": []
+  },
+  "185": {
+   "q": "bienenwaben muster innen im 3d druck",
+   "also": []
+  },
+  "186": {
+   "q": "innen fast hohl nur äste wie ein baum",
+   "also": []
+  },
+  "187": {
+   "q": "innen immer kleinere rahmen ineinander wie zwiebel",
+   "also": []
+  },
+  "188": {
+   "q": "schraubenkopf loch unten drucken ohne stützen",
+   "also": []
+  },
+  "189": {
+   "q": "dünne rippen unter schrägem teil zum abbrechen selbst konstruiert",
+   "also": []
+  },
+  "190": {
+   "q": "schräge biegsame lamellen im loch klemmen die welle",
+   "also": []
+  },
+  "191": {
+   "q": "kleine stege zwischen teil und rahmen wie beim modellbausatz",
+   "also": []
+  },
   "192": {
    "q": "lange stange mit gewinde von ende zu ende",
    "also": []
@@ -3013,6 +3349,118 @@
   },
   "163": {
    "q": "床板同士のはめ合わせ"
+  },
+  "164": {
+   "q": "3dプリントの側面のしましま",
+   "also": []
+  },
+  "165": {
+   "q": "プリンターで縦に置くか横に置くか",
+   "also": []
+  },
+  "166": {
+   "q": "プリントの外側の殻の厚さ",
+   "also": []
+  },
+  "167": {
+   "q": "中がスカスカの格子になってるやつ",
+   "also": []
+  },
+  "168": {
+   "q": "丸いプリントに縦に並ぶポツポツ",
+   "also": []
+  },
+  "169": {
+   "q": "プリントが途中で横に割れて剥がれる",
+   "also": []
+  },
+  "170": {
+   "q": "横に飛び出した部分が垂れる",
+   "also": []
+  },
+  "171": {
+   "q": "柱と柱の間を何もない空中で印刷",
+   "also": []
+  },
+  "172": {
+   "q": "印刷後に取り外す足場みたいな柱",
+   "also": []
+  },
+  "173": {
+   "q": "しずくの形をした横穴",
+   "also": []
+  },
+  "174": {
+   "q": "ネジ穴をふさぐ薄い膜 あとでドリルで抜く",
+   "also": []
+  },
+  "175": {
+   "q": "底のまわりに広がる薄いふち 剥がれ防止",
+   "also": []
+  },
+  "176": {
+   "q": "四隅に付ける丸い板 反り防止",
+   "also": []
+  },
+  "177": {
+   "q": "一番下だけ横にはみ出して太くなる",
+   "also": []
+  },
+  "178": {
+   "q": "はんだごてで埋め込む真鍮のネジ",
+   "also": []
+  },
+  "179": {
+   "q": "六角形のくぼみ スパナなしで締める",
+   "also": []
+  },
+  "180": {
+   "q": "ベアリングをきつくはめる穴の内側の出っ張り",
+   "also": []
+  },
+  "181": {
+   "q": "組み立てなしで印刷してすぐ動く関節",
+   "also": []
+  },
+  "182": {
+   "q": "シャンプーのふたみたいに折れ曲がる一体のプラスチック",
+   "also": []
+  },
+  "183": {
+   "q": "板バネの足で台が横にずれる 軸受なし",
+   "also": []
+  },
+  "184": {
+   "q": "中身がうねうね波みたいな模様",
+   "also": []
+  },
+  "185": {
+   "q": "蜂の巣みたいな中の模様",
+   "also": []
+  },
+  "186": {
+   "q": "中がほぼ空っぽで木の枝みたいに天井を支える",
+   "also": []
+  },
+  "187": {
+   "q": "中身が年輪みたいに内側へ小さくなる模様",
+   "also": []
+  },
+  "188": {
+   "q": "サポートなしで段付き穴を下向きに印刷する方法",
+   "also": []
+  },
+  "189": {
+   "q": "斜めの板の下にある薄い板 手で折って取る",
+   "also": []
+  },
+  "190": {
+   "q": "穴の中の斜めの羽が軸をつかむ",
+   "also": []
+  },
+  "191": {
+   "q": "プラモのランナーみたいに枠とつながってる所",
+   "also": []
   },
   "192": {
    "q": "端から端までねじ山がある長い棒",
