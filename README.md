@@ -2,7 +2,7 @@
 
 **[cadterms.com](https://cadterms.com/)**
 
-A visual reference for 192 mechanical design terms in English, Polish, Japanese and German. Each term has a picture, a short definition and a 3D model you can rotate or download as STL.
+A visual reference for 192 mechanical design terms in English, Polish, Japanese, German and Russian. Each term has a picture, a short definition and a 3D model you can rotate or download as STL.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/search-dark.png">
@@ -19,7 +19,7 @@ It's not about knowing the language. I often don't know the proper term in my mo
 
 ## Search in your own words
 
-You don't need to know the term to find it. Describe the thing in plain words, in any of the four languages:
+You don't need to know the term to find it. Describe the thing in plain words, in any of the five languages:
 
 | You type | You get |
 |---|---|

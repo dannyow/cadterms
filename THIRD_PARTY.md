@@ -5,7 +5,7 @@
 | Path | Material | Licence | Source |
 |---|---|---|---|
 | `site/viewer.js` | three.js 0.188.0, OrbitControls and BufferGeometryUtils, bundled with the local viewer | [MIT](site/three-LICENSE.txt) | [three.js](https://github.com/mrdoob/three.js) |
-| `site/fonts/Inter.woff2` | Inter variable Latin subset, optical size fixed at 14 | [SIL OFL 1.1](fonts/source/Inter-OFL.txt) | [Inter](https://github.com/rsms/inter) |
+| `site/fonts/Inter.woff2` | Inter variable Latin and Cyrillic subset, optical size fixed at 14 | [SIL OFL 1.1](fonts/source/Inter-OFL.txt) | [Inter](https://github.com/rsms/inter) |
 | `site/fonts/NotoSansJP.woff2` | Noto Sans JP variable subset with catalogue glyphs and kana | [SIL OFL 1.1](fonts/source/NotoSansJP-OFL.txt) | [Noto CJK](https://github.com/notofonts/noto-cjk) |
 
 Both font licences are also shipped beside the subsets. The Adobe notice reserves the name “Source”. The Japanese subset retains the Noto family and uses no reserved name. The subset script checks the naming records. The posters and illustrations use rendered glyphs.
