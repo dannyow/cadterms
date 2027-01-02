@@ -13,7 +13,7 @@ function find(lang, query, section) {
 }
 
 test('numbers, English terms and section filters', () => {
-  for (const l of ['en','pl','de','ja']) {
+  for (const l of ['en','pl','de','ja','ru']) {
     assert.equal(find(l,'24')[0], '024')
     assert.equal(find(l,'０２４')[0], '024')
     assert.equal(find(l,'Counterbore')[0], '024')
@@ -84,4 +84,18 @@ test('everyday descriptions lead to the term', () => {
   assert.deepEqual(find('en','rounded corner').slice(0,2),['014','015'])
   assert.deepEqual(find('en','xyzzy'),[])
   for (const [q,id] of [['tab','161'],['opposite of a notch','161'],['protrusion','161'],['lug','162'],['tongue','163'],['threaded rod','192'],['hex cap screw','081'],['HHCS','081'],['flathead screw','083'],['grub screw','085'],['stud','087']]) assert.equal(find('en',q)[0],id,q)
+})
+
+test('Russian spelling, inflections and workshop vocabulary', () => {
+  assert.deepEqual(find('ru','РЁБРА ЖЁСТКОСТИ'),find('ru','ребра жесткости'))
+  assert.equal(find('ru','ребро жесткости')[0],'005')
+  assert.equal(find('ru','бобышки')[0],'006')
+  assert.equal(find('ru','подшипник с роликами')[0],'128')
+  assert.equal(find('ru','гайка под паяльник')[0],'178')
+  assert.equal(find('ru','ШВП')[0],'131')
+  assert.equal(find('ru','Шаг')[0],'143')
+  assert.equal(find('ru','Ra')[0],'066')
+  assert.deepEqual(find('ru','скруглить угол').slice(0,2).sort(),['014','015'])
+  assert.deepEqual(find('ru','отверстие под головку винта').slice(0,2).sort(),['024','025'])
+  assert.equal(find('ru','зазор между деталями')[0],'156')
 })

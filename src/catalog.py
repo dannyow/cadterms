@@ -12,6 +12,7 @@ LANGUAGES = (
     "pl",
     "ja",
     "de",
+    "ru",
 )
 # Section numbers with their terms in display order. Term numbers never change.
 SECTIONS = json.loads(Path("src/sections.json").read_text())

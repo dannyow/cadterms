@@ -1,6 +1,6 @@
 # CADTerms
 
-192 mechanical design terms as pictures and 3D models, in four languages
+192 mechanical design terms as pictures and 3D models, in five languages
 
 ## Layout
 
@@ -17,7 +17,7 @@
 
 Use Python 3.12 in a virtual environment, Node 24, npm and a C++17 compiler. From the project root run `pip install -r requirements.txt`, `npm ci`, then `python src/build.py`. Open `site/index.html` directly. No server is required.
 
-Run `python src/catalog.py`, `npm test`, `python src/check_site.py` and `tools/hooks/check.sh`. Include untracked files explicitly in local hook checks. Verify all four languages at phone and desktop sizes and review the posters one section at a time. Make changes in source and rebuild. Keep assets relative and maintain offline use. The single public address setting is `BASE_URL` in `src/catalog.py`.
+Run `python src/catalog.py`, `npm test`, `python src/check_site.py` and `tools/hooks/check.sh`. Include untracked files explicitly in local hook checks. Verify all five languages at phone and desktop sizes and review the posters one section at a time. Make changes in source and rebuild. Keep assets relative and maintain offline use. The single public address setting is `BASE_URL` in `src/catalog.py`.
 
 ## Working in this repo
 

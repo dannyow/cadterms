@@ -14,7 +14,7 @@ English supplies fallback values for absent translations. Publication requires a
 
 ### Refresh fonts
 
-The committed subsets support Latin including Polish and German, kana and the Japanese characters in the catalogue. For new characters, put the original variable fonts from [Inter](https://github.com/google/fonts/tree/main/ofl/inter) and [Noto Sans JP](https://github.com/google/fonts/tree/main/ofl/notosansjp) in `fonts/source/` as `Inter.ttf` and `NotoSansJP.ttf`. Keep the full fonts out of git. Run `python src/fonts.py`, then build again. Include the refreshed subsets and their OFL notices in the change. A script outside those fonts' coverage requires an additional font.
+The committed subsets support Latin including Polish and German, Cyrillic for Russian, kana and the Japanese characters in the catalogue. For new characters, put the original variable fonts from [Inter](https://github.com/google/fonts/tree/main/ofl/inter) and [Noto Sans JP](https://github.com/google/fonts/tree/main/ofl/notosansjp) in `fonts/source/` as `Inter.ttf` and `NotoSansJP.ttf`. Keep the full fonts out of git. Run `python src/fonts.py`, then build again. Include the refreshed subsets and their OFL notices in the change. A script outside those fonts' coverage requires an additional font.
 
 ## Check
 
@@ -25,7 +25,7 @@ python src/check_site.py
 tools/hooks/check.sh
 ```
 
-Check the section sheets and the full poster, small and wide layouts, and model links after changes. Only the four full-resolution poster PNGs need the repository size exception. The check workflow validates the locale schema, search, generated site and repository rules.
+Check the section sheets and the full poster, small and wide layouts, and model links after changes. Only the full-resolution poster PNGs need the repository size exception. The check workflow validates the locale schema, search, generated site and repository rules.
 
 ## Publish
 

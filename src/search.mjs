@@ -6,6 +6,7 @@ export function fold(value, lang, keepLong = false) {
     .normalize('NFD').replace(/([a-z])\p{M}+/gu, '$1').normalize('NFC')
     .replaceAll('ł', 'l').replaceAll('ß', 'ss')
     .replace(/[\s‐‑-]+/g, ' ').trim()
+  if (lang === 'ru') text = text.replaceAll('ё', 'е')
   if (lang === 'de') text = text.replace(/([aou])e/g, '$1')
   // One spelling for both sides of the Atlantic.
   if (lang === 'en') text = text.replace(/mold/g, 'mould').replace(/center/g, 'centre').replace(/color/g, 'colour').replace(/gray/g, 'grey')
@@ -13,6 +14,7 @@ export function fold(value, lang, keepLong = false) {
 }
 
 const STOP = {
+  ru: 'а в во и или из к на от по под при с со у за между для как что это чтобы чем где куда какой какая какие называется который которая которые ли насколько сколько какую какое каком которому которого которое чего они после перед через потом откуда почему',
   en: 'a an the of for to in on at and or that this it its is are be so with into from by you your i my how what which where when does do not no as up out can one thing something part',
   pl: 'w we z ze na do i o u a sie jest sa to ten ta te od po pod nad za przy przez jak co ktory ktora ktore ktorym zeby aby by nie dla lub jaki jaka jakie gdzie czesc element cos',
   de: 'der die das den dem des ein eine einen einem einer eines und oder in im an am auf mit von vom zu zum zur fur ist sind wie was wo damit dass nicht bei aus als sich es man wird teil etwas'
@@ -22,7 +24,7 @@ const stops = Object.fromEntries(Object.entries(STOP).map(([lang, words]) =>
 
 const GRAMMAR = new Set('する した して ため ある ない から まで よう った って れる いる ます です には とき こと もの など との での への たり なる られ せる きる'.split(' '))
 
-// Words for Latin scripts. Japanese has no spaces: pairs of characters and single kanji.
+// Words separated by spaces. Japanese has no spaces: pairs of characters and single kanji.
 function pieces(text, lang) {
   if (lang === 'ja' && /[^\x00-\x7f]/.test(text)) {
     const out = []
@@ -47,7 +49,8 @@ function agree(a, b, lang) {
   if (short.length < 3) return 0
   let same = 0
   while (same < short.length && short[same] === long[same]) same++
-  if (same >= 3 && same >= short.length - (lang === 'pl' ? 2 : 1) && long.length - same <= 3) return .9
+  const ending = lang === 'pl' || lang === 'ru' ? 2 : 1
+  if (same >= 3 && same >= short.length - ending && long.length - same <= 3) return .9
   if (same >= 4 && same >= long.length * .6) return .7
   if (lang === 'de' && short.length >= 4 && long.includes(short)) return .6
   return 0
@@ -101,6 +104,9 @@ export function search(rows, query, lang, section = '') {
     let rank
     if (!q || row.id === number) rank = 0
     else if (number && row.id.startsWith(q)) rank = 1
+    // In Russian, keep a complete name or symbol (e.g. Ra) ahead of English fragments.
+    else if (lang === 'ru' && names.includes(q)) rank = 0
+    else if (lang === 'ru' && row.search?.some(t => fold(t, lang) === q)) rank = 1
     else if (names.some(t => t.startsWith(q))) rank = 2
     else if (names.some(t => t.includes(q))) rank = 3
     else if (row.search?.some(t => fold(t, lang, keepLong).includes(q))) rank = 4
